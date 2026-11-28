@@ -7,9 +7,13 @@ def merge_candidates(rows):
     latest=max(r["verifiedAsOf"] for r in rows)
     rows=[r for r in rows if r["verifiedAsOf"]==latest]
     normalize=lambda s: re.sub(r"[^a-z0-9]+"," ",s.lower()).strip()
-    if len({normalize(r["name"]) for r in rows})!=1:
-        return None
+    benchmarks={normalize(r["name"]):r["name"] for r in rows if r.get("name")}
+    if len(benchmarks)>1:
+        benchmark=None
+    else:
+        benchmark=next(iter(benchmarks.values()),None)
     chosen=dict(max(rows,key=lambda r:len(r["metrics"])))
+    chosen["name"]=benchmark
     metrics={}
     provenance={}
     conflicts=set()
