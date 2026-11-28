@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import shutil
+from build_amc_registry import build as build_amc_registry
 
 def build(source=Path("data/factsheets"), target=Path("_site/api/v1")):
     catalog=json.loads((source/"fund-intelligence.json").read_text())
@@ -22,6 +23,7 @@ def build(source=Path("data/factsheets"), target=Path("_site/api/v1")):
     (target/"index.json").write_text(json.dumps({"schema":1,"funds":index})+"\n")
     for name in ("coverage.json","fund-intelligence.json","benchmarks.json"):
         shutil.copyfile(source/name,target/name)
+    (target/"amcs.json").write_text(json.dumps(build_amc_registry(json.loads((source/"coverage.json").read_text())),indent=2)+"\n")
     holdings_source=source.parent/"disclosures.json"
     holdings=target/"holdings"
     holdings.mkdir(exist_ok=True)
