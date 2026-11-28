@@ -5,7 +5,7 @@ import requests
 from bs4 import BeautifulSoup
 
 SOURCES = {
-    "HSBC": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-services",
+    "HSBC": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources/information-library",
     "PPFAS": "https://amc.ppfas.com/downloads/portfolio-disclosure/",
 }
 
@@ -23,7 +23,13 @@ def discover(amc, session=None):
         parsed = urlparse(link)
         if parsed.scheme == "https" and parsed.hostname == host and parsed.path.lower().endswith((".xlsx", ".xls", ".zip")):
             label=unquote(parsed.path+" "+anchor.get_text(" ",strip=True)).lower()
-            if amc=="HSBC" and (re.search(r"expense|(?:^|[-_ /])ter(?:[-_ /.]|$)|total.exp",label) or not re.search(r"portfolio|holdings",label)):
+            in_portfolios=False
+            if amc=="HSBC":
+                heading=anchor.find_previous(["h2","h3","h4"])
+                in_portfolios=bool(heading and heading.get_text(" ",strip=True).casefold()=="fund portfolios")
+            if amc=="HSBC" and (re.search(r"expense|(?:^|[-_ /])ter(?:[-_ /.]|$)|total.exp",label) or not (in_portfolios or re.search(r"portfolio|holdings",label))):
+                continue
+            if amc=="HSBC" and re.search(r"overlap|proxy.vote|trade.data|weekly|fortnight|half.year",label):
                 continue
             links.add(link)
     return sorted(links)
