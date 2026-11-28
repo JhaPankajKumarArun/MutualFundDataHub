@@ -23,7 +23,9 @@ jobs:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
       - name: Discover official HSBC portfolio documents
-        run: python scripts/official_holdings.py --amc HSBC > hsbc-discovery.json
+        run: |
+          set -o pipefail
+          python scripts/official_holdings.py --amc HSBC | tee hsbc-discovery.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
