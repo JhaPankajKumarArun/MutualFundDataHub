@@ -1,5 +1,6 @@
 """Discover official monthly portfolio spreadsheet links; no redistribution."""
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, unquote
+import re
 import requests
 from bs4 import BeautifulSoup
 
@@ -21,6 +22,9 @@ def discover(amc, session=None):
         link = urljoin(response.url, anchor["href"])
         parsed = urlparse(link)
         if parsed.scheme == "https" and parsed.hostname == host and parsed.path.lower().endswith((".xlsx", ".xls", ".zip")):
+            label=unquote(parsed.path+" "+anchor.get_text(" ",strip=True)).lower()
+            if amc=="HSBC" and (re.search(r"expense|(?:^|[-_ /])ter(?:[-_ /.]|$)|total.exp",label) or not re.search(r"portfolio|holdings",label)):
+                continue
             links.add(link)
     return sorted(links)
 
