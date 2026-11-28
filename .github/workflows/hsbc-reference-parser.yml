@@ -1,0 +1,32 @@
+name: HSBC reference parser
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/extract_document.py
+      - scripts/test_extract_document.py
+      - .github/workflows/hsbc-reference-parser.yml
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pymupdf==1.26.5
+      - run: python scripts/test_extract_document.py
+      - name: Download official reference PDF
+        run: |
+          curl --fail --location --proto '=https' --max-time 120 --retry 2 'https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/f111d9ef-4a93-4e3e-9c50-e7ff6c83b330/the-asset-as-on-october-2026.pdf' -o reference.pdf
+      - name: Extract and audit
+        run: |
+          python scripts/extract_document.py reference.pdf raw.json
+          python -c 'import json; d=json.load(open("raw.json")); assert d["pageCount"] == 195, d["pageCount"]; assert d["coverage"]["pagesProcessed"] == d["pageCount"]; json.dump({"sha256":d["sha256"],"coverage":d["coverage"],"pageCount":d["pageCount"]},open("coverage.json","w"),indent=2)'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hsbc-reference-coverage
+          path: coverage.json
