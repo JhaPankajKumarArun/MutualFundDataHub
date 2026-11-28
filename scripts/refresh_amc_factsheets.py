@@ -8,6 +8,7 @@ import time
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from factsheet_schema import validate_fields
+from factsheet_merge import merge_candidates
 from factsheet_catalog import build_catalog
 from factsheet_adapters import adapter_for, extract, hsbc_profile
 import requests
@@ -145,8 +146,10 @@ def main():
         if len({norm(x["name"]) for x in candidates})!=1:continue
         old=prior["schemes"].get(code,{})
         if latest>=old.get("verifiedAsOf",""):
-            chosen=max(candidates,key=lambda x:len(x["metrics"]))
-            if any(x["metrics"] and x["metrics"]!=chosen["metrics"] for x in candidates):continue
+            if old.get("verifiedAsOf")==latest:
+                candidates.append(old)
+            chosen=merge_candidates(candidates)
+            if not chosen or not chosen["metrics"] and old.get("metrics"):continue
             history=dict(old.get("history",{}))
             if old.get("verifiedAsOf"):history[old["verifiedAsOf"]]={k:v for k,v in old.items() if k!="history"}
             history[latest]=dict(chosen)
