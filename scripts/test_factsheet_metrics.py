@@ -268,3 +268,31 @@ class PPFASInceptionTests(unittest.TestCase):
               "Date of Inception / Allotment    May 24, 2013    Riskometer (Nifty 500 TRI)\n")
         rows=adapter_for("https://amc.ppfas.com/factsheet.pdf").rows(page,{"parag parikh flexi cap fund":[]})
         self.assertEqual(rows[0][2]["inceptionDate"],"2013-05-24")
+
+
+class HDFCLayoutTests(unittest.TestCase):
+    def test_observed_profile(self):
+        from factsheet_adapters import adapter_for
+        adapter=adapter_for("https://files.hdfcfund.com/factsheet.pdf")
+        names={"hdfc flexi cap fund":[]}
+        page=("HDFC Flexi Cap Fund    CATEGORY OF SCHEME\n"
+              "An open ended dynamic equity scheme\n"
+              "FUND DETAILS    FUND PERFORMANCE\n"
+              "Date Of Inception / Allotment\n"
+              "Compounded    Scheme Returns %\n"
+              "January 01, 1995\n"
+              "#Benchmark Name    Last 1 year\n"
+              "NIFTY 500 Index (TRI)\n"
+              "Assets Under Management €\n"
+              "As on October 31, 2026\n"
+              "₹110,441.27Cr.\n"
+              "Average for Month of October, ₹108,537.82Cr.    performance\n")
+        rows=adapter.rows(page,names)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0][1],"NIFTY 500 Index TRI")
+        self.assertEqual(rows[0][2]["aum"]["value"],110441.27)
+        self.assertEqual(rows[0][2]["averageAum"]["value"],108537.82)
+        self.assertEqual(rows[0][2]["inceptionDate"],"1995-01-01")
+        self.assertEqual(adapter.rows(page.replace("FUND DETAILS","CONTINUATION"),names),[])
+        self.assertEqual(adapter.rows(page.replace("#Benchmark Name","##Additional Benchmark Name"),names),[])
+        self.assertEqual(adapter.rows(page,{}),[])
