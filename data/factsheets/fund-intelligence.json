@@ -338,6 +338,219 @@
         }
       }
     },
+    "101762": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01608"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 110441.27
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 108537.82
+            },
+            "inceptionDate": "1995-01-01",
+            "schemeType": "An open ended dynamic equity scheme investing across large cap, mid cap, small cap stocks."
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "101763": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01582",
+        "INF179K01590"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 110441.27
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 108537.82
+            },
+            "inceptionDate": "1995-01-01",
+            "schemeType": "An open ended dynamic equity scheme investing across large cap, mid cap, small cap stocks."
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "101764": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01426"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 8037.6
+            },
+            "inceptionDate": "1994-02-01",
+            "schemeType": "An open ended equity scheme following a value investment strategy"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "101765": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01400",
+        "INF179K01418"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 8037.6
+            },
+            "inceptionDate": "1994-02-01",
+            "schemeType": "An open ended equity scheme following a value investment strategy"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "101979": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01BB8"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 15108.43
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 14949.84
+            }
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "101980": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01AZ9",
+        "INF179K01BA0"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 15108.43
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 14949.84
+            }
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
     "102251": {
       "amc": "HSBC Mutual Fund",
       "isins": [
@@ -714,6 +927,87 @@
             }
           },
           "source": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf"
+        }
+      }
+    },
+    "102760": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01574"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 26955.9
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 26625.76
+            },
+            "inceptionDate": "2004-09-17",
+            "schemeType": "An open ended equity scheme investing in maximum 30 stocks in large-cap, mid-cap and small-cap"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "102761": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01558",
+        "INF179K01566"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 26955.9
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 26625.76
+            },
+            "inceptionDate": "2004-09-17",
+            "schemeType": "An open ended equity scheme investing in maximum 30 stocks in large-cap, mid-cap and small-cap"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
         }
       }
     },
@@ -1627,6 +1921,300 @@
           "metricSources": {},
           "metrics": {},
           "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/f111d9ef-4a93-4e3e-9c50-e7ff6c83b330/the-asset-as-on-october-2026.pdf"
+        }
+      }
+    },
+    "118934": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01VA8",
+        "INF179K01VB6"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 8037.6
+            },
+            "inceptionDate": "1994-02-01",
+            "schemeType": "An open ended equity scheme following a value investment strategy"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "118935": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01VC4"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 8037.6
+            },
+            "inceptionDate": "1994-02-01",
+            "schemeType": "An open ended equity scheme following a value investment strategy"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "118949": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01VI1",
+        "INF179K01VJ9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 26955.9
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 26625.76
+            },
+            "inceptionDate": "2004-09-17",
+            "schemeType": "An open ended equity scheme investing in maximum 30 stocks in large-cap, mid-cap and small-cap"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "118950": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01VK7"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 26955.9
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 26625.76
+            },
+            "inceptionDate": "2004-09-17",
+            "schemeType": "An open ended equity scheme investing in maximum 30 stocks in large-cap, mid-cap and small-cap"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "118954": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01VL5",
+        "INF179K01VM3"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 110441.27
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 108537.82
+            },
+            "inceptionDate": "1995-01-01",
+            "schemeType": "An open ended dynamic equity scheme investing across large cap, mid cap, small cap stocks."
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "118955": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01UT0"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 110441.27
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 108537.82
+            },
+            "inceptionDate": "1995-01-01",
+            "schemeType": "An open ended dynamic equity scheme investing across large cap, mid cap, small cap stocks."
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "119059": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01YQ8",
+        "INF179K01YR6"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 15108.43
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 14949.84
+            }
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "119060": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179K01YS4"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 15108.43
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 14949.84
+            }
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
         }
       }
     },
@@ -4494,6 +5082,122 @@
         }
       }
     },
+    "130496": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KA1RT1"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY LARGE - MIDCAP 250 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 28087.7
+            },
+            "inceptionDate": "1994-02-18"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "130497": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KA1RU9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY LARGE - MIDCAP 250 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 28087.7
+            },
+            "inceptionDate": "1994-02-18"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "130498": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KA1RQ7"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY LARGE - MIDCAP 250 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 28087.7
+            },
+            "inceptionDate": "1994-02-18"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "130499": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KA1RR5"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY LARGE - MIDCAP 250 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 28087.7
+            },
+            "inceptionDate": "1994-02-18"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
     "133383": {
       "amc": "Motilal Oswal Mutual Fund",
       "isins": [
@@ -5799,6 +6503,168 @@
             }
           },
           "source": "https://www.pgimindia.com/api/v1/brochure/about-us/image/Factsheet-October2026.pdf"
+        }
+      }
+    },
+    "141921": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1AV1",
+        "INF179KC1AW9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "Nifty Housing Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1061.03
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1075.68
+            },
+            "inceptionDate": "2017-12-06",
+            "schemeType": "An open ended equity scheme investing in housing and allied activities theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "141922": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1AY5",
+        "INF179KC1AZ2"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "Nifty Housing Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1061.03
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1075.68
+            },
+            "inceptionDate": "2017-12-06",
+            "schemeType": "An open ended equity scheme investing in housing and allied activities theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "141923": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1AX7"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "Nifty Housing Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1061.03
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1075.68
+            },
+            "inceptionDate": "2017-12-06",
+            "schemeType": "An open ended equity scheme investing in housing and allied activities theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "141924": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1AU3"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "Nifty Housing Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1061.03
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1075.68
+            },
+            "inceptionDate": "2017-12-06",
+            "schemeType": "An open ended equity scheme investing in housing and allied activities theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
         }
       }
     },
@@ -7576,6 +8442,168 @@
         }
       }
     },
+    "148984": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1BK2",
+        "INF179KC1BL0"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY Financial Services TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 4376.48
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 4425.95
+            },
+            "inceptionDate": "2021-07-01",
+            "schemeType": "An open ended equity scheme investing in Banking and Financial Services Sector"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "148985": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1BH8",
+        "INF179KC1BI6"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY Financial Services TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 4376.48
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 4425.95
+            },
+            "inceptionDate": "2021-07-01",
+            "schemeType": "An open ended equity scheme investing in Banking and Financial Services Sector"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "148986": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1BG0"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY Financial Services TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 4376.48
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 4425.95
+            },
+            "inceptionDate": "2021-07-01",
+            "schemeType": "An open ended equity scheme investing in Banking and Financial Services Sector"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "148987": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1BJ4"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY Financial Services TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 4376.48
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 4425.95
+            },
+            "inceptionDate": "2021-07-01",
+            "schemeType": "An open ended equity scheme investing in Banking and Financial Services Sector"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
     "149019": {
       "amc": "PGIM India Mutual Fund",
       "isins": [
@@ -7778,6 +8806,140 @@
         }
       }
     },
+    "149365": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1BW7",
+        "INF179KC1BX5"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY500 Multicap 50:25:25 TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 19080.08
+            },
+            "inceptionDate": "2021-12-10",
+            "schemeType": "An open ended equity scheme investing across large cap, mid cap & small cap stocks"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "149366": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1BV9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY500 Multicap 50:25:25 TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 19080.08
+            },
+            "inceptionDate": "2021-12-10",
+            "schemeType": "An open ended equity scheme investing across large cap, mid cap & small cap stocks"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "149367": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1BT3",
+        "INF179KC1BU1"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY500 Multicap 50:25:25 TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 19080.08
+            },
+            "inceptionDate": "2021-12-10",
+            "schemeType": "An open ended equity scheme investing across large cap, mid cap & small cap stocks"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "149368": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1BS5"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY500 Multicap 50:25:25 TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 19080.08
+            },
+            "inceptionDate": "2021-12-10",
+            "schemeType": "An open ended equity scheme investing across large cap, mid cap & small cap stocks"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
     "149962": {
       "amc": "HSBC Mutual Fund",
       "isins": [
@@ -7897,6 +9059,168 @@
           "metricSources": {},
           "metrics": {},
           "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/f111d9ef-4a93-4e3e-9c50-e7ff6c83b330/the-asset-as-on-october-2026.pdf"
+        }
+      }
+    },
+    "150803": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1EB5"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2573.2
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 2589.02
+            },
+            "inceptionDate": "2022-11-30",
+            "schemeType": "An open ended equity scheme investing in business cycle theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "150804": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1DZ6",
+        "INF179KC1EA7"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2573.2
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 2589.02
+            },
+            "inceptionDate": "2022-11-30",
+            "schemeType": "An open ended equity scheme investing in business cycle theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "150805": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1DY9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2573.2
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 2589.02
+            },
+            "inceptionDate": "2022-11-30",
+            "schemeType": "An open ended equity scheme investing in business cycle theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "150806": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1EC3",
+        "INF179KC1ED1"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2573.2
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 2589.02
+            },
+            "inceptionDate": "2022-11-30",
+            "schemeType": "An open ended equity scheme investing in business cycle theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
         }
       }
     },
@@ -13076,6 +14400,168 @@
         }
       }
     },
+    "151457": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1FF3"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY MNC TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 515.63
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 519.76
+            },
+            "inceptionDate": "2023-03-09",
+            "schemeType": "An open ended equity scheme investing in multinational company (MNC) theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "151458": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1FC0"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY MNC TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 515.63
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 519.76
+            },
+            "inceptionDate": "2023-03-09",
+            "schemeType": "An open ended equity scheme investing in multinational company (MNC) theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "151459": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1FG1",
+        "INF179KC1FH9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY MNC TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 515.63
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 519.76
+            },
+            "inceptionDate": "2023-03-09",
+            "schemeType": "An open ended equity scheme investing in multinational company (MNC) theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "151460": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1FD8",
+        "INF179KC1FE6"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY MNC TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "schemeType": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 515.63
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 519.76
+            },
+            "inceptionDate": "2023-03-09",
+            "schemeType": "An open ended equity scheme investing in multinational company (MNC) theme"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
     "151479": {
       "amc": "HSBC Mutual Fund",
       "isins": [
@@ -13142,6 +14628,124 @@
         }
       }
     },
+    "151899": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1GV8",
+        "INF179KC1GW6"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY Transportation & Logistics Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2004.32
+            },
+            "inceptionDate": "2023-08-17"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "151900": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1GX4"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY Transportation & Logistics Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2004.32
+            },
+            "inceptionDate": "2023-08-17"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "151901": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1GU0"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY Transportation & Logistics Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2004.32
+            },
+            "inceptionDate": "2023-08-17"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "151902": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1GY2",
+        "INF179KC1GZ9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY Transportation & Logistics Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2004.32
+            },
+            "inceptionDate": "2023-08-17"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
     "152027": {
       "amc": "HSBC Mutual Fund",
       "isins": [
@@ -13205,6 +14809,242 @@
           "metricSources": {},
           "metrics": {},
           "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/f111d9ef-4a93-4e3e-9c50-e7ff6c83b330/the-asset-as-on-october-2026.pdf"
+        }
+      }
+    },
+    "152057": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1HG7",
+        "INF179KC1HH5"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "BSE Teck Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1537.73
+            },
+            "inceptionDate": "2023-09-08"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "152058": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1HF9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "BSE Teck Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1537.73
+            },
+            "inceptionDate": "2023-09-08"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "152059": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1HI3"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "BSE Teck Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1537.73
+            },
+            "inceptionDate": "2023-09-08"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "152060": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1HJ1",
+        "INF179KC1HK9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "BSE Teck Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1537.73
+            },
+            "inceptionDate": "2023-09-08"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "152081": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1HP8",
+        "INF179KC1HQ6"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "BSE Healthcare Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 3665.74
+            },
+            "inceptionDate": "2023-10-04"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "152082": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1HO1"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "BSE Healthcare Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 3665.74
+            },
+            "inceptionDate": "2023-10-04"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "152083": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1HM5",
+        "INF179KC1HN3"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "BSE Healthcare Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 3665.74
+            },
+            "inceptionDate": "2023-10-04"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "152084": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1HL7"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "BSE Healthcare Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 3665.74
+            },
+            "inceptionDate": "2023-10-04"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
         }
       }
     },
@@ -17666,6 +19506,152 @@
         }
       }
     },
+    "153619": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1JL3"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 3158.87
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 3132.67
+            },
+            "inceptionDate": "2025-07-17"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "153620": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1JO7"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 3158.87
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 3132.67
+            },
+            "inceptionDate": "2025-07-17"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "153643": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1JP4",
+        "INF179KC1JQ2"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 3158.87
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 3132.67
+            },
+            "inceptionDate": "2025-07-17"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "153647": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1JM1",
+        "INF179KC1JN9"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 Index TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 3158.87
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 3132.67
+            },
+            "inceptionDate": "2025-07-17"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
     "153749": {
       "amc": "Motilal Oswal Mutual Fund",
       "isins": [
@@ -18021,6 +20007,152 @@
             "schemeType": "An open-ended equity scheme following special situation\u2019s theme"
           },
           "source": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/factsheet/2026/nov/Factsheet%20October%202026%20Active.pdf"
+        }
+      }
+    },
+    "153860": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1JU4"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2575.6
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 2564.9
+            },
+            "inceptionDate": "2025-09-29"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "153861": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1JR0"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2575.6
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 2564.9
+            },
+            "inceptionDate": "2025-09-29"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "153862": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1JV2",
+        "INF179KC1JW0"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2575.6
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 2564.9
+            },
+            "inceptionDate": "2025-09-29"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+        }
+      }
+    },
+    "153863": {
+      "amc": "HDFC Mutual Fund",
+      "isins": [
+        "INF179KC1JS8",
+        "INF179KC1JT6"
+      ],
+      "latestReportingDate": "2026-10-31",
+      "snapshots": {
+        "2026-10-31": {
+          "benchmark": "NIFTY 500 TRI",
+          "conflictingMetrics": [],
+          "metricSources": {
+            "aum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "averageAum": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ],
+            "inceptionDate": [
+              "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2575.6
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 2564.9
+            },
+            "inceptionDate": "2025-09-29"
+          },
+          "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
         }
       }
     },

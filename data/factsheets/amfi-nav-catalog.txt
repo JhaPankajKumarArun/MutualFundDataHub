@@ -889,14 +889,14 @@ Taurus Mutual Fund
  
 The Wealth Company Mutual Fund
  
-153887;-;INF2F0001073;The Wealth Company Liquid Fund;Direct Plan;Daily IDCW;1002.0034;27-Nov-2026
-153883;INF2F0001081;-;The Wealth Company Liquid Fund;Direct Plan;Growth;1074.2134;27-Nov-2026
-153884;INF2F0001107;INF2F0001099;The Wealth Company Liquid Fund;Direct Plan;Monthly IDCW;1002.2081;27-Nov-2026
-153889;INF2F0001123;INF2F0001115;The Wealth Company Liquid Fund;Direct Plan;Weekly IDCW;1002.5404;27-Nov-2026
-153886;-;INF2F0001131;The Wealth Company Liquid Fund;Regular Plan;Daily IDCW;1002;27-Nov-2026
-153888;INF2F0001149;-;The Wealth Company Liquid Fund;Regular Plan;Growth;1072.2483;27-Nov-2026
-153890;INF2F0001164;INF2F0001156;The Wealth Company Liquid Fund;Regular Plan;Monthly IDCW;1002.1892;27-Nov-2026
-153885;INF2F0001180;INF2F0001172;The Wealth Company Liquid Fund;Regular Plan;Weekly IDCW;1002.3892;27-Nov-2026
+153887;-;INF2F0001073;The Wealth Company Liquid Fund;Direct Plan;Daily IDCW;1002.0034;29-Nov-2026
+153883;INF2F0001081;-;The Wealth Company Liquid Fund;Direct Plan;Growth;1074.6319;29-Nov-2026
+153884;INF2F0001107;INF2F0001099;The Wealth Company Liquid Fund;Direct Plan;Monthly IDCW;1002.5987;29-Nov-2026
+153889;INF2F0001123;INF2F0001115;The Wealth Company Liquid Fund;Direct Plan;Weekly IDCW;1002.9307;29-Nov-2026
+153886;-;INF2F0001131;The Wealth Company Liquid Fund;Regular Plan;Daily IDCW;1002;29-Nov-2026
+153888;INF2F0001149;-;The Wealth Company Liquid Fund;Regular Plan;Growth;1072.6557;29-Nov-2026
+153890;INF2F0001164;INF2F0001156;The Wealth Company Liquid Fund;Regular Plan;Monthly IDCW;1002.5698;29-Nov-2026
+153885;INF2F0001180;INF2F0001172;The Wealth Company Liquid Fund;Regular Plan;Weekly IDCW;1002.7702;29-Nov-2026
  
 Trust Mutual Fund
  

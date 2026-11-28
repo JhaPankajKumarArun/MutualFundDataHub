@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 218,
+  "acceptedCodes": 278,
   "amcCount": 56,
   "amcUniverse": [
     {
@@ -137,9 +137,9 @@
     },
     {
       "amfiCodes": 579,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 60,
+      "catalogCodes": 60,
+      "codesWithMetrics": 60,
       "name": "HDFC Mutual Fund"
     },
     {
@@ -397,8 +397,8 @@
   ],
   "amfiCatalogStatus": "live",
   "amfiCodes": 14486,
-  "candidateCodes": 218,
-  "catalogCodes": 378,
+  "candidateCodes": 278,
+  "catalogCodes": 438,
   "documents": [
     {
       "adapter": "ppfas",
@@ -413,12 +413,17 @@
       "url": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
     },
     {
-      "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "adapter": "hdfc",
+      "candidateCodes": 60,
+      "distinctSchemes": 15,
+      "fieldCodeCounts": {
+        "aum": 60,
+        "averageAum": 36,
+        "inceptionDate": 56,
+        "schemeType": 32
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
     },
     {
