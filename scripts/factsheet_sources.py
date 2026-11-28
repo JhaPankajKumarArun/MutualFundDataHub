@@ -51,6 +51,7 @@ SOURCES={
 # Official document URLs already referenced by the application; fallback only,
 # not a substitute for discovering future monthly publications.
 FALLBACKS=[
+"https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
 "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/factsheet/2026/nov/Factsheet%20October%202026%20Active.pdf",
 "https://www.pgimindia.com/api/v1/brochure/about-us/image/Factsheet-October2026.pdf",
 "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf",
