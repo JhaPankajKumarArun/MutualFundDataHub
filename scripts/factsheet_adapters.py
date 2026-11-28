@@ -137,12 +137,12 @@ class HDFCAdapter(GenericAdapter):
                     if m:
                         key="averageAum" if x.startswith("Average for Month") else "aum"
                         if key not in fields:fields[key]={"value":float(m[1].replace(",","")),"unit":"Cr"}
-        if len(set(hits))!=1:return []
+        benchmark=hits[0] if len(set(hits))==1 else None
         if len(lines)>1 and lines[1].lower().startswith("an open ended"):
             fields["schemeType"]=re.split(r"\s{2,}",lines[1])[0]
         # Only explicit labels and units; schema validation follows in refresh.
         fields={**metrics(page),**expense_metrics(page),**fields}
-        return [(name,hits[0],fields)]
+        return [(name,benchmark,fields)] if benchmark or fields else []
 
 ADAPTERS={
     "files.hdfcfund.com":HDFCAdapter(),
