@@ -557,16 +557,16 @@ Open Ended Schemes(Debt Scheme - Liquid Fund)
  
 Bajaj Finserv Mutual Fund
  
-151835;-;INF0QA701029;Bajaj Finserv Liquid Fund;Direct Plan;Daily - IDCW;1034.6939;27-Nov-2026
-151838;INF0QA701078;INF0QA701045;Bajaj Finserv Liquid Fund;Direct Plan;Fortnightly - IDCW;1036.4651;27-Nov-2026
-151833;INF0QA701011;-;Bajaj Finserv Liquid Fund;Direct Plan;Growth;1255.7312;27-Nov-2026
-151836;INF0QA701086;INF0QA701052;Bajaj Finserv Liquid Fund;Direct Plan;Monthly - IDCW;1036.4622;27-Nov-2026
-151834;INF0QA701060;INF0QA701037;Bajaj Finserv Liquid Fund;Direct Plan;Weekly - IDCW;1035.3218;27-Nov-2026
-151839;-;INF0QA701136;Bajaj Finserv Liquid Fund;Regular Plan;Daily - IDCW;1033.8241;27-Nov-2026
-151841;INF0QA701151;INF0QA701110;Bajaj Finserv Liquid Fund;Regular Plan;Fortnightly - IDCW;1035.5340;27-Nov-2026
-151837;INF0QA701094;-;Bajaj Finserv Liquid Fund;Regular Plan;Growth;1248.1237;27-Nov-2026
-151842;INF0QA701169;INF0QA701128;Bajaj Finserv Liquid Fund;Regular Plan;Monthly - IDCW;1035.5322;27-Nov-2026
-151840;INF0QA701144;INF0QA701102;Bajaj Finserv Liquid Fund;Regular Plan;Weekly - IDCW;1034.4296;27-Nov-2026
+151835;-;INF0QA701029;Bajaj Finserv Liquid Fund;Direct Plan;Daily - IDCW;1034.6939;29-Nov-2026
+151838;INF0QA701078;INF0QA701045;Bajaj Finserv Liquid Fund;Direct Plan;Fortnightly - IDCW;1036.8565;29-Nov-2026
+151833;INF0QA701011;-;Bajaj Finserv Liquid Fund;Direct Plan;Growth;1256.2052;29-Nov-2026
+151836;INF0QA701086;INF0QA701052;Bajaj Finserv Liquid Fund;Direct Plan;Monthly - IDCW;1036.8535;29-Nov-2026
+151834;INF0QA701060;INF0QA701037;Bajaj Finserv Liquid Fund;Direct Plan;Weekly - IDCW;1035.7127;29-Nov-2026
+151839;-;INF0QA701136;Bajaj Finserv Liquid Fund;Regular Plan;Daily - IDCW;1033.8241;29-Nov-2026
+151841;INF0QA701151;INF0QA701110;Bajaj Finserv Liquid Fund;Regular Plan;Fortnightly - IDCW;1035.9135;29-Nov-2026
+151837;INF0QA701094;-;Bajaj Finserv Liquid Fund;Regular Plan;Growth;1248.5812;29-Nov-2026
+151842;INF0QA701169;INF0QA701128;Bajaj Finserv Liquid Fund;Regular Plan;Monthly - IDCW;1035.9117;29-Nov-2026
+151840;INF0QA701144;INF0QA701102;Bajaj Finserv Liquid Fund;Regular Plan;Weekly - IDCW;1034.8088;29-Nov-2026
  
 Bandhan Mutual Fund
  
@@ -1255,18 +1255,18 @@ Aditya Birla Sun Life Mutual Fund
  
 Bajaj Finserv Mutual Fund
  
-153437;INF0QA701AE3;-;Bajaj Finserv Overnight Fund;Direct Plan;Unclaimed less than 3 years IDCW Plan;1087.1552;27-Nov-2026
-153438;INF0QA701AF0;-;Bajaj Finserv Overnight Fund;Direct Plan;Unclaimed less than 3 years Redemption Plan;1093.1518;27-Nov-2026
-151843;-;INF0QA701185;Bajaj Finserv Overnight Fund;Direct Plan;Daily - IDCW;1033.1412;27-Nov-2026
-151850;INF0QA701235;INF0QA701201;Bajaj Finserv Overnight Fund;Direct Plan;Fortnightly - IDCW;1034.9136;27-Nov-2026
-151849;INF0QA701177;-;Bajaj Finserv Overnight Fund;Direct Plan;Growth;1223.2523;27-Nov-2026
-151845;INF0QA701243;INF0QA701219;Bajaj Finserv Overnight Fund;Direct Plan;Monthly - IDCW;1034.9369;27-Nov-2026
-151844;INF0QA701227;INF0QA701193;Bajaj Finserv Overnight Fund;Direct Plan;Weekly - IDCW;1033.7921;27-Nov-2026
-151852;-;INF0QA701292;Bajaj Finserv Overnight Fund;Regular Plan;Daily - IDCW;1032.8859;27-Nov-2026
-151847;INF0QA701318;INF0QA701276;Bajaj Finserv Overnight Fund;Regular Plan;Fortnightly - IDCW;1034.6618;27-Nov-2026
-151851;INF0QA701250;-;Bajaj Finserv Overnight Fund;Regular Plan;Growth;1221.1751;27-Nov-2026
-151848;INF0QA701326;INF0QA701284;Bajaj Finserv Overnight Fund;Regular Plan;Monthly - IDCW;1034.6418;27-Nov-2026
-151846;INF0QA701300;INF0QA701268;Bajaj Finserv Overnight Fund;Regular Plan;Weekly - IDCW;1033.5358;27-Nov-2026
+153437;INF0QA701AE3;-;Bajaj Finserv Overnight Fund;Direct Plan;Unclaimed less than 3 years IDCW Plan;1087.5000;29-Nov-2026
+153438;INF0QA701AF0;-;Bajaj Finserv Overnight Fund;Direct Plan;Unclaimed less than 3 years Redemption Plan;1093.4905;29-Nov-2026
+151843;-;INF0QA701185;Bajaj Finserv Overnight Fund;Direct Plan;Daily - IDCW;1033.1412;29-Nov-2026
+151850;INF0QA701235;INF0QA701201;Bajaj Finserv Overnight Fund;Direct Plan;Fortnightly - IDCW;1035.2340;29-Nov-2026
+151849;INF0QA701177;-;Bajaj Finserv Overnight Fund;Direct Plan;Growth;1223.6312;29-Nov-2026
+151845;INF0QA701243;INF0QA701219;Bajaj Finserv Overnight Fund;Direct Plan;Monthly - IDCW;1035.2582;29-Nov-2026
+151844;INF0QA701227;INF0QA701193;Bajaj Finserv Overnight Fund;Direct Plan;Weekly - IDCW;1034.1123;29-Nov-2026
+151852;-;INF0QA701292;Bajaj Finserv Overnight Fund;Regular Plan;Daily - IDCW;1032.8859;29-Nov-2026
+151847;INF0QA701318;INF0QA701276;Bajaj Finserv Overnight Fund;Regular Plan;Fortnightly - IDCW;1034.9795;29-Nov-2026
+151851;INF0QA701250;-;Bajaj Finserv Overnight Fund;Regular Plan;Growth;1221.5500;29-Nov-2026
+151848;INF0QA701326;INF0QA701284;Bajaj Finserv Overnight Fund;Regular Plan;Monthly - IDCW;1034.9600;29-Nov-2026
+151846;INF0QA701300;INF0QA701268;Bajaj Finserv Overnight Fund;Regular Plan;Weekly - IDCW;1033.8545;29-Nov-2026
  
 Bandhan Mutual Fund
  
@@ -12924,7 +12924,7 @@ Aditya Birla Sun Life Mutual Fund
  
 Bajaj Finserv Mutual Fund
  
-152638;INF0QA701854;-;Bajaj Finserv Nifty 1D Rate Liquid ETF - Growth;;;1109.7698;27-Nov-2026
+152638;INF0QA701854;-;Bajaj Finserv Nifty 1D Rate Liquid ETF - Growth;;;1110.1073;29-Nov-2026
 152356;INF0QA701722;-;Bajaj Finserv Nifty 50 ETF;;;264.0253;27-Nov-2026
 152357;INF0QA701714;-;Bajaj Finserv Nifty Bank ETF;;;64.1714;27-Nov-2026
  

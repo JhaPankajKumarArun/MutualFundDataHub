@@ -414,6 +414,15 @@
     },
     {
       "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+    },
+    {
+      "adapter": "generic",
       "candidateCodes": 4,
       "distinctSchemes": 1,
       "fieldCodeCounts": {
@@ -641,6 +650,14 @@
       "url": "https://downloads.njmutualfund.com/downloads.php"
     },
     {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+    },
+    {
       "configuredAMCs": [
         "Nippon India"
       ],
@@ -819,14 +836,9 @@
         "Edelweiss"
       ],
       "datedLinks": 0,
-      "pdfLinks": 19,
-      "status": "no_dated_pdf",
-      "unrecognizedDateSamples": [
-        {
-          "title": "Edelweiss Factsheet - November 2026",
-          "url": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__November_2026_13112026161651.pdf"
-        }
-      ],
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
       "url": "https://www.edelweissmf.com/downloads/factsheets"
     },
     {
