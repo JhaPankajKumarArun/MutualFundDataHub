@@ -8,15 +8,16 @@ def merge_candidates(rows):
     rows=[r for r in rows if r["verifiedAsOf"]==latest]
     normalize=lambda s: re.sub(r"[^a-z0-9]+"," ",s.lower()).strip()
     benchmarks={normalize(r["name"]):r["name"] for r in rows if r.get("name")}
-    if len(benchmarks)>1:
+    if len(benchmarks)>1 or any(r.get("benchmarkStatus")=="conflicting" for r in rows):
         benchmark=None
     else:
         benchmark=next(iter(benchmarks.values()),None)
     chosen=dict(max(rows,key=lambda r:len(r["metrics"])))
     chosen["name"]=benchmark
+    chosen["benchmarkStatus"]="conflicting" if len(benchmarks)>1 or any(r.get("benchmarkStatus")=="conflicting" for r in rows) else "validated" if benchmark else "missing"
     metrics={}
     provenance={}
-    conflicts=set()
+    conflicts={k for row in rows for k in row.get("conflictingMetrics",[])}
     pages={}
     for row in rows:
         for key,value in row["metrics"].items():
