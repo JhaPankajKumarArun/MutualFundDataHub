@@ -9,7 +9,9 @@ def build_catalog(prior, amcs):
         snapshots={}
         for date,record in {**row.get("history",{}),row["verifiedAsOf"]:row}.items():
             snapshots[date]={"source":record["source"],"benchmark":record["name"],
-                "metrics":validate_fields(record.get("metrics",{}),date)}
+                "metrics":validate_fields(record.get("metrics",{}),date),
+                "metricSources":record.get("metricSources",{}),
+                "conflictingMetrics":record.get("conflictingMetrics",[])}
         schemes[code]={"amc":owners[code],"isins":row.get("isins",[]),
             "latestReportingDate":row["verifiedAsOf"],"snapshots":snapshots}
     return {"schema":1,"kind":"public-fund-intelligence","schemes":schemes}
