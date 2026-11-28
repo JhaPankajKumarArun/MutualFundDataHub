@@ -17,16 +17,20 @@ def merge_candidates(rows):
     metrics={}
     provenance={}
     conflicts=set()
+    pages={}
     for row in rows:
         for key,value in row["metrics"].items():
             if key in metrics and metrics[key]!=value:
                 conflicts.add(key)
             else:
                 metrics[key]=value
-                provenance.setdefault(key,set()).add(row["source"])
+                provenance.setdefault(key,set()).update(row.get("metricSources",{}).get(key,[row["source"]]))
+                for p in row.get("metricPages",{}).get(key,[]):
+                    pages.setdefault(key,set()).add((p["source"],p["page"]))
     for key in conflicts:
         metrics.pop(key,None)
         provenance.pop(key,None)
+    chosen["metricPages"]={k:[{"source":u,"page":p} for u,p in sorted(v)] for k,v in pages.items() if k in metrics}
     chosen["metrics"]=metrics
     chosen["metricSources"]={k:sorted(v) for k,v in provenance.items()}
     chosen["conflictingMetrics"]=sorted(conflicts)
