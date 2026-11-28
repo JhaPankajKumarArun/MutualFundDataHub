@@ -70,6 +70,8 @@ def main():
     print("AMFI normalized schemes:",len(names),flush=True)
     print("HSBC catalog names:",[n for n in names if n.startswith("hsbc ")],flush=True)
     prior=json.loads(ROOT.read_text()) if ROOT.exists() else {"schema":1,"schemes":{}}
+    checkpoints=prior.setdefault("hsbcHistoricalDocuments",{})
+    historical_budget=6
     pages=set(SOURCES.values()) | set(FALLBACKS)
     try:
         for u,t in links(DIRECTORY):
@@ -89,7 +91,14 @@ def main():
             if not dated:continue
             newest=max(d for d,u in dated)
             for date,u in sorted(set(dated),reverse=True):
-                if (date!=newest and url!=SOURCES.get("HSBC")) or date>dt.date.today():continue
+                historical=date!=newest
+                if date>dt.date.today():continue
+                if historical:
+                    if url!=SOURCES.get("HSBC"):continue
+                    key=date.isoformat()+"|"+u
+                    if key in checkpoints or historical_budget<=0:continue
+                    historical_budget-=1
+                print("Processing document:",date,u,flush=True)
                 doc={'url':u,'status':'downloading'}
                 report['documents'].append(doc)
                 try:
@@ -144,6 +153,8 @@ def main():
                                 for key in fields:field_codes.setdefault(key,set()).add(code)
                                 found.setdefault(code,[]).append({"name":value,"isins":isins,"source":u,"verifiedAsOf":asof,"metrics":fields,"metricPages":{k:[{"source":u,"page":page_number}] for k in fields}})
                     doc.update(status="extracted" if codes else "no_matches",adapter=adapter.name,reportingMonth=asof,distinctSchemes=len(matched_names),candidateCodes=len(codes),fieldCodeCounts={k:len(v) for k,v in field_codes.items()})
+                    if historical and codes and coverage:
+                        checkpoints[key]={"reportingMonth":asof,"codes":len(codes)}
                     if adapter.name=="hdfc":doc["rejectedProfiles"]=rejected_profiles
                     print("Matched pages:",matched_pages,"adapter:",adapter.name,"distinct schemes:",len(matched_names),"fields:",sorted(coverage),flush=True)
                 except (requests.RequestException, subprocess.SubprocessError, OSError, ValueError) as exc:
@@ -187,6 +198,8 @@ def main():
         extracted=codes & set(found)
         stored={code for code in codes if prior["schemes"].get(code,{}).get("metrics")}
         report["hdfcSchemeInventory"].append({"normalizedName":name,"amfiCodes":sorted(codes),"candidateCodes":sorted(extracted),"codesWithMetrics":sorted(stored),"missingCodes":sorted(codes-stored)})
+    report["hsbcHistoricalCheckpointCount"]=len(checkpoints)
+    report["hsbcHistoricalAttempts"]=6-historical_budget
     report["amcCount"]=len(amcs)
     report["unclassifiedAmfiCodes"]=len({code for entries in names.values() for code,_ in entries}-set().union(*amcs.values()))
     report.update(acceptedCodes=accepted,candidateCodes=len(found),catalogCodes=len(prior["schemes"]),amfiCodes=len({code for entries in names.values() for code,_ in entries}))
