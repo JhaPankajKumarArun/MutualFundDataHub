@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - scripts/extract_document.py
+      - scripts/hsbc_sections.py
       - scripts/test_extract_document.py
       - .github/workflows/hsbc-reference-parser.yml
 permissions:
@@ -26,6 +27,10 @@ jobs:
         run: |
           python scripts/extract_document.py reference.pdf raw.json
           python -c 'import json; d=json.load(open("raw.json")); assert d["pageCount"] == 195, d["pageCount"]; assert d["coverage"]["pagesProcessed"] == d["pageCount"]; json.dump({"sha256":d["sha256"],"coverage":d["coverage"],"pageCount":d["pageCount"]},open("coverage.json","w"),indent=2)'
+      - name: Index scheme sections
+        run: |
+          python scripts/hsbc_sections.py raw.json sections.json
+          python -c 'import json; d=json.load(open("sections.json")); c=json.load(open("coverage.json")); c["sections"]=d["coverage"]; c["candidateNames"]=[s["name"] for s in d["sections"]]; json.dump(c,open("coverage.json","w"),indent=2); print(json.dumps(c,indent=2)); assert d["coverage"]["assignedPages"]+d["coverage"]["unassignedPages"]==d["coverage"]["totalPages"]'
       - uses: actions/upload-artifact@v4
         with:
           name: hsbc-reference-coverage
