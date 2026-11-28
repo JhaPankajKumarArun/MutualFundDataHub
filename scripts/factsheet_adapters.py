@@ -118,7 +118,11 @@ class HDFCAdapter(GenericAdapter):
         matches={n for n in titles if n in names and n.startswith("hdfc ")}
         if len(matches)!=1:return []
         name=next(iter(matches))
-        if not any(re.match(r"FUND DETAILS\b",x,re.I) for x in lines[:25]):return []
+        if not any(re.match(r"FUND DETAILS\b",x,re.I) for x in lines[:25]):
+            # Continuation pages must repeat the exact scheme heading and a known section.
+            if not any(re.match(r"(?:Major Changes w\.r\.t previous month|QUANTITATIVE MEASURES|EXPENSE RATIO)\b",x,re.I) for x in lines):return []
+            fields={**metrics(page),**expense_metrics(page)}
+            return [(name,None,fields)] if fields else []
         hits=[]
         fields={}
         for i,line in enumerate(lines):
