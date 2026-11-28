@@ -9528,13 +9528,129 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01AM7"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "schemeType": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 5445.82
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 5499.91
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.985
+                        },
+                        "inceptionDate": "2004-09-17",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 3.0
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 2.84
+                        },
+                        "schemeType": "An open ended scheme investing in equity, arbitrage and debt",
+                        "stddev": {
+                          "unit": "%",
+                          "value": 5.365
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01AM7"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 57,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "schemeType": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 57,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -9938,14 +10054,131 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01AK1",
+                        "INF179K01AL9"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "schemeType": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 5445.82
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 5499.91
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.985
+                        },
+                        "inceptionDate": "2004-09-17",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 3.0
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 2.84
+                        },
+                        "schemeType": "An open ended scheme investing in equity, arbitrage and debt",
+                        "stddev": {
+                          "unit": "%",
+                          "value": 5.365
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01AK1",
                     "INF179K01AL9"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 57,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "schemeType": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 57,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -16584,13 +16817,119 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01AE4"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 3072.69
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 3084.82
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 1.167
+                        },
+                        "inceptionDate": "2003-12-26",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 4.71
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 4.47
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 4.708
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01AE4"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -16960,14 +17299,121 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01AA2",
+                        "INF179K01AB0"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 3072.69
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 3084.82
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 1.167
+                        },
+                        "inceptionDate": "2003-12-26",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 4.71
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 4.47
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 4.708
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01AA2",
                     "INF179K01AB0"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -17340,14 +17786,121 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01AC8",
+                        "INF179K01AD6"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 3072.69
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 3084.82
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 1.167
+                        },
+                        "inceptionDate": "2003-12-26",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 4.71
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 4.47
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 4.708
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01AC8",
                     "INF179K01AD6"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -24054,14 +24607,121 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01AN5",
+                        "INF179K01AO3"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 5685.81
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 5738.76
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.776
+                        },
+                        "inceptionDate": "2005-08-17",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 3.42
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 3.24
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 8.12
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01AN5",
                     "INF179K01AO3"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 54,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 54,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -24434,13 +25094,119 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01AP0"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 5685.81
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 5738.76
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.776
+                        },
+                        "inceptionDate": "2005-08-17",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 3.42
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 3.24
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 8.12
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01AP0"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 54,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 54,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -58826,13 +59592,119 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01XE6"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 3072.69
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 3084.82
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 1.167
+                        },
+                        "inceptionDate": "2003-12-26",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 4.71
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 4.47
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 4.708
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01XE6"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -59202,14 +60074,121 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01XF3",
+                        "INF179K01XG1"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 3072.69
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 3084.82
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 1.167
+                        },
+                        "inceptionDate": "2003-12-26",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 4.71
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 4.47
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 4.708
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01XF3",
                     "INF179K01XG1"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -59582,14 +60561,121 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01XH9",
+                        "INF179K01XI7"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 3072.69
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 3084.82
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 1.167
+                        },
+                        "inceptionDate": "2003-12-26",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 4.71
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 4.47
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 4.708
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01XH9",
                     "INF179K01XI7"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 58,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 59,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -59962,13 +61048,129 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01XT4"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "schemeType": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 5445.82
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 5499.91
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.985
+                        },
+                        "inceptionDate": "2004-09-17",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 3.0
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 2.84
+                        },
+                        "schemeType": "An open ended scheme investing in equity, arbitrage and debt",
+                        "stddev": {
+                          "unit": "%",
+                          "value": 5.365
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01XT4"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 57,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "schemeType": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 57,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -60372,14 +61574,131 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01XR8",
+                        "INF179K01XS6"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "schemeType": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 5445.82
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 5499.91
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.985
+                        },
+                        "inceptionDate": "2004-09-17",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 3.0
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 2.84
+                        },
+                        "schemeType": "An open ended scheme investing in equity, arbitrage and debt",
+                        "stddev": {
+                          "unit": "%",
+                          "value": 5.365
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01XR8",
                     "INF179K01XS6"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 57,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "schemeType": [
+                      {
+                        "page": 56,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 57,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -60786,14 +62105,121 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01XU2",
+                        "INF179K01XV0"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 5685.81
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 5738.76
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.776
+                        },
+                        "inceptionDate": "2005-08-17",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 3.42
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 3.24
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 8.12
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01XU2",
                     "INF179K01XV0"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 54,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 54,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -61166,13 +62592,119 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179K01XW8"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 5685.81
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 5738.76
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.776
+                        },
+                        "inceptionDate": "2005-08-17",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 3.42
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 3.24
+                        },
+                        "stddev": {
+                          "unit": "%",
+                          "value": 8.12
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179K01XW8"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 54,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 53,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 54,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -90350,14 +91882,95 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KA1GA4",
+                        "INF179KA1GB2"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 7573.52
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 7594.32
+                        },
+                        "inceptionDate": "2014-03-25",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 2.04
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 1.93
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KA1GA4",
                     "INF179KA1GB2"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -90638,13 +92251,93 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KA1FZ3"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 7573.52
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 7594.32
+                        },
+                        "inceptionDate": "2014-03-25",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 2.04
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 1.93
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KA1FZ3"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -90922,14 +92615,95 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KA1GD8",
+                        "INF179KA1GE6"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 7573.52
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 7594.32
+                        },
+                        "inceptionDate": "2014-03-25",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 2.04
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 1.93
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KA1GD8",
                     "INF179KA1GE6"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -91210,13 +92984,93 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KA1GC0"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 7573.52
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 7594.32
+                        },
+                        "inceptionDate": "2014-03-25",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 2.04
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 1.93
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KA1GC0"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -97488,14 +99342,95 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KA1I61",
+                        "INF179KA1I53"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 7573.52
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 7594.32
+                        },
+                        "inceptionDate": "2014-03-25",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 2.04
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 1.93
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KA1I61",
                     "INF179KA1I53"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -97776,14 +99711,95 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "missing",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KA1I87",
+                        "INF179KA1I79"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "macaulayDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "modifiedDuration": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 7573.52
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 7594.32
+                        },
+                        "inceptionDate": "2014-03-25",
+                        "macaulayDuration": {
+                          "unit": "Years",
+                          "value": 2.04
+                        },
+                        "modifiedDuration": {
+                          "unit": "Years",
+                          "value": 1.93
+                        }
+                      },
+                      "name": null,
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KA1I87",
                     "INF179KA1I79"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 106,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "macaulayDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "modifiedDuration": [
+                      {
+                        "page": 107,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -130070,14 +132086,105 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "validated",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KC1AV1",
+                        "INF179KC1AW9"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "schemeType": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 1061.03
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 1075.68
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.972
+                        },
+                        "inceptionDate": "2017-12-06",
+                        "schemeType": "An open ended equity scheme investing in housing and allied activities theme",
+                        "stddev": {
+                          "unit": "%",
+                          "value": 18.314
+                        }
+                      },
+                      "name": "Nifty Housing Index TRI",
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KC1AV1",
                     "INF179KC1AW9"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 38,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "schemeType": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 38,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -130392,14 +132499,105 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "validated",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KC1AY5",
+                        "INF179KC1AZ2"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "schemeType": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 1061.03
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 1075.68
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.972
+                        },
+                        "inceptionDate": "2017-12-06",
+                        "schemeType": "An open ended equity scheme investing in housing and allied activities theme",
+                        "stddev": {
+                          "unit": "%",
+                          "value": 18.314
+                        }
+                      },
+                      "name": "Nifty Housing Index TRI",
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KC1AY5",
                     "INF179KC1AZ2"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 38,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "schemeType": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 38,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -130714,13 +132912,103 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "validated",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KC1AX7"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "schemeType": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 1061.03
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 1075.68
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.972
+                        },
+                        "inceptionDate": "2017-12-06",
+                        "schemeType": "An open ended equity scheme investing in housing and allied activities theme",
+                        "stddev": {
+                          "unit": "%",
+                          "value": 18.314
+                        }
+                      },
+                      "name": "Nifty Housing Index TRI",
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KC1AX7"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 38,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "schemeType": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 38,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
@@ -131032,13 +133320,103 @@
           "conflictingMetrics": [],
           "history": {
             "2026-10-31": {
+              "benchmarkStatus": "validated",
               "conflictingMetrics": [],
               "history": {
                 "2026-10-31": {
                   "conflictingMetrics": [],
+                  "history": {
+                    "2026-10-31": {
+                      "conflictingMetrics": [],
+                      "isins": [
+                        "INF179KC1AU3"
+                      ],
+                      "metricSources": {
+                        "aum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "averageAum": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "beta": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "inceptionDate": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "schemeType": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ],
+                        "stddev": [
+                          "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                        ]
+                      },
+                      "metrics": {
+                        "aum": {
+                          "unit": "Cr",
+                          "value": 1061.03
+                        },
+                        "averageAum": {
+                          "unit": "Cr",
+                          "value": 1075.68
+                        },
+                        "beta": {
+                          "unit": "",
+                          "value": 0.972
+                        },
+                        "inceptionDate": "2017-12-06",
+                        "schemeType": "An open ended equity scheme investing in housing and allied activities theme",
+                        "stddev": {
+                          "unit": "%",
+                          "value": 18.314
+                        }
+                      },
+                      "name": "Nifty Housing Index TRI",
+                      "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+                      "verifiedAsOf": "2026-10-31"
+                    }
+                  },
                   "isins": [
                     "INF179KC1AU3"
                   ],
+                  "metricPages": {
+                    "aum": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "averageAum": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "beta": [
+                      {
+                        "page": 38,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "inceptionDate": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "schemeType": [
+                      {
+                        "page": 37,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ],
+                    "stddev": [
+                      {
+                        "page": 38,
+                        "source": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+                      }
+                    ]
+                  },
                   "metricSources": {
                     "aum": [
                       "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"

@@ -696,18 +696,18 @@ ICICI Prudential Mutual Fund
  
 ITI Mutual Fund
  
-147161;INF00XX01366;INF00XX01333;ITI Liquid Fund;Direct Plan;Annually IDCW Option;1493.3199;27-Nov-2026
-147158;-;INF00XX01291;ITI Liquid Fund;Direct Plan;Daily IDCW Option;1000.9964;27-Nov-2026
+147161;INF00XX01366;INF00XX01333;ITI Liquid Fund;Direct Plan;Annually IDCW Option;1493.5787;28-Nov-2026
+147158;-;INF00XX01291;ITI Liquid Fund;Direct Plan;Daily IDCW Option;1000.9964;28-Nov-2026
 147160;INF00XX01341;INF00XX01317;ITI Liquid Fund;Direct Plan;Fortnightly IDCW Option;1003.0408;24-Aug-2026
-147157;INF00XX01283;-;ITI Liquid Fund;Direct Plan;Growth Option;1491.3405;27-Nov-2026
-147163;INF00XX01358;INF00XX01325;ITI Liquid Fund;Direct Plan;Monthly IDCW Option;1001.0799;27-Nov-2026
-147159;-;INF00XX01309;ITI Liquid Fund;Direct Plan;Weekly IDCW Option;1001.3833;27-Nov-2026
-147162;INF00XX01275;INF00XX01242;ITI Liquid Fund;Regular Plan;Annually IDCW Option;1486.7100;27-Nov-2026
-147154;-;INF00XX01200;ITI Liquid Fund;Regular Plan;Daily IDCW Option;1001.0000;27-Nov-2026
-147155;INF00XX01259;INF00XX01226;ITI Liquid Fund;Regular Plan;Fortnightly Income Distribution cum capital withdrawal option Option;1001.0777;27-Nov-2026
-147153;INF00XX01192;-;ITI Liquid Fund;Regular Plan;Growth Option;1476.1983;27-Nov-2026
-147156;INF00XX01267;INF00XX01234;ITI Liquid Fund;Regular Plan;Monthly IDCW Option;1000.3846;27-Nov-2026
-147164;-;INF00XX01218;ITI Liquid Fund;Regular Plan;Weekly IDCW Option;1001.3773;27-Nov-2026
+147157;INF00XX01283;-;ITI Liquid Fund;Direct Plan;Growth Option;1491.5989;28-Nov-2026
+147163;INF00XX01358;INF00XX01325;ITI Liquid Fund;Direct Plan;Monthly IDCW Option;1001.2533;28-Nov-2026
+147159;-;INF00XX01309;ITI Liquid Fund;Direct Plan;Weekly IDCW Option;1001.5567;28-Nov-2026
+147162;INF00XX01275;INF00XX01242;ITI Liquid Fund;Regular Plan;Annually IDCW Option;1486.9913;28-Nov-2026
+147154;-;INF00XX01200;ITI Liquid Fund;Regular Plan;Daily IDCW Option;1001.0000;28-Nov-2026
+147155;INF00XX01259;INF00XX01226;ITI Liquid Fund;Regular Plan;Fortnightly Income Distribution cum capital withdrawal option Option;1001.2492;28-Nov-2026
+147153;INF00XX01192;-;ITI Liquid Fund;Regular Plan;Growth Option;1476.4509;28-Nov-2026
+147156;INF00XX01267;INF00XX01234;ITI Liquid Fund;Regular Plan;Monthly IDCW Option;1000.3846;28-Nov-2026
+147164;-;INF00XX01218;ITI Liquid Fund;Regular Plan;Weekly IDCW Option;1001.5486;28-Nov-2026
  
 LIC Mutual Fund
  
@@ -1374,17 +1374,17 @@ ICICI Prudential Mutual Fund
 ITI Mutual Fund
  
 147707;INF00XX01648;INF00XX01614;ITI Overnight Fund;Direct Plan;Annual IDCW Option;1029.0900;24-Aug-2026
-147708;-;INF00XX01572;ITI Overnight Fund;Direct Plan;Daily IDCW Option;1000.5080;27-Nov-2026
+147708;-;INF00XX01572;ITI Overnight Fund;Direct Plan;Daily IDCW Option;1000.6640;28-Nov-2026
 147710;INF00XX01622;INF00XX01598;ITI Overnight Fund;Direct Plan;Fortnightly IDCW Option;1002.6798;24-Aug-2026
-147713;INF00XX01564;-;ITI Overnight Fund;Direct Plan;Growth Option;1408.3771;27-Nov-2026
-147717;INF00XX01630;INF00XX01606;ITI Overnight Fund;Direct Plan;Monthly IDCW Option;1001.1528;27-Nov-2026
-147711;-;INF00XX01580;ITI Overnight Fund;Direct Plan;Weekly IDCW option;1001.4450;27-Nov-2026
+147713;INF00XX01564;-;ITI Overnight Fund;Direct Plan;Growth Option;1408.5944;28-Nov-2026
+147717;INF00XX01630;INF00XX01606;ITI Overnight Fund;Direct Plan;Monthly IDCW Option;1001.3072;28-Nov-2026
+147711;-;INF00XX01580;ITI Overnight Fund;Direct Plan;Weekly IDCW option;1001.6005;28-Nov-2026
 147715;INF00XX01556;INF00XX01523;ITI Overnight Fund;Regular Plan;Annual IDCW Option;1015.1960;17-May-2026
-147709;-;INF00XX01481;ITI Overnight Fund;Regular Plan;Daily IDCW Option;1001.0000;27-Nov-2026
-147716;INF00XX01531;INF00XX01507;ITI Overnight Fund;Regular Plan;Fortnightly IDCW Option;1001.1582;27-Nov-2026
-147714;INF00XX01473;-;ITI Overnight Fund;Regular Plan;Growth Option;1398.4950;27-Nov-2026
-147718;INF00XX01549;INF00XX01515;ITI Overnight Fund;Regular Plan;Monthly IDCW Option;1001.1506;27-Nov-2026
-147712;-;INF00XX01499;ITI Overnight Fund;Regular Plan;Weekly IDCW Option;1001.4345;27-Nov-2026
+147709;-;INF00XX01481;ITI Overnight Fund;Regular Plan;Daily IDCW Option;1001.0000;28-Nov-2026
+147716;INF00XX01531;INF00XX01507;ITI Overnight Fund;Regular Plan;Fortnightly IDCW Option;1001.3172;28-Nov-2026
+147714;INF00XX01473;-;ITI Overnight Fund;Regular Plan;Growth Option;1398.7077;28-Nov-2026
+147718;INF00XX01549;INF00XX01515;ITI Overnight Fund;Regular Plan;Monthly IDCW Option;1001.3028;28-Nov-2026
+147712;-;INF00XX01499;ITI Overnight Fund;Regular Plan;Weekly IDCW Option;1001.5869;28-Nov-2026
  
 Kotak Mahindra Mutual Fund
  

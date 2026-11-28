@@ -4750,7 +4750,7 @@
       "configuredAMCs": [
         "Nippon India"
       ],
-      "datedLinks": 106,
+      "datedLinks": 103,
       "pdfLinks": 180,
       "status": "discovered",
       "unrecognizedDateSamples": [
@@ -4978,10 +4978,22 @@
       "configuredAMCs": [
         "Helios"
       ],
-      "datedLinks": 35,
+      "datedLinks": 32,
       "pdfLinks": 457,
       "status": "discovered",
       "unrecognizedDateSamples": [
+        {
+          "title": "October 2023",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2023/11/Helios-MF-Factsheet-October-2023-1.pdf"
+        },
+        {
+          "title": "July 2024",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2024/08/Helios-MF-Monthly-Factsheet-July-2024-1.pdf"
+        },
+        {
+          "title": "August 2024",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2024/09/Helios-MF-Monthly-Factsheet-August2024-1.pdf"
+        },
         {
           "title": "October 31, 2025",
           "url": "https://www.heliosmf.in/wp-content/uploads/2025/11/Helios-Mutual-Fund-Factsheet_Oct25-Perf.pdf"
@@ -5017,18 +5029,6 @@
         {
           "title": "June 30, 2026",
           "url": "https://www.heliosmf.in/wp-content/uploads/2026/07/Performance-Helios-Factsheet_Jun26.pdf"
-        },
-        {
-          "title": "July 31, 2026",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/08/performance-helios-factsheet-jul26.pdf"
-        },
-        {
-          "title": "August 31, 2026",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/09/performance-helios-mutual-fund-factsheet-aug26.pdf"
-        },
-        {
-          "title": "September 30, 2026",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/10/performance-helios-mutual-fund-factsheet-sep26.pdf"
         }
       ],
       "url": "https://www.heliosmf.in/downloads/"
@@ -5145,7 +5145,7 @@
       "configuredAMCs": [
         "Old Bridge"
       ],
-      "datedLinks": 26,
+      "datedLinks": 23,
       "pdfLinks": 37,
       "status": "discovered",
       "unrecognizedDateSamples": [
@@ -5172,6 +5172,18 @@
         {
           "title": "Download",
           "url": "https://oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_f1a71a6cfc.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://oldbridgemf.com/uploads/OLD_BRIDGE_Mutual_Fund_Factsheet_April_2025_5c88fc8f77.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://oldbridgemf.com/uploads/Old_Bridge_Mutual_Fund_Factsheet_January_2025_7fd056194c.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://oldbridgemf.com/uploads/Old_Bridge_Mutual_Fund_Factsheet_June_2025_5c6ed229be.pdf"
         },
         {
           "title": "Download",
