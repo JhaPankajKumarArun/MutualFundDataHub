@@ -27,3 +27,29 @@ class MergeTests(unittest.TestCase):
     def test_no_cross_period(self):
         r=merge_candidates([self.row({"aum":1}),self.row({"beta":2},date="2026-09-30")])
         self.assertEqual(r["metrics"],{"aum":1})
+
+    def test_conflict_survives_refresh(self):
+        old=merge_candidates([self.row({"aum":1}),self.row({"aum":2},name="Other")])
+        result=merge_candidates([old,self.row({"aum":1})])
+        self.assertNotIn("aum",result["metrics"])
+        self.assertEqual(result["conflictingMetrics"],["aum"])
+        self.assertEqual(result["benchmarkStatus"],"conflicting")
+        self.assertIsNone(result["name"])
+
+    def test_page_provenance_survives_refresh(self):
+        a=self.row({"aum":1})
+        a["metricPages"]={"aum":[{"source":"a","page":7}]}
+        b=self.row({"aum":1},"b")
+        b["metricPages"]={"aum":[{"source":"b","page":8}]}
+        result=merge_candidates([merge_candidates([a,b]),a])
+        self.assertEqual(result["metricPages"]["aum"],[{"source":"a","page":7},{"source":"b","page":8}])
+        self.assertEqual(result["metricSources"]["aum"],["a","b"])
+
+    def test_field_quality(self):
+        from factsheet_catalog import field_quality
+        row=self.row({"aum":{"value":1,"unit":"Cr"}})
+        row["conflictingMetrics"]=["beta"]
+        quality=field_quality(row,row["verifiedAsOf"])
+        self.assertEqual(quality["aum"],"validated")
+        self.assertEqual(quality["beta"],"conflicting")
+        self.assertEqual(quality["sharpe"],"missing")
