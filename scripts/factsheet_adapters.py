@@ -111,15 +111,18 @@ class HDFCAdapter(GenericAdapter):
         from datetime import datetime
         lines=[x.strip() for x in page.splitlines() if x.strip()]
         if not lines:return []
-        name=norm(re.split(r"\s{2,}",lines[0])[0])
-        if name not in names or not name.startswith("hdfc "):return []
-        if not any(re.match(r"FUND DETAILS\b",x,re.I) for x in lines[:15]):return []
+        # Page headers can precede the scheme title; require an exact unique catalog match.
+        titles={norm(re.split(r"\s{2,}",line)[0]) for line in lines[:6]}
+        matches={n for n in titles if n in names and n.startswith("hdfc ")}
+        if len(matches)!=1:return []
+        name=next(iter(matches))
+        if not any(re.match(r"FUND DETAILS\b",x,re.I) for x in lines[:25]):return []
         hits=[]
         fields={}
         for i,line in enumerate(lines):
             if re.match(r"#Benchmark Name\b",line,re.I) and i+1<len(lines):
                 v=re.split(r"\s{2,}",lines[i+1])[0]
-                if re.fullmatch(r"(?:Nifty|BSE)[ A-Za-z0-9&:./-]+\s*\(TRI\)",v,re.I):
+                if re.fullmatch(r"(?:Nifty|BSE|CRISIL|IBX)[ A-Za-z0-9&:./+%()-]+\s*\(TRI\)",v,re.I):
                     hits.append(re.sub(r"\s*\(TRI\)$"," TRI",v,flags=re.I))
             if re.match(r"Date Of Inception / Allotment",line,re.I):
                 for x in lines[i+1:i+4]:
