@@ -29,15 +29,27 @@ UNITS = {"%": ("%", 1), "bps": ("%", Decimal("0.01")),
          "crore": ("INR", 10000000), "crores": ("INR", 10000000),
          "lakh": ("INR", 100000), "lakhs": ("INR", 100000)}
 
+ALIASES = {
+    "annualised standard deviation": "standard deviation",
+    "annualized standard deviation": "standard deviation",
+    "portfolio turnover": "portfolio turnover ratio",
+    "ytm": "yield to maturity",
+    "sharpe": "sharpe ratio",
+}
+def canonical_label(value):
+    label = " ".join((value or "").casefold().split())
+    label = re.sub(r"\s*[\(\[]\s*(?:%|years?|annualised|annualized)\s*[\)\]]\s*$", "", label)
+    return ALIASES.get(label, label)
+
 def normalize(o):
     result = dict(o)
-    label = " ".join((o.get("originalLabel") or "").casefold().split())
+    label = canonical_label(o.get("originalLabel"))
     field = REGISTRY.get(label)
     result["canonicalField"] = field[0] if field else None
     result["normalizedValue"] = None
     result["normalizedUnit"] = None
     result["normalizationIssues"] = []
-    if o.get("kind") != "value_candidate" or not field:
+    if o.get("kind") not in ("value_candidate", "table_cell") or not field:
         return result
     value = o.get("numericText")
     unit = (o.get("unitCandidate") or "").casefold()
@@ -71,7 +83,28 @@ def normalize(o):
     return result
 
 def process(data):
-    observations = [normalize(o) for o in data["observations"]]
+    # Only associate a two-cell row with an exact recognized metric label.
+    # Do not infer plan or period from ambiguous multi-column tables.
+    rows = {}
+    for o in data["observations"]:
+        if o["kind"] == "table_cell":
+            source = o["source"]
+            loc = source["location"]
+            rows.setdefault((source["page"], loc[1], loc[2]), []).append(o)
+    labels = {}
+    for cells in rows.values():
+        cells.sort(key=lambda o: o["source"]["location"][3])
+        nonempty = [o for o in cells if (o.get("originalText") or "").strip()]
+        if len(nonempty) == 2:
+            label, value = nonempty
+            if canonical_label(label["originalText"]) in REGISTRY and value.get("numericText") is not None:
+                labels[value["id"]] = label
+    observations = []
+    for o in data["observations"]:
+        if o["id"] in labels:
+            label = labels[o["id"]]
+            o = dict(o, originalLabel=label["originalText"], labelSource=label["source"])
+        observations.append(normalize(o))
     return {"schema": 1, "observations": observations, "coverage": {
         "total": len(observations),
         "recognized": sum(o["canonicalField"] is not None for o in observations),
