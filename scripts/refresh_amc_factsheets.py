@@ -72,6 +72,8 @@ def main():
     prior=json.loads(ROOT.read_text()) if ROOT.exists() else {"schema":1,"schemes":{}}
     checkpoints=prior.setdefault("hsbcHistoricalDocuments",{})
     historical_budget=6
+    pending_checkpoints={}
+    initial_checkpoint_count=len(checkpoints)
     pages=set(SOURCES.values()) | set(FALLBACKS)
     try:
         for u,t in links(DIRECTORY):
@@ -99,7 +101,7 @@ def main():
                     if key in checkpoints or historical_budget<=0:continue
                     historical_budget-=1
                 print("Processing document:",date,u,flush=True)
-                doc={'url':u,'status':'downloading'}
+                doc={'url':u,'status':'downloading','historical':historical}
                 report['documents'].append(doc)
                 try:
                     response=load(u)
@@ -154,7 +156,7 @@ def main():
                                 found.setdefault(code,[]).append({"name":value,"isins":isins,"source":u,"verifiedAsOf":asof,"metrics":fields,"metricPages":{k:[{"source":u,"page":page_number}] for k in fields}})
                     doc.update(status="extracted" if codes else "no_matches",adapter=adapter.name,reportingMonth=asof,distinctSchemes=len(matched_names),candidateCodes=len(codes),fieldCodeCounts={k:len(v) for k,v in field_codes.items()})
                     if historical and codes and coverage:
-                        checkpoints[key]={"reportingMonth":asof,"codes":len(codes)}
+                        pending_checkpoints[key]=(doc,set(codes))
                     if adapter.name=="hdfc":doc["rejectedProfiles"]=rejected_profiles
                     print("Matched pages:",matched_pages,"adapter:",adapter.name,"distinct schemes:",len(matched_names),"fields:",sorted(coverage),flush=True)
                 except (requests.RequestException, subprocess.SubprocessError, OSError, ValueError) as exc:
@@ -198,16 +200,25 @@ def main():
         extracted=codes & set(found)
         stored={code for code in codes if prior["schemes"].get(code,{}).get("metrics")}
         report["hdfcSchemeInventory"].append({"normalizedName":name,"amfiCodes":sorted(codes),"candidateCodes":sorted(extracted),"codesWithMetrics":sorted(stored),"missingCodes":sorted(codes-stored)})
+    for key,(doc,codes) in pending_checkpoints.items():
+        month=doc["reportingMonth"]
+        persisted=sum(bool(prior["schemes"].get(code,{}).get("history",{}).get(month,{}).get("metrics")) for code in codes)
+        doc["persistedMetricCodes"]=persisted
+        doc["checkpointSaved"]=persisted>0
+        if persisted:
+            checkpoints[key]={"reportingMonth":month,"codes":persisted}
     report["hsbcHistoricalCheckpointCount"]=len(checkpoints)
+    report["hsbcHistoricalNewCheckpoints"]=len(checkpoints)-initial_checkpoint_count
+    report["hsbcHistoricalUncheckpointedAttempts"]=6-historical_budget-len(pending_checkpoints)+sum(not doc["checkpointSaved"] for doc,_ in pending_checkpoints.values())
     report["hsbcHistoricalAttempts"]=6-historical_budget
     report["amcCount"]=len(amcs)
     report["unclassifiedAmfiCodes"]=len({code for entries in names.values() for code,_ in entries}-set().union(*amcs.values()))
     report.update(acceptedCodes=accepted,candidateCodes=len(found),catalogCodes=len(prior["schemes"]),amfiCodes=len({code for entries in names.values() for code,_ in entries}))
     ROOT.parent.mkdir(parents=True,exist_ok=True)
-    ROOT.with_name("coverage.json").write_text(json.dumps(report,indent=2,sort_keys=True)+"\n")
     if not accepted:raise SystemExit("No unambiguous mappings extracted; prior catalog retained.")
     ROOT.parent.mkdir(parents=True,exist_ok=True)
     catalog=build_catalog(prior,amcs)
     ROOT.with_name("fund-intelligence.json").write_text(json.dumps(catalog,indent=2,sort_keys=True)+"\n")
     ROOT.write_text(json.dumps(prior,indent=2,sort_keys=True)+"\n")
+    ROOT.with_name("coverage.json").write_text(json.dumps(report,indent=2,sort_keys=True)+"\n")
 if __name__=="__main__":main()
