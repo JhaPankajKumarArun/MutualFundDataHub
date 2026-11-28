@@ -6,9 +6,13 @@
   "missingEvidence": [],
   "extraEvidence": [],
   "statuses": {
-    "unmapped": 67274
+    "unmapped": 67105,
+    "normalized_candidate": 169
   },
-  "normalizationIssues": {},
+  "normalizationIssues": {
+    "text_completeness_unverified": 131,
+    "date_unresolved": 88
+  },
   "visualReviewPages": [
     1,
     2,

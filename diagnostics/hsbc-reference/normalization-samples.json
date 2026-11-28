@@ -1684,11 +1684,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme predominantly investing in large cap stocks.",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "dd1c250007b3b564c5ed1e416631b4ff23244d20362bbef4cc133cdf77e3a977",
@@ -1717,10 +1719,12 @@
         ]
       },
       "status": "unmapped",
-      "canonicalField": null,
+      "canonicalField": "inceptionDate",
       "normalizedValue": null,
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "date_unresolved"
+      ]
     },
     {
       "id": "c63875c4f73f9dd093ab4ca792d1823f074fb87ed58f4bcea9680a8f9f63c283",
@@ -1748,11 +1752,13 @@
           269.3515625
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty 100 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "fa8009eb0be2e715d8b451a26161fe572a9b6b20cae542022f8b22abedfb618c",
@@ -1844,11 +1850,13 @@
           493.361572265625
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "5aff8798a268839eb8cf2dcc8a726758f6218ca90c5e47dad03ea3edf6d6f98d",
@@ -2036,11 +2044,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme investing in both large cap and mid cap stocks.",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "78cf34f12782cc1f66325372810ae4cbd534a8a515e57019521543aaa7880acf",
@@ -2068,9 +2078,9 @@
           255.2983856201172
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2019-03-28",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -2100,11 +2110,13 @@
           255.2983856201172
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "NIFTY Large Midcap 250 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "5faef38aa6f2ded784b64eea19a59c5f6b732f3391584c1e9f5659ea120a742a",
@@ -2196,11 +2208,13 @@
           510.3483581542969
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "df6d027e629d051828dca8b49d45cdd46b0ab1e23fd86ff66da7dacca178d1d8",
@@ -2388,11 +2402,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme predominantly investing in mid cap stocks.",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "cdbc87e2449dcc06b7a708a34f048e9e6d247d39ec3f9c3654bc9229f4852188",
@@ -2420,9 +2436,9 @@
           243.1533966064453
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2004-08-09",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -2452,11 +2468,13 @@
           243.1533966064453
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty Midcap 150 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "daa383bdc12a12dc995588dd51f338a65a2b5cbbeccee101bed49d7178791c09",
@@ -2548,11 +2566,13 @@
           506.62835693359375
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "85ecca4fcf6fc031208a23920e84f4456f707232c66077c520f4a379ec194c6b",
@@ -2740,11 +2760,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended dynamic equity scheme investing across large cap, mid cap, small cap stocks.",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "cfcea6fdda5323dd2229d9cb6150bc121f3fada5b5fb4d245554caf9dcfab796",
@@ -2772,9 +2794,9 @@
           243.1533966064453
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2004-02-24",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -2804,11 +2826,13 @@
           243.1533966064453
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "NIFTY 500 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "dcc7ea57701f11eb4f896e4c44b0aeaacb434fc4ab944f4e7671369edeaea956",
@@ -2900,11 +2924,13 @@
           506.62835693359375
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "de7d977e4a9cd92cc0a1a614fa3c5658fce731598d8516d2e60f0381de9a5ffd",
@@ -3092,11 +3118,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme investing across large cap, mid cap, small cap stocks.",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "ad5dd49d649dde3e7aab4ac70aa10ffe1f882d415c2797e9e7d8646dbfad620e",
@@ -3124,9 +3152,9 @@
           166.8215789794922
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2023-01-30",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -3156,11 +3184,13 @@
           248.0815887451172
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "NIFTY 500 Multicap 50:25:25",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "ce4b5d73e814f2c6431fca933387f922185e30d9f677c797e8a1f391e60ba38f",
@@ -3252,11 +3282,13 @@
           517.5615844726562
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If units redeemed or switched out are",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "5a179da18e0225a36bcdb10292e13f090d243496416a44375c4cb68a75bcb764",
@@ -3476,11 +3508,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme predominantly investing in small cap stocks",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "ab173d239659d0e29770874c6792e017a92fe9c92ecfdccda54855bf17599b6d",
@@ -3508,9 +3542,9 @@
           190.8215789794922
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2014-05-12",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -3540,11 +3574,13 @@
           263.68157958984375
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty Smallcap 250 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "bcc062ce7bdaea5fe6cb3227b6eac39d9e9dac9fdcd06672bc859b3abaef5d8c",
@@ -3636,11 +3672,13 @@
           494.85662841796875
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "9a206d4d8a0c5c9e0777f486b4193c863112411aec6d95917c2d6115ec764393",
@@ -3828,11 +3866,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme investing in maximum 30 stocks across market caps (i.e. Multi-Cap))",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "e2a2fa78a00f859a1d5ff7db75c1bfa205f963bd53177e7412dac3ca85d4bf43",
@@ -3860,9 +3900,9 @@
           255.0583953857422
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2020-07-22",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -3892,11 +3932,13 @@
           255.0583953857422
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty 500 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "3d0f82b5ba8c8532612d4a71d3d0b9078ec49d52d40c4dc45d4f9bfdc107e926",
@@ -3988,11 +4030,13 @@
           500.1183776855469
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "e1d68857df1dd3444ea7dcf997bd043c355ccb8375d54685b9ffe24fd00f4001",
@@ -4149,10 +4193,12 @@
         ]
       },
       "status": "unmapped",
-      "canonicalField": null,
+      "canonicalField": "inceptionDate",
       "normalizedValue": null,
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "date_unresolved"
+      ]
     },
     {
       "id": "a9890d85e3e139beaed72c420e0ea8e11b3218fad8c43308a82b76953dce866f",
@@ -4180,11 +4226,13 @@
           251.57835388183594
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty Infrastructure TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "98a1db0ee1cd48d48a82a02459e5c2e77e545f0e6eeedfda24cca19a111bc298",
@@ -4276,11 +4324,13 @@
           514.9284057617188
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "968acfaca93032d36b1d8a6f871e8c9732309dbb6c13beeaeb0bb167698851c4",
@@ -4372,11 +4422,13 @@
           57.70158386230469
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme investing in infrastructure theme",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "bbda69041ff4b6ab998dc3ca3f1fe09fe5a35bb8ac8099c1fa2167210aba8383",
@@ -4468,11 +4520,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme following a value investment strategy.",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "cf2d5c1d4b00621026c32a38fae67025b017fef949ad459be8d20fc2596bffb4",
@@ -4500,9 +4554,9 @@
           255.1783905029297
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2010-01-08",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -4532,11 +4586,13 @@
           255.1783905029297
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty 500 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "ab8b76d909ebcb0165de17ff6ebf0bd19539acabfe87accc6335ecaf77ad1529",
@@ -4628,11 +4684,13 @@
           500.2183532714844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "1f3c0f10d1392d20e7c65c9e1012e46d72e81ac34e067518ec405053e462168d",
@@ -4788,11 +4846,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme investing in business cycles based theme",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "167f86191cdc6627ae0267c3ee9e3e198e1d5b87ae74ad68fc0f63dd8b065776",
@@ -4820,9 +4880,9 @@
           266.7683410644531
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2014-08-20",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -4852,11 +4912,13 @@
           266.7683410644531
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty 500 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "d253e8ce4af8d9150e2ad1b00e33fab6c45079caaf8a4bcbb977874a07f198ce",
@@ -4948,11 +5010,13 @@
           511.808349609375
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "c934defba6a9f096e5b90d4a4ec3bcca01a997d2c33ac1e981168cd509ff55c0",
@@ -5108,11 +5172,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme investing in consumption theme",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "f1b8568e2b03aa6a5dae3e45a59375485b34d6f82d3b3ff85490694c9f85c841",
@@ -5140,9 +5206,9 @@
           263.1683654785156
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2023-08-31",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -5172,11 +5238,13 @@
           263.1683654785156
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty India Consumption Index",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "77b9c7ad43b5834711bd21be442cd05f12952946f010b35bef99849ccb8874f6",
@@ -5268,11 +5336,13 @@
           508.2083740234375
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "c77aefa713a1eb79f428981ed5b31babf2c79a95fd1f483147cee1fde5cd5e72",
@@ -5428,11 +5498,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended equity scheme investing in export theme",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "fe6feacfdbfd54518b88f534faa765b71247f8804e3e80203740e6a00fb91f00",
@@ -5461,10 +5533,12 @@
         ]
       },
       "status": "unmapped",
-      "canonicalField": null,
+      "canonicalField": "inceptionDate",
       "normalizedValue": null,
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "date_unresolved"
+      ]
     },
     {
       "id": "38ba2366243a0dd1a51b1dd7131bb7eba3db43f401801fd44d85f69cf23f35b4",
@@ -5492,11 +5566,13 @@
           260.08160400390625
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty 500 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "c13e7f9b09c254eede4253beac6cce14ae1c5e561dfe1178da7ee06fafd6dd8c",
@@ -5588,11 +5664,13 @@
           499.56158447265625
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "642ec39190512c66dc3e5f39cf845bb549861dfa01b16e30ae2f5d6349cc90f8",
@@ -5748,11 +5826,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open-ended equity scheme investing in financial services sector.",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "2e12e58d31390d1cd17500eb49be4b9112d188ea7e6baaad49f3a2b48a743673",
@@ -5780,9 +5860,9 @@
           263.9583435058594
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2025-02-27",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -5812,11 +5892,13 @@
           263.9583435058594
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "BSE Financial Services Index",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "6cb40177af99f67038ad6bccefd45df9ce74975baacd9e38e3d8446963bce386",
@@ -5908,11 +5990,13 @@
           509.0283508300781
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "10a7e179f352c2041522c886e175dfd388639dad3dfa7927ddc8097cc29034c2",
@@ -6068,11 +6152,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open ended scheme with attributes in accordance with Equity Linked Saving Scheme, 2005 notified",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "6e97838fb668043ae4c6c997a559662a00e4d84b83c6c8649715c461c0a8e1f7",
@@ -6100,9 +6186,9 @@
           172.0515594482422
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2006-02-27",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -6132,11 +6218,13 @@
           244.9215545654297
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty 500 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "0e11121ba2880bc68b359dec86b89b804d82c0e47c2780020fc9ab95ddb9d55b",
@@ -6228,11 +6316,13 @@
           447.2815856933594
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "Nil",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "a0270afb868e6186942a7a602c1d775c092164091b32d64cc3674792aafc4a17",
@@ -6388,11 +6478,13 @@
           63.51158142089844
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "schemeType",
+      "normalizedValue": "An open-ended Equity Scheme tracking NIFTY 50 Index.",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "9d7e9b5a6c2cf79305d689274b17de6ae1bfe08eae9cf725d4f0fd2c8d2d8252",
@@ -6420,9 +6512,9 @@
           166.8215789794922
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "inceptionDate",
+      "normalizedValue": "2020-04-15",
       "normalizedUnit": null,
       "normalizationIssues": []
     },
@@ -6452,11 +6544,13 @@
           239.6815643310547
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "benchmark",
+      "normalizedValue": "Nifty 50 TRI",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "42f335be3adfacf518f6405b1455aa3b25b5911442506284c06f12028dd17e55",
@@ -6548,11 +6642,13 @@
           450.9615783691406
         ]
       },
-      "status": "unmapped",
-      "canonicalField": null,
-      "normalizedValue": null,
+      "status": "normalized_candidate",
+      "canonicalField": "exitLoad",
+      "normalizedValue": "If the units redeemed or switched out",
       "normalizedUnit": null,
-      "normalizationIssues": []
+      "normalizationIssues": [
+        "text_completeness_unverified"
+      ]
     },
     {
       "id": "4141ff7332463f94acd0bddd363b3f1dbb5551df2b0ba25b9001ba758ae12f84",
