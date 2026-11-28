@@ -1,0 +1,39 @@
+name: Refresh public holdings
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: holdings-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/sync-holdings-api.mjs
+      - name: Refresh authorized holdings
+        if: vars.PUBLISH_CHARLIE == 'true'
+        env:
+          PUBLISH_CHARLIE: 'true'
+        run: node scripts/sync-holdings-api.mjs
+      - name: Commit validated data
+        if: vars.PUBLISH_CHARLIE == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for f in data/disclosures.json data/charlie-sync-state.json data/api-sync-report.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh validated public holdings'
+          git pull --rebase origin main
+          git push origin HEAD:main
