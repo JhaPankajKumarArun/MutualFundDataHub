@@ -696,18 +696,18 @@ ICICI Prudential Mutual Fund
  
 ITI Mutual Fund
  
-147161;INF00XX01366;INF00XX01333;ITI Liquid Fund;Direct Plan;Annually IDCW Option;1493.5787;28-Nov-2026
-147158;-;INF00XX01291;ITI Liquid Fund;Direct Plan;Daily IDCW Option;1000.9964;28-Nov-2026
+147161;INF00XX01366;INF00XX01333;ITI Liquid Fund;Direct Plan;Annually IDCW Option;1493.8375;29-Nov-2026
+147158;-;INF00XX01291;ITI Liquid Fund;Direct Plan;Daily IDCW Option;1000.9964;29-Nov-2026
 147160;INF00XX01341;INF00XX01317;ITI Liquid Fund;Direct Plan;Fortnightly IDCW Option;1003.0408;24-Aug-2026
-147157;INF00XX01283;-;ITI Liquid Fund;Direct Plan;Growth Option;1491.5989;28-Nov-2026
-147163;INF00XX01358;INF00XX01325;ITI Liquid Fund;Direct Plan;Monthly IDCW Option;1001.2533;28-Nov-2026
-147159;-;INF00XX01309;ITI Liquid Fund;Direct Plan;Weekly IDCW Option;1001.5567;28-Nov-2026
-147162;INF00XX01275;INF00XX01242;ITI Liquid Fund;Regular Plan;Annually IDCW Option;1486.9913;28-Nov-2026
-147154;-;INF00XX01200;ITI Liquid Fund;Regular Plan;Daily IDCW Option;1001.0000;28-Nov-2026
-147155;INF00XX01259;INF00XX01226;ITI Liquid Fund;Regular Plan;Fortnightly Income Distribution cum capital withdrawal option Option;1001.2492;28-Nov-2026
-147153;INF00XX01192;-;ITI Liquid Fund;Regular Plan;Growth Option;1476.4509;28-Nov-2026
-147156;INF00XX01267;INF00XX01234;ITI Liquid Fund;Regular Plan;Monthly IDCW Option;1000.3846;28-Nov-2026
-147164;-;INF00XX01218;ITI Liquid Fund;Regular Plan;Weekly IDCW Option;1001.5486;28-Nov-2026
+147157;INF00XX01283;-;ITI Liquid Fund;Direct Plan;Growth Option;1491.8573;29-Nov-2026
+147163;INF00XX01358;INF00XX01325;ITI Liquid Fund;Direct Plan;Monthly IDCW Option;1001.4268;29-Nov-2026
+147159;-;INF00XX01309;ITI Liquid Fund;Direct Plan;Weekly IDCW Option;1001.7301;29-Nov-2026
+147162;INF00XX01275;INF00XX01242;ITI Liquid Fund;Regular Plan;Annually IDCW Option;1487.2727;29-Nov-2026
+147154;-;INF00XX01200;ITI Liquid Fund;Regular Plan;Daily IDCW Option;1001.0000;29-Nov-2026
+147155;INF00XX01259;INF00XX01226;ITI Liquid Fund;Regular Plan;Fortnightly Income Distribution cum capital withdrawal option Option;1001.4207;29-Nov-2026
+147153;INF00XX01192;-;ITI Liquid Fund;Regular Plan;Growth Option;1476.7035;29-Nov-2026
+147156;INF00XX01267;INF00XX01234;ITI Liquid Fund;Regular Plan;Monthly IDCW Option;1000.3846;29-Nov-2026
+147164;-;INF00XX01218;ITI Liquid Fund;Regular Plan;Weekly IDCW Option;1001.7200;29-Nov-2026
  
 LIC Mutual Fund
  
@@ -861,10 +861,10 @@ Sundaram Mutual Fund
 149742;-;INF903JA1JI7;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;Bonus;1274.1205;27-Jun-2025
 149663;-;INF173K01GT2;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.6367;13-Sep-2024
 149658;-;INF173K01DB7;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.8893;13-Sep-2024
-149664;INF173K01GU0;-;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;GROWTH;2543.3712;27-Nov-2026
-149660;INF173K01DD3;INF173K01DE1;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1047.1109;27-Nov-2026
-149662;INF173K01GV8;INF173K01GW6;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1050.9826;27-Nov-2026
-149661;INF173K01DA9;-;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;GROWTH;2506.6836;27-Nov-2026
+149664;INF173K01GU0;-;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;GROWTH;2543.8601;28-Nov-2026
+149660;INF173K01DD3;INF173K01DE1;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1047.3058;28-Nov-2026
+149662;INF173K01GV8;INF173K01GW6;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1051.1847;28-Nov-2026
+149661;INF173K01DA9;-;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;GROWTH;2507.1502;28-Nov-2026
 149738;-;INF903JA1JJ5;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1028.1920;13-Sep-2024
 149737;-;INF903JA1JH9;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;Bonus;1280.5417;27-Jun-2025
 149739;-;INF903JA1JF3;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1028.0322;13-Sep-2024
@@ -1298,16 +1298,16 @@ Bank of India Mutual Fund
  
 DSP Mutual Fund
  
-146062;INF740KA1MC8;-;DSP Overnight Fund;Direct Plan;Growth;1492.7307;27-Nov-2026
-146065;-;INF740KA1OR2;DSP Overnight Fund;Direct Plan;Daily IDCW;1000.0099;27-Nov-2026
+146062;INF740KA1MC8;-;DSP Overnight Fund;Direct Plan;Growth;1492.9633;28-Nov-2026
+146065;-;INF740KA1OR2;DSP Overnight Fund;Direct Plan;Daily IDCW;1000.1647;28-Nov-2026
 146064;INF740KA1OS0;INF740KA1OT8;DSP Overnight Fund;Direct Plan;Weekly IDCW;1000.8946;22-May-2023
-146061;INF740KA1MB0;-;DSP Overnight Fund;Regular Plan;Growth;1483.4285;27-Nov-2026
-146066;-;INF740KA1OU6;DSP Overnight Fund;Regular Plan;Daily IDCW;1000.0099;27-Nov-2026
-146063;INF740KA1OV4;INF740KA1OW2;DSP Overnight Fund;Regular Plan;Weekly IDCW;1001.4559;27-Nov-2026
-149313;-;-;DSP Overnight Fund;;;10.0000;27-Nov-2026
-149312;-;-;DSP Overnight Fund;;;13.2969;27-Nov-2026
-149311;-;-;DSP Overnight Fund;;;10.0000;27-Nov-2026
-149310;-;-;DSP Overnight Fund;;;13.2969;27-Nov-2026
+146061;INF740KA1MB0;-;DSP Overnight Fund;Regular Plan;Growth;1483.6567;28-Nov-2026
+146066;-;INF740KA1OU6;DSP Overnight Fund;Regular Plan;Daily IDCW;1000.1446;28-Nov-2026
+146063;INF740KA1OV4;INF740KA1OW2;DSP Overnight Fund;Regular Plan;Weekly IDCW;1001.6169;28-Nov-2026
+149313;-;-;DSP Overnight Fund;;;10.0016;28-Nov-2026
+149312;-;-;DSP Overnight Fund;;;13.2989;28-Nov-2026
+149311;-;-;DSP Overnight Fund;;;10.0016;28-Nov-2026
+149310;-;-;DSP Overnight Fund;;;13.2989;28-Nov-2026
  
 Edelweiss Mutual Fund
  
@@ -1374,17 +1374,17 @@ ICICI Prudential Mutual Fund
 ITI Mutual Fund
  
 147707;INF00XX01648;INF00XX01614;ITI Overnight Fund;Direct Plan;Annual IDCW Option;1029.0900;24-Aug-2026
-147708;-;INF00XX01572;ITI Overnight Fund;Direct Plan;Daily IDCW Option;1000.6640;28-Nov-2026
+147708;-;INF00XX01572;ITI Overnight Fund;Direct Plan;Daily IDCW Option;1000.8200;29-Nov-2026
 147710;INF00XX01622;INF00XX01598;ITI Overnight Fund;Direct Plan;Fortnightly IDCW Option;1002.6798;24-Aug-2026
-147713;INF00XX01564;-;ITI Overnight Fund;Direct Plan;Growth Option;1408.5944;28-Nov-2026
-147717;INF00XX01630;INF00XX01606;ITI Overnight Fund;Direct Plan;Monthly IDCW Option;1001.3072;28-Nov-2026
-147711;-;INF00XX01580;ITI Overnight Fund;Direct Plan;Weekly IDCW option;1001.6005;28-Nov-2026
+147713;INF00XX01564;-;ITI Overnight Fund;Direct Plan;Growth Option;1408.8117;29-Nov-2026
+147717;INF00XX01630;INF00XX01606;ITI Overnight Fund;Direct Plan;Monthly IDCW Option;1001.4616;29-Nov-2026
+147711;-;INF00XX01580;ITI Overnight Fund;Direct Plan;Weekly IDCW option;1001.7559;29-Nov-2026
 147715;INF00XX01556;INF00XX01523;ITI Overnight Fund;Regular Plan;Annual IDCW Option;1015.1960;17-May-2026
-147709;-;INF00XX01481;ITI Overnight Fund;Regular Plan;Daily IDCW Option;1001.0000;28-Nov-2026
-147716;INF00XX01531;INF00XX01507;ITI Overnight Fund;Regular Plan;Fortnightly IDCW Option;1001.3172;28-Nov-2026
-147714;INF00XX01473;-;ITI Overnight Fund;Regular Plan;Growth Option;1398.7077;28-Nov-2026
-147718;INF00XX01549;INF00XX01515;ITI Overnight Fund;Regular Plan;Monthly IDCW Option;1001.3028;28-Nov-2026
-147712;-;INF00XX01499;ITI Overnight Fund;Regular Plan;Weekly IDCW Option;1001.5869;28-Nov-2026
+147709;-;INF00XX01481;ITI Overnight Fund;Regular Plan;Daily IDCW Option;1001.0000;29-Nov-2026
+147716;INF00XX01531;INF00XX01507;ITI Overnight Fund;Regular Plan;Fortnightly IDCW Option;1001.4762;29-Nov-2026
+147714;INF00XX01473;-;ITI Overnight Fund;Regular Plan;Growth Option;1398.9205;29-Nov-2026
+147718;INF00XX01549;INF00XX01515;ITI Overnight Fund;Regular Plan;Monthly IDCW Option;1001.4551;29-Nov-2026
+147712;-;INF00XX01499;ITI Overnight Fund;Regular Plan;Weekly IDCW Option;1001.7393;29-Nov-2026
  
 Kotak Mahindra Mutual Fund
  
@@ -1459,15 +1459,15 @@ Sundaram Mutual Fund
  
 146964;INF903JA1HJ9;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.0300;13-Sep-2024
 146956;INF903JA1HL5;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1067.4522;13-Sep-2024
-146963;INF903JA1HG5;-;Sundaram Overnight Fund;Direct Plan;GROWTH;1480.0113;27-Nov-2026
-146962;INF903JA1HH3;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1016.3936;27-Nov-2026
-146957;-;INF903JA1HM3;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1016.3936;27-Nov-2026
+146963;INF903JA1HG5;-;Sundaram Overnight Fund;Direct Plan;GROWTH;1480.2436;28-Nov-2026
+146962;INF903JA1HH3;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1016.5531;28-Nov-2026
+146957;-;INF903JA1HM3;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1016.5531;28-Nov-2026
 146955;INF903JA1HK7;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1049.5696;13-Sep-2024
 146953;INF903JA1HC4;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.0300;13-Sep-2024
 146958;INF903JA1HE0;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1068.8381;13-Sep-2024
-146959;INF903JA1GZ7;-;Sundaram Overnight Fund;Regular Plan;GROWTH;1468.9655;27-Nov-2026
-146960;INF903JA1HA8;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1010.9530;27-Nov-2026
-146961;-;INF903JA1HF7;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1010.9530;27-Nov-2026
+146959;INF903JA1GZ7;-;Sundaram Overnight Fund;Regular Plan;GROWTH;1469.1920;28-Nov-2026
+146960;INF903JA1HA8;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1011.1089;28-Nov-2026
+146961;-;INF903JA1HF7;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1011.1089;28-Nov-2026
 146954;INF903JA1HD2;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1048.3636;13-Sep-2024
  
 Tata Mutual Fund
@@ -8932,12 +8932,12 @@ Carnelian Mutual Fund
  
 DSP Mutual Fund
  
-119125;INF740K01QL4;-;DSP Liquid Fund;Direct Plan;Growth;4114.8940;27-Nov-2026
-119124;-;INF740KA1OB6;DSP Liquid Fund;Direct Plan;Daily IDCW;1001.4663;27-Nov-2026
-119123;INF740KA1OC4;INF740KA1OD2;DSP Liquid Fund;Direct Plan;Weekly IDCW;1001.5478;27-Nov-2026
-103347;INF740K01FK9;-;DSP Liquid Fund;Regular Plan;Growth;4062.9492;27-Nov-2026
-103348;INF740K01FM5;INF740K01FL7;DSP Liquid Fund;Regular Plan;Weekly IDCW;1001.5454;27-Nov-2026
-103349;-;INF740KA1OE0;DSP Liquid Fund;Regular Plan;Daily IDCW;1001.4663;27-Nov-2026
+119125;INF740K01QL4;-;DSP Liquid Fund;Direct Plan;Growth;4115.6878;28-Nov-2026
+119124;-;INF740KA1OB6;DSP Liquid Fund;Direct Plan;Daily IDCW;1001.6594;28-Nov-2026
+119123;INF740KA1OC4;INF740KA1OD2;DSP Liquid Fund;Direct Plan;Weekly IDCW;1001.7410;28-Nov-2026
+103347;INF740K01FK9;-;DSP Liquid Fund;Regular Plan;Growth;4063.7227;28-Nov-2026
+103348;INF740K01FM5;INF740K01FL7;DSP Liquid Fund;Regular Plan;Weekly IDCW;1001.7361;28-Nov-2026
+103349;-;INF740KA1OE0;DSP Liquid Fund;Regular Plan;Daily IDCW;1001.6567;28-Nov-2026
  
 Groww Mutual Fund
  
