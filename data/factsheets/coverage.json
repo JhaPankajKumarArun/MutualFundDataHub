@@ -616,6 +616,2627 @@
       "url": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
     }
   ],
+  "hdfcSchemeInventory": [
+    {
+      "amfiCodes": [
+        "148608",
+        "148609",
+        "148610",
+        "148611"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "148608",
+        "148609",
+        "148610",
+        "148611"
+      ],
+      "normalizedName": "hdfc"
+    },
+    {
+      "amfiCodes": [
+        "102947",
+        "102948",
+        "119061",
+        "119062"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "102947",
+        "102948",
+        "119061",
+        "119062"
+      ],
+      "normalizedName": "hdfc aggressive hybrid fund"
+    },
+    {
+      "amfiCodes": [
+        "106793",
+        "129051",
+        "129052",
+        "129054"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "106793",
+        "129051",
+        "129052",
+        "129054"
+      ],
+      "normalizedName": "hdfc arbitrage fund"
+    },
+    {
+      "amfiCodes": [
+        "100119",
+        "100120",
+        "118968",
+        "118969"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "100119",
+        "100120",
+        "118968",
+        "118969"
+      ],
+      "normalizedName": "hdfc balanced advantage fund"
+    },
+    {
+      "amfiCodes": [
+        "128626",
+        "128627",
+        "128628",
+        "128629"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "128626",
+        "128627",
+        "128628",
+        "128629"
+      ],
+      "normalizedName": "hdfc banking and psu debt fund"
+    },
+    {
+      "amfiCodes": [
+        "148984",
+        "148985",
+        "148986",
+        "148987"
+      ],
+      "candidateCodes": [
+        "148984",
+        "148985",
+        "148986",
+        "148987"
+      ],
+      "codesWithMetrics": [
+        "148984",
+        "148985",
+        "148986",
+        "148987"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc banking financial services fund"
+    },
+    {
+      "amfiCodes": [
+        "151376"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151376"
+      ],
+      "normalizedName": "hdfc bse 500 etf"
+    },
+    {
+      "amfiCodes": [
+        "151728",
+        "151729"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151728",
+        "151729"
+      ],
+      "normalizedName": "hdfc bse 500 index fund"
+    },
+    {
+      "amfiCodes": [
+        "153958",
+        "153959"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "153958",
+        "153959"
+      ],
+      "normalizedName": "hdfc bse india sector leaders index fund"
+    },
+    {
+      "amfiCodes": [
+        "154750",
+        "154751",
+        "154752",
+        "154753"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154750",
+        "154751",
+        "154752",
+        "154753"
+      ],
+      "normalizedName": "hdfc bse reits and commercial real estate index fund"
+    },
+    {
+      "amfiCodes": [
+        "135854"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "135854"
+      ],
+      "normalizedName": "hdfc bse sensex etf"
+    },
+    {
+      "amfiCodes": [
+        "101281",
+        "119065"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "101281",
+        "119065"
+      ],
+      "normalizedName": "hdfc bse sensex index fund"
+    },
+    {
+      "amfiCodes": [
+        "150803",
+        "150804",
+        "150805",
+        "150806"
+      ],
+      "candidateCodes": [
+        "150803",
+        "150804",
+        "150805",
+        "150806"
+      ],
+      "codesWithMetrics": [
+        "150803",
+        "150804",
+        "150805",
+        "150806"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc business cycle fund"
+    },
+    {
+      "amfiCodes": [
+        "151862",
+        "151863",
+        "151864",
+        "151865"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151862",
+        "151863",
+        "151864",
+        "151865"
+      ],
+      "normalizedName": "hdfc charity fund for cancer cure"
+    },
+    {
+      "amfiCodes": [
+        "100899",
+        "100900",
+        "119066",
+        "119067"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "100899",
+        "100900",
+        "119066",
+        "119067"
+      ],
+      "normalizedName": "hdfc children s fund"
+    },
+    {
+      "amfiCodes": [
+        "102147",
+        "102148",
+        "102149",
+        "119118",
+        "119119",
+        "119120"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "102147",
+        "102148",
+        "102149",
+        "119118",
+        "119119",
+        "119120"
+      ],
+      "normalizedName": "hdfc conservative hybrid fund"
+    },
+    {
+      "amfiCodes": [
+        "151802",
+        "151803",
+        "151804",
+        "151805"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151802",
+        "151803",
+        "151804",
+        "151805"
+      ],
+      "normalizedName": "hdfc consumption fund"
+    },
+    {
+      "amfiCodes": [
+        "113070",
+        "113071",
+        "118986",
+        "118987",
+        "132848",
+        "132849"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "113070",
+        "113071",
+        "118986",
+        "118987",
+        "132848",
+        "132849"
+      ],
+      "normalizedName": "hdfc corporate bond fund"
+    },
+    {
+      "amfiCodes": [
+        "128050",
+        "128051",
+        "128052",
+        "128053",
+        "133147",
+        "133148"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "128050",
+        "128051",
+        "128052",
+        "128053",
+        "133147",
+        "133148"
+      ],
+      "normalizedName": "hdfc credit risk fund"
+    },
+    {
+      "amfiCodes": [
+        "153517",
+        "153518"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "153517",
+        "153518"
+      ],
+      "normalizedName": "hdfc crisil ibx financial services 3 6 months debt index fund"
+    },
+    {
+      "amfiCodes": [
+        "154308",
+        "154309"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154308",
+        "154309"
+      ],
+      "normalizedName": "hdfc crisil ibx financial services 9 12 months debt index fund"
+    },
+    {
+      "amfiCodes": [
+        "151748",
+        "151749",
+        "151750",
+        "151751"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151748",
+        "151749",
+        "151750",
+        "151751"
+      ],
+      "normalizedName": "hdfc defence fund"
+    },
+    {
+      "amfiCodes": [
+        "149180",
+        "149181"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "149180",
+        "149181"
+      ],
+      "normalizedName": "hdfc developed world overseas equity passive fof"
+    },
+    {
+      "amfiCodes": [
+        "153860",
+        "153861",
+        "153862",
+        "153863"
+      ],
+      "candidateCodes": [
+        "153860",
+        "153861",
+        "153862",
+        "153863"
+      ],
+      "codesWithMetrics": [
+        "153860",
+        "153861",
+        "153862",
+        "153863"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc diversified equity all cap active fof"
+    },
+    {
+      "amfiCodes": [
+        "101872",
+        "101873",
+        "101874",
+        "101875",
+        "119072",
+        "119073",
+        "119074",
+        "119075",
+        "133369",
+        "133370"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "101872",
+        "101873",
+        "101874",
+        "101875",
+        "119072",
+        "119073",
+        "119074",
+        "119075",
+        "133369",
+        "133370"
+      ],
+      "normalizedName": "hdfc dynamic term fund"
+    },
+    {
+      "amfiCodes": [
+        "101979",
+        "101980",
+        "119059",
+        "119060"
+      ],
+      "candidateCodes": [
+        "101979",
+        "101980",
+        "119059",
+        "119060"
+      ],
+      "codesWithMetrics": [
+        "101979",
+        "101980",
+        "119059",
+        "119060"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc elss tax saver fund"
+    },
+    {
+      "amfiCodes": [
+        "141578",
+        "141579",
+        "141580",
+        "141581"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "141578",
+        "141579",
+        "141580",
+        "141581"
+      ],
+      "normalizedName": "hdfc equity opp fund ii 1100d june 2017 1"
+    },
+    {
+      "amfiCodes": [
+        "141428",
+        "141429",
+        "141430",
+        "141431"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "141428",
+        "141429",
+        "141430",
+        "141431"
+      ],
+      "normalizedName": "hdfc equity opp fund ii 1126d may 2017 1"
+    },
+    {
+      "amfiCodes": [
+        "101585",
+        "101586",
+        "119128",
+        "119129"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "101585",
+        "101586",
+        "119128",
+        "119129"
+      ],
+      "normalizedName": "hdfc equity savings fund"
+    },
+    {
+      "amfiCodes": [
+        "101762",
+        "101763",
+        "118954",
+        "118955"
+      ],
+      "candidateCodes": [
+        "101762",
+        "101763",
+        "118954",
+        "118955"
+      ],
+      "codesWithMetrics": [
+        "101762",
+        "101763",
+        "118954",
+        "118955"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc flexi cap fund"
+    },
+    {
+      "amfiCodes": [
+        "106838",
+        "106839",
+        "106840",
+        "106841",
+        "118959",
+        "118960",
+        "118961",
+        "118962"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "106838",
+        "106839",
+        "106840",
+        "106841",
+        "118959",
+        "118960",
+        "118961",
+        "118962"
+      ],
+      "normalizedName": "hdfc floating interest rates fund"
+    },
+    {
+      "amfiCodes": [
+        "147233",
+        "147234",
+        "147235",
+        "147236",
+        "147237",
+        "147238"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "147233",
+        "147234",
+        "147235",
+        "147236",
+        "147237",
+        "147238"
+      ],
+      "normalizedName": "hdfc fmp 1100d april 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "146895",
+        "146896",
+        "146897",
+        "146898",
+        "146900"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146895",
+        "146896",
+        "146897",
+        "146898",
+        "146900"
+      ],
+      "normalizedName": "hdfc fmp 1118d march 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "146889",
+        "146890",
+        "146891",
+        "146892",
+        "146893",
+        "146894"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146889",
+        "146890",
+        "146891",
+        "146892",
+        "146893",
+        "146894"
+      ],
+      "normalizedName": "hdfc fmp 1120d march 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "146645",
+        "146646",
+        "146647",
+        "146648",
+        "146649",
+        "146650"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146645",
+        "146646",
+        "146647",
+        "146648",
+        "146649",
+        "146650"
+      ],
+      "normalizedName": "hdfc fmp 1126d march 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "146773",
+        "146774",
+        "146775",
+        "146776",
+        "146777",
+        "146778"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146773",
+        "146774",
+        "146775",
+        "146776",
+        "146777",
+        "146778"
+      ],
+      "normalizedName": "hdfc fmp 1127d march 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "146631",
+        "146632",
+        "146633",
+        "146634",
+        "146635",
+        "146636"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146631",
+        "146632",
+        "146633",
+        "146634",
+        "146635",
+        "146636"
+      ],
+      "normalizedName": "hdfc fmp 1133d february 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "146497",
+        "146498",
+        "146499",
+        "146500",
+        "146501",
+        "146502"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146497",
+        "146498",
+        "146499",
+        "146500",
+        "146501",
+        "146502"
+      ],
+      "normalizedName": "hdfc fmp 1146d february 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "146465",
+        "146466",
+        "146467",
+        "146468",
+        "146469",
+        "146470"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146465",
+        "146466",
+        "146467",
+        "146468",
+        "146469",
+        "146470"
+      ],
+      "normalizedName": "hdfc fmp 1154d february 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "150395",
+        "150396",
+        "150397",
+        "150398",
+        "150399",
+        "150400"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150395",
+        "150396",
+        "150397",
+        "150398",
+        "150399",
+        "150400"
+      ],
+      "normalizedName": "hdfc fmp 1158d july 2022"
+    },
+    {
+      "amfiCodes": [
+        "149929",
+        "149930",
+        "149931",
+        "149932",
+        "149933",
+        "149934"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "149929",
+        "149930",
+        "149931",
+        "149932",
+        "149933",
+        "149934"
+      ],
+      "normalizedName": "hdfc fmp 1162d march 2022"
+    },
+    {
+      "amfiCodes": [
+        "146276",
+        "146277",
+        "146278",
+        "146279",
+        "146280",
+        "146281"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146276",
+        "146277",
+        "146278",
+        "146279",
+        "146280",
+        "146281"
+      ],
+      "normalizedName": "hdfc fmp 1168d january 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "140693",
+        "140694",
+        "140695",
+        "140696",
+        "140697",
+        "140698"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "140693",
+        "140694",
+        "140695",
+        "140696",
+        "140697",
+        "140698"
+      ],
+      "normalizedName": "hdfc fmp 1170d february 2017 1"
+    },
+    {
+      "amfiCodes": [
+        "146149",
+        "146152",
+        "146153",
+        "146154",
+        "146155",
+        "146156"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146149",
+        "146152",
+        "146153",
+        "146154",
+        "146155",
+        "146156"
+      ],
+      "normalizedName": "hdfc fmp 1175d january 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "146144",
+        "146145",
+        "146146",
+        "146147",
+        "146148"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146144",
+        "146145",
+        "146146",
+        "146147",
+        "146148"
+      ],
+      "normalizedName": "hdfc fmp 1182d january 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "146055",
+        "146056",
+        "146057",
+        "146058",
+        "146059"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "146055",
+        "146056",
+        "146057",
+        "146058",
+        "146059"
+      ],
+      "normalizedName": "hdfc fmp 1190d january 2019 1"
+    },
+    {
+      "amfiCodes": [
+        "145981",
+        "145982",
+        "145983",
+        "145984",
+        "145985",
+        "145986"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145981",
+        "145982",
+        "145983",
+        "145984",
+        "145985",
+        "145986"
+      ],
+      "normalizedName": "hdfc fmp 1196d december 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145866",
+        "145868",
+        "145869",
+        "145870"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145866",
+        "145868",
+        "145869",
+        "145870"
+      ],
+      "normalizedName": "hdfc fmp 1203d december 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "151220",
+        "151221",
+        "151222",
+        "151223",
+        "151224",
+        "151225"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151220",
+        "151221",
+        "151222",
+        "151223",
+        "151224",
+        "151225"
+      ],
+      "normalizedName": "hdfc fmp 1204d december 2022"
+    },
+    {
+      "amfiCodes": [
+        "145860",
+        "145862"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145860",
+        "145862"
+      ],
+      "normalizedName": "hdfc fmp 1211d december 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145795",
+        "145796",
+        "145797",
+        "145798",
+        "145799",
+        "145800"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145795",
+        "145796",
+        "145797",
+        "145798",
+        "145799",
+        "145800"
+      ],
+      "normalizedName": "hdfc fmp 1218d december 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145717",
+        "145719",
+        "145720",
+        "145721",
+        "145722"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145717",
+        "145719",
+        "145720",
+        "145721",
+        "145722"
+      ],
+      "normalizedName": "hdfc fmp 1224d december 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145639",
+        "145640",
+        "145642",
+        "145643"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145639",
+        "145640",
+        "145642",
+        "145643"
+      ],
+      "normalizedName": "hdfc fmp 1232d november 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145491",
+        "145492",
+        "145493",
+        "145494",
+        "145495",
+        "145496"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145491",
+        "145492",
+        "145493",
+        "145494",
+        "145495",
+        "145496"
+      ],
+      "normalizedName": "hdfc fmp 1246d november 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145458",
+        "145461",
+        "145462"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145458",
+        "145461",
+        "145462"
+      ],
+      "normalizedName": "hdfc fmp 1260d october 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145388",
+        "145391",
+        "145394",
+        "145395"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145388",
+        "145391",
+        "145394",
+        "145395"
+      ],
+      "normalizedName": "hdfc fmp 1261d october 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145425",
+        "145426",
+        "145427",
+        "145428",
+        "145429",
+        "145430"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145425",
+        "145426",
+        "145427",
+        "145428",
+        "145429",
+        "145430"
+      ],
+      "normalizedName": "hdfc fmp 1265d october 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "151564",
+        "151565",
+        "151566",
+        "151567",
+        "151568",
+        "151569"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151564",
+        "151565",
+        "151566",
+        "151567",
+        "151568",
+        "151569"
+      ],
+      "normalizedName": "hdfc fmp 1269d march 2023"
+    },
+    {
+      "amfiCodes": [
+        "145297",
+        "145298",
+        "145299",
+        "145300",
+        "145301",
+        "145302"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145297",
+        "145298",
+        "145299",
+        "145300",
+        "145301",
+        "145302"
+      ],
+      "normalizedName": "hdfc fmp 1274d october 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145272",
+        "145274",
+        "145275"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145272",
+        "145274",
+        "145275"
+      ],
+      "normalizedName": "hdfc fmp 1280d october 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "145281",
+        "145282",
+        "145283",
+        "145284",
+        "145285",
+        "145286"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145281",
+        "145282",
+        "145283",
+        "145284",
+        "145285",
+        "145286"
+      ],
+      "normalizedName": "hdfc fmp 1344d october 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "150651",
+        "150652",
+        "150653",
+        "150654",
+        "150655",
+        "150656"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150651",
+        "150652",
+        "150653",
+        "150654",
+        "150655",
+        "150656"
+      ],
+      "normalizedName": "hdfc fmp 1359d september 2022"
+    },
+    {
+      "amfiCodes": [
+        "145103",
+        "145104",
+        "145105",
+        "145106",
+        "145107"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145103",
+        "145104",
+        "145105",
+        "145106",
+        "145107"
+      ],
+      "normalizedName": "hdfc fmp 1372d september 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "144976",
+        "144977",
+        "144978",
+        "144979",
+        "144980",
+        "144981"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "144976",
+        "144977",
+        "144978",
+        "144979",
+        "144980",
+        "144981"
+      ],
+      "normalizedName": "hdfc fmp 1381d september 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "150546",
+        "150547",
+        "150548",
+        "150549",
+        "150550",
+        "150551"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150546",
+        "150547",
+        "150548",
+        "150549",
+        "150550",
+        "150551"
+      ],
+      "normalizedName": "hdfc fmp 1406d august 2022"
+    },
+    {
+      "amfiCodes": [
+        "143248",
+        "143249",
+        "143250",
+        "143251",
+        "143252",
+        "143253"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "143248",
+        "143249",
+        "143250",
+        "143251",
+        "143252",
+        "143253"
+      ],
+      "normalizedName": "hdfc fmp 1434d may 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "144796",
+        "144797",
+        "144798",
+        "144800",
+        "144801"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "144796",
+        "144797",
+        "144798",
+        "144800",
+        "144801"
+      ],
+      "normalizedName": "hdfc fmp 1487d august 2018 1"
+    },
+    {
+      "amfiCodes": [
+        "123401",
+        "123402",
+        "123403",
+        "123406"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "123401",
+        "123402",
+        "123403",
+        "123406"
+      ],
+      "normalizedName": "hdfc fmp 1846d august 2013 1"
+    },
+    {
+      "amfiCodes": [
+        "149922",
+        "149923",
+        "149924",
+        "149925",
+        "149926",
+        "149927"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "149922",
+        "149923",
+        "149924",
+        "149925",
+        "149926",
+        "149927"
+      ],
+      "normalizedName": "hdfc fmp 1861d march 2022"
+    },
+    {
+      "amfiCodes": [
+        "150001",
+        "150002",
+        "150003",
+        "150004",
+        "150005",
+        "150006"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150001",
+        "150002",
+        "150003",
+        "150004",
+        "150005",
+        "150006"
+      ],
+      "normalizedName": "hdfc fmp 1876d march 2022"
+    },
+    {
+      "amfiCodes": [
+        "151465",
+        "151467",
+        "151468",
+        "151469",
+        "151470"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151465",
+        "151467",
+        "151468",
+        "151469",
+        "151470"
+      ],
+      "normalizedName": "hdfc fmp 2638d february 2023"
+    },
+    {
+      "amfiCodes": [
+        "128538",
+        "128539",
+        "128540",
+        "128541",
+        "128542",
+        "128543",
+        "128544",
+        "128545"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "128538",
+        "128539",
+        "128540",
+        "128541",
+        "128542",
+        "128543",
+        "128544",
+        "128545"
+      ],
+      "normalizedName": "hdfc fmp 3360d march 2014 1"
+    },
+    {
+      "amfiCodes": [
+        "102760",
+        "102761",
+        "118949",
+        "118950"
+      ],
+      "candidateCodes": [
+        "102760",
+        "102761",
+        "118949",
+        "118950"
+      ],
+      "codesWithMetrics": [
+        "102760",
+        "102761",
+        "118949",
+        "118950"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc focused fund"
+    },
+    {
+      "amfiCodes": [
+        "154765"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154765"
+      ],
+      "normalizedName": "hdfc ftse india equity etf"
+    },
+    {
+      "amfiCodes": [
+        "101083",
+        "101084",
+        "119115",
+        "119116"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "101083",
+        "101084",
+        "119115",
+        "119116"
+      ],
+      "normalizedName": "hdfc gilt fund"
+    },
+    {
+      "amfiCodes": [
+        "113049"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "113049"
+      ],
+      "normalizedName": "hdfc gold etf"
+    },
+    {
+      "amfiCodes": [
+        "115934",
+        "119132"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "115934",
+        "119132"
+      ],
+      "normalizedName": "hdfc gold etf fund of fund"
+    },
+    {
+      "amfiCodes": [
+        "154355",
+        "154356"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154355",
+        "154356"
+      ],
+      "normalizedName": "hdfc gold silver passive fof"
+    },
+    {
+      "amfiCodes": [
+        "141921",
+        "141922",
+        "141923",
+        "141924"
+      ],
+      "candidateCodes": [
+        "141921",
+        "141922",
+        "141923",
+        "141924"
+      ],
+      "codesWithMetrics": [
+        "141921",
+        "141922",
+        "141923",
+        "141924"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc housing opportunities fund"
+    },
+    {
+      "amfiCodes": [
+        "130533",
+        "130540",
+        "130543",
+        "130547"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "130533",
+        "130540",
+        "130543",
+        "130547"
+      ],
+      "normalizedName": "hdfc income plus arbitrage active fof"
+    },
+    {
+      "amfiCodes": [
+        "154261",
+        "154262",
+        "154263",
+        "154264"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154261",
+        "154262",
+        "154263",
+        "154264"
+      ],
+      "normalizedName": "hdfc income plus arbitrage omni fof"
+    },
+    {
+      "amfiCodes": [
+        "107524",
+        "107525",
+        "118978",
+        "118979"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "107524",
+        "107525",
+        "118978",
+        "118979"
+      ],
+      "normalizedName": "hdfc infrastructure fund"
+    },
+    {
+      "amfiCodes": [
+        "153619",
+        "153620",
+        "153643",
+        "153647"
+      ],
+      "candidateCodes": [
+        "153619",
+        "153620",
+        "153643",
+        "153647"
+      ],
+      "codesWithMetrics": [
+        "153619",
+        "153620",
+        "153643",
+        "153647"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc innovation fund"
+    },
+    {
+      "amfiCodes": [
+        "102000",
+        "102001",
+        "119017",
+        "119018"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "102000",
+        "102001",
+        "119017",
+        "119018"
+      ],
+      "normalizedName": "hdfc large cap fund"
+    },
+    {
+      "amfiCodes": [
+        "130496",
+        "130497",
+        "130498",
+        "130499"
+      ],
+      "candidateCodes": [
+        "130496",
+        "130497",
+        "130498",
+        "130499"
+      ],
+      "codesWithMetrics": [
+        "130496",
+        "130497",
+        "130498",
+        "130499"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc large mid cap fund"
+    },
+    {
+      "amfiCodes": [
+        "100868",
+        "100872",
+        "100874",
+        "100875",
+        "100876",
+        "100878",
+        "100881",
+        "119088",
+        "119089",
+        "119090",
+        "119091"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "100868",
+        "100872",
+        "100874",
+        "100875",
+        "100876",
+        "100878",
+        "100881",
+        "119088",
+        "119089",
+        "119090",
+        "119091"
+      ],
+      "normalizedName": "hdfc liquid fund"
+    },
+    {
+      "amfiCodes": [
+        "100997",
+        "100998",
+        "118928",
+        "118929"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "100997",
+        "100998",
+        "118928",
+        "118929"
+      ],
+      "normalizedName": "hdfc long term advantage plan"
+    },
+    {
+      "amfiCodes": [
+        "151311",
+        "151312",
+        "151313",
+        "151314"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151311",
+        "151312",
+        "151313",
+        "151314"
+      ],
+      "normalizedName": "hdfc long term fund"
+    },
+    {
+      "amfiCodes": [
+        "152600",
+        "152601",
+        "152602",
+        "152603"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "152600",
+        "152601",
+        "152602",
+        "152603"
+      ],
+      "normalizedName": "hdfc manufacturing fund"
+    },
+    {
+      "amfiCodes": [
+        "101989",
+        "101990",
+        "119080",
+        "119081",
+        "132852",
+        "132853"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "101989",
+        "101990",
+        "119080",
+        "119081",
+        "132852",
+        "132853"
+      ],
+      "normalizedName": "hdfc medium term fund"
+    },
+    {
+      "amfiCodes": [
+        "100123",
+        "100124",
+        "119068",
+        "119069",
+        "133365",
+        "133366"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "100123",
+        "100124",
+        "119068",
+        "119069",
+        "133365",
+        "133366"
+      ],
+      "normalizedName": "hdfc medium to long term fund"
+    },
+    {
+      "amfiCodes": [
+        "105757",
+        "105758",
+        "118988",
+        "118989"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "105757",
+        "105758",
+        "118988",
+        "118989"
+      ],
+      "normalizedName": "hdfc mid cap fund"
+    },
+    {
+      "amfiCodes": [
+        "151457",
+        "151458",
+        "151459",
+        "151460"
+      ],
+      "candidateCodes": [
+        "151457",
+        "151458",
+        "151459",
+        "151460"
+      ],
+      "codesWithMetrics": [
+        "151457",
+        "151458",
+        "151459",
+        "151460"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc mnc fund"
+    },
+    {
+      "amfiCodes": [
+        "101993",
+        "101994",
+        "101995",
+        "119092",
+        "119093",
+        "119094"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "101993",
+        "101994",
+        "101995",
+        "119092",
+        "119093",
+        "119094"
+      ],
+      "normalizedName": "hdfc money market fund"
+    },
+    {
+      "amfiCodes": [
+        "148900",
+        "148901",
+        "148902",
+        "148903"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "148900",
+        "148901",
+        "148902",
+        "148903"
+      ],
+      "normalizedName": "hdfc multi asset active fof"
+    },
+    {
+      "amfiCodes": [
+        "103130",
+        "103131",
+        "119130",
+        "119131"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "103130",
+        "103131",
+        "119130",
+        "119131"
+      ],
+      "normalizedName": "hdfc multi asset allocation fund"
+    },
+    {
+      "amfiCodes": [
+        "149365",
+        "149366",
+        "149367",
+        "149368"
+      ],
+      "candidateCodes": [
+        "149365",
+        "149366",
+        "149367",
+        "149368"
+      ],
+      "codesWithMetrics": [
+        "149365",
+        "149366",
+        "149367",
+        "149368"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc multi cap fund"
+    },
+    {
+      "amfiCodes": [
+        "150621"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150621"
+      ],
+      "normalizedName": "hdfc nifty"
+    },
+    {
+      "amfiCodes": [
+        "149870",
+        "149871"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "149870",
+        "149871"
+      ],
+      "normalizedName": "hdfc nifty 100 equal weight index fund"
+    },
+    {
+      "amfiCodes": [
+        "150476"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150476"
+      ],
+      "normalizedName": "hdfc nifty 100 etf"
+    },
+    {
+      "amfiCodes": [
+        "149868",
+        "149869"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "149868",
+        "149869"
+      ],
+      "normalizedName": "hdfc nifty 100 index fund"
+    },
+    {
+      "amfiCodes": [
+        "153403"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "153403"
+      ],
+      "normalizedName": "hdfc nifty 1d rate liquid etf"
+    },
+    {
+      "amfiCodes": [
+        "135853"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "135853"
+      ],
+      "normalizedName": "hdfc nifty 50 etf"
+    },
+    {
+      "amfiCodes": [
+        "101525",
+        "119063"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "101525",
+        "119063"
+      ],
+      "normalizedName": "hdfc nifty 50 index fund"
+    },
+    {
+      "amfiCodes": [
+        "154427",
+        "154428"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154427",
+        "154428"
+      ],
+      "normalizedName": "hdfc nifty auto index fund"
+    },
+    {
+      "amfiCodes": [
+        "148461"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "148461"
+      ],
+      "normalizedName": "hdfc nifty bank etf"
+    },
+    {
+      "amfiCodes": [
+        "151495",
+        "151496"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151495",
+        "151496"
+      ],
+      "normalizedName": "hdfc nifty g sec apr 2029 index fund"
+    },
+    {
+      "amfiCodes": [
+        "150844",
+        "150845"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150844",
+        "150845"
+      ],
+      "normalizedName": "hdfc nifty g sec dec 2026 index fund"
+    },
+    {
+      "amfiCodes": [
+        "150846",
+        "150847"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150846",
+        "150847"
+      ],
+      "normalizedName": "hdfc nifty g sec july 2031 index fund"
+    },
+    {
+      "amfiCodes": [
+        "151180",
+        "151181"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151180",
+        "151181"
+      ],
+      "normalizedName": "hdfc nifty g sec jun 2027 index fund"
+    },
+    {
+      "amfiCodes": [
+        "151489",
+        "151490"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151489",
+        "151490"
+      ],
+      "normalizedName": "hdfc nifty g sec jun 2036 index fund"
+    },
+    {
+      "amfiCodes": [
+        "151182",
+        "151183"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151182",
+        "151183"
+      ],
+      "normalizedName": "hdfc nifty g sec sep 2032 index fund"
+    },
+    {
+      "amfiCodes": [
+        "154179",
+        "154180"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154179",
+        "154180"
+      ],
+      "normalizedName": "hdfc nifty india consumption index fund"
+    },
+    {
+      "amfiCodes": [
+        "153096",
+        "153097"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "153096",
+        "153097"
+      ],
+      "normalizedName": "hdfc nifty india digital index fund"
+    },
+    {
+      "amfiCodes": [
+        "150801"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150801"
+      ],
+      "normalizedName": "hdfc nifty it etf"
+    },
+    {
+      "amfiCodes": [
+        "152889",
+        "152890"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "152889",
+        "152890"
+      ],
+      "normalizedName": "hdfc nifty largemidcap 250 index fund"
+    },
+    {
+      "amfiCodes": [
+        "154790",
+        "154791",
+        "154792",
+        "154793"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154790",
+        "154791",
+        "154792",
+        "154793"
+      ],
+      "normalizedName": "hdfc nifty largemidcap250 plus 8 13 yr g sec 70 30 index fund"
+    },
+    {
+      "amfiCodes": [
+        "154504"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154504"
+      ],
+      "normalizedName": "hdfc nifty metal etf"
+    },
+    {
+      "amfiCodes": [
+        "154505",
+        "154506"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "154505",
+        "154506"
+      ],
+      "normalizedName": "hdfc nifty metal etf fof"
+    },
+    {
+      "amfiCodes": [
+        "151374"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151374"
+      ],
+      "normalizedName": "hdfc nifty midcap 150 etf"
+    },
+    {
+      "amfiCodes": [
+        "151724",
+        "151725"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151724",
+        "151725"
+      ],
+      "normalizedName": "hdfc nifty midcap 150 index fund"
+    },
+    {
+      "amfiCodes": [
+        "150477"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150477"
+      ],
+      "normalizedName": "hdfc nifty next 50 etf"
+    },
+    {
+      "amfiCodes": [
+        "149287",
+        "149288"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "149287",
+        "149288"
+      ],
+      "normalizedName": "hdfc nifty next 50 index fund"
+    },
+    {
+      "amfiCodes": [
+        "150802"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150802"
+      ],
+      "normalizedName": "hdfc nifty private bank etf"
+    },
+    {
+      "amfiCodes": [
+        "152350"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "152350"
+      ],
+      "normalizedName": "hdfc nifty psu bank etf"
+    },
+    {
+      "amfiCodes": [
+        "152521",
+        "152522"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "152521",
+        "152522"
+      ],
+      "normalizedName": "hdfc nifty realty index fund"
+    },
+    {
+      "amfiCodes": [
+        "151455",
+        "151456"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151455",
+        "151456"
+      ],
+      "normalizedName": "hdfc nifty sdl oct 2026 index fund"
+    },
+    {
+      "amfiCodes": [
+        "151570",
+        "151571"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151570",
+        "151571"
+      ],
+      "normalizedName": "hdfc nifty sdl plus g sec jun 2027 40 60 index fund"
+    },
+    {
+      "amfiCodes": [
+        "151375"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151375"
+      ],
+      "normalizedName": "hdfc nifty smallcap 250 etf"
+    },
+    {
+      "amfiCodes": [
+        "151726",
+        "151727"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "151726",
+        "151727"
+      ],
+      "normalizedName": "hdfc nifty smallcap 250 index fund"
+    },
+    {
+      "amfiCodes": [
+        "153404",
+        "153405"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "153404",
+        "153405"
+      ],
+      "normalizedName": "hdfc nifty top 20 equal weight index fund"
+    },
+    {
+      "amfiCodes": [
+        "150658"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150658"
+      ],
+      "normalizedName": "hdfc nifty100 low volatility 30 etf"
+    },
+    {
+      "amfiCodes": [
+        "152713",
+        "152714"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "152713",
+        "152714"
+      ],
+      "normalizedName": "hdfc nifty100 low volatility 30 index fund"
+    },
+    {
+      "amfiCodes": [
+        "150620"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150620"
+      ],
+      "normalizedName": "hdfc nifty100 quality 30 etf"
+    },
+    {
+      "amfiCodes": [
+        "153264",
+        "153265"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "153264",
+        "153265"
+      ],
+      "normalizedName": "hdfc nifty100 quality 30 index fund"
+    },
+    {
+      "amfiCodes": [
+        "150657"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150657"
+      ],
+      "normalizedName": "hdfc nifty200 momentum 30 etf"
+    },
+    {
+      "amfiCodes": [
+        "152429",
+        "152430"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "152429",
+        "152430"
+      ],
+      "normalizedName": "hdfc nifty200 momentum 30 index fund"
+    },
+    {
+      "amfiCodes": [
+        "149106",
+        "149107"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "149106",
+        "149107"
+      ],
+      "normalizedName": "hdfc nifty50 equal weight index fund"
+    },
+    {
+      "amfiCodes": [
+        "150619"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150619"
+      ],
+      "normalizedName": "hdfc nifty50 value 20 etf"
+    },
+    {
+      "amfiCodes": [
+        "152778",
+        "152779"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "152778",
+        "152779"
+      ],
+      "normalizedName": "hdfc nifty500 multicap 50 25 25 index fund"
+    },
+    {
+      "amfiCodes": [
+        "101996",
+        "101997",
+        "119109",
+        "119110"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "101996",
+        "101997",
+        "119109",
+        "119110"
+      ],
+      "normalizedName": "hdfc overnight fund"
+    },
+    {
+      "amfiCodes": [
+        "152081",
+        "152082",
+        "152083",
+        "152084"
+      ],
+      "candidateCodes": [
+        "152081",
+        "152082",
+        "152083",
+        "152084"
+      ],
+      "codesWithMetrics": [
+        "152081",
+        "152082",
+        "152083",
+        "152084"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc pharma and healthcare fund"
+    },
+    {
+      "amfiCodes": [
+        "136090",
+        "136094"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "136090",
+        "136094"
+      ],
+      "normalizedName": "hdfc retirement fund equity plan"
+    },
+    {
+      "amfiCodes": [
+        "136465",
+        "136466"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "136465",
+        "136466"
+      ],
+      "normalizedName": "hdfc retirement fund hybrid debt plan"
+    },
+    {
+      "amfiCodes": [
+        "136463",
+        "136464"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "136463",
+        "136464"
+      ],
+      "normalizedName": "hdfc retirement fund hybrid equity plan"
+    },
+    {
+      "amfiCodes": [
+        "113047",
+        "113048",
+        "119015",
+        "119016",
+        "133367",
+        "133368"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "113047",
+        "113048",
+        "119015",
+        "119016",
+        "133367",
+        "133368"
+      ],
+      "normalizedName": "hdfc short term fund"
+    },
+    {
+      "amfiCodes": [
+        "150556"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150556"
+      ],
+      "normalizedName": "hdfc silver etf"
+    },
+    {
+      "amfiCodes": [
+        "150736",
+        "150737"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "150736",
+        "150737"
+      ],
+      "normalizedName": "hdfc silver etf fund of fund"
+    },
+    {
+      "amfiCodes": [
+        "130501",
+        "130502",
+        "130503",
+        "130504"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "130501",
+        "130502",
+        "130503",
+        "130504"
+      ],
+      "normalizedName": "hdfc small cap fund"
+    },
+    {
+      "amfiCodes": [
+        "152057",
+        "152058",
+        "152059",
+        "152060"
+      ],
+      "candidateCodes": [
+        "152057",
+        "152058",
+        "152059",
+        "152060"
+      ],
+      "codesWithMetrics": [
+        "152057",
+        "152058",
+        "152059",
+        "152060"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc technology fund"
+    },
+    {
+      "amfiCodes": [
+        "151899",
+        "151900",
+        "151901",
+        "151902"
+      ],
+      "candidateCodes": [
+        "151899",
+        "151900",
+        "151901",
+        "151902"
+      ],
+      "codesWithMetrics": [
+        "151899",
+        "151900",
+        "151901",
+        "151902"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc transportation and logistics fund"
+    },
+    {
+      "amfiCodes": [
+        "145034",
+        "145035",
+        "145036",
+        "145037",
+        "145038",
+        "145039",
+        "145040",
+        "145041"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "145034",
+        "145035",
+        "145036",
+        "145037",
+        "145038",
+        "145039",
+        "145040",
+        "145041"
+      ],
+      "normalizedName": "hdfc ultra short term fund"
+    },
+    {
+      "amfiCodes": [
+        "102452",
+        "102453",
+        "105543",
+        "105544",
+        "105545",
+        "105546",
+        "105547",
+        "105548",
+        "118942",
+        "118943",
+        "118944",
+        "118945"
+      ],
+      "candidateCodes": [],
+      "codesWithMetrics": [],
+      "missingCodes": [
+        "102452",
+        "102453",
+        "105543",
+        "105544",
+        "105545",
+        "105546",
+        "105547",
+        "105548",
+        "118942",
+        "118943",
+        "118944",
+        "118945"
+      ],
+      "normalizedName": "hdfc ultra short to short term fund"
+    },
+    {
+      "amfiCodes": [
+        "101764",
+        "101765",
+        "118934",
+        "118935"
+      ],
+      "candidateCodes": [
+        "101764",
+        "101765",
+        "118934",
+        "118935"
+      ],
+      "codesWithMetrics": [
+        "101764",
+        "101765",
+        "118934",
+        "118935"
+      ],
+      "missingCodes": [],
+      "normalizedName": "hdfc value fund"
+    }
+  ],
   "sources": [
     {
       "configuredAMCs": [
