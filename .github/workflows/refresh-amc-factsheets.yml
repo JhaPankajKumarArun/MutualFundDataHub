@@ -1,7 +1,7 @@
 name: Refresh AMC fund intelligence
 on:
   schedule:
-    - cron: '30 3 * * 1'
+    - cron: '30 3 * * *'
   workflow_dispatch:
   push:
     branches: [main]
