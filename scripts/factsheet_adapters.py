@@ -137,6 +137,8 @@ class HDFCAdapter(GenericAdapter):
         if len(set(hits))!=1:return []
         if len(lines)>1 and lines[1].lower().startswith("an open ended"):
             fields["schemeType"]=re.split(r"\s{2,}",lines[1])[0]
+        # Only explicit labels and units; schema validation follows in refresh.
+        fields={**metrics(page),**expense_metrics(page),**fields}
         return [(name,hits[0],fields)]
 
 ADAPTERS={
