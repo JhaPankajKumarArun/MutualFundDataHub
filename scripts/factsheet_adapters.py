@@ -15,8 +15,7 @@ def extract(page, names):
     if len(matches)!=1:return None
     hits=re.findall(r"(?im)^\s*(?:AMFI\s+)?(?:Tier\s*I\s+)?Benchmark(?:\s+Index)?\s*[:\-]?\s*(Nifty\s+(?:50|500|Next\s+50|Midcap\s+150|Smallcap\s+250)\s*(?:\(\s*TRI\s*\)|TRI|Total Returns Index))\s*$",page)
     values={re.sub(r"\s+(?:\(\s*TRI\s*\)|TRI|Total Returns Index)$"," TRI",v,flags=re.I).strip() for v in hits}
-    if len(values)!=1:return None
-    return next(iter(matches)),next(iter(values))
+    return next(iter(matches)),next(iter(values)) if len(values)==1 else None
 def hsbc_profile(page,names):
     lines=[line.strip() for line in page.splitlines() if line.strip()]
     if not lines:return None
@@ -31,14 +30,17 @@ def hsbc_profile(page,names):
             # Accept only complete, explicitly identified TRI labels until other layouts are verified.
             if re.fullmatch(r"(?:Nifty|BSE|MSCI)\s+[A-Za-z0-9 &:/().+%-]+?\s+TRI",value,re.I) and not re.search(r"annualised|returns|benchmark|[+%]",value,re.I):hits.add(value)
     if len(hits)==1:return name,hits.pop()
-    return None
+    return name,None
 
 
 class GenericAdapter:
     name="generic"
     def rows(self,page,names):
         match=extract(page,names)
-        return [(match[0],match[1],{**metrics(page),**holdings_metrics(page),**allocation_metrics(page)})] if match else []
+        if not match:return []
+        if not match[1] and not re.search(r"(?im)^\s*Fund Details\b",page):return []
+        fields={**metrics(page),**holdings_metrics(page),**allocation_metrics(page)}
+        return [(match[0],match[1],fields)] if match[1] or fields else []
 
 class HSBCAdapter(GenericAdapter):
     name="hsbc"
@@ -71,11 +73,11 @@ class ProfileAdapter(GenericAdapter):
             value=re.sub(r"\s*\(TRI\)$"," TRI",value,flags=re.I)
             if re.fullmatch(r"(?:Nifty|BSE|MSCI)\s+[A-Za-z0-9 &:/.-]+?\s+TRI",value,re.I) and not re.search(r"annualised|returns|benchmark",value,re.I):
                 hits[norm(value)]=value
-        if len(hits)!=1:return []
+        benchmark=next(iter(hits.values())) if len(hits)==1 else None
         fields={**profile_metrics(page),**profile_details(page),**expense_metrics(page)}
         performance=labelled_performance(page)
         if performance:fields["publishedPerformance"]=performance
-        return [(name,next(iter(hits.values())),fields)]
+        return [(name,benchmark,fields)] if benchmark or fields else []
 
 class PPFASAdapter(GenericAdapter):
     name="ppfas"
@@ -96,14 +98,14 @@ class PPFASAdapter(GenericAdapter):
                 if re.fullmatch(r"(?:Nifty|BSE)\s+[A-Za-z0-9 &./-]+?\s+TRI",value,re.I):hits.add(value)
             m=re.match(r"AUM as on [A-Za-z]+ \d{1,2}, \d{4}:\s*[\x60₹]?\s*([\d,]+(?:\.\d+)?)\s+Crores?\b",line,re.I)
             if m:fields["aum"]={"value":float(m[1].replace(",","")),"unit":"Cr"}
-        if len(hits)!=1:return []
+        benchmark=next(iter(hits)) if len(hits)==1 else None
         from datetime import datetime
         for line in lines:
             m=re.match(r"Date of Inception / Allotment\s+([A-Za-z]+ \d{1,2}, \d{4})\b",line,re.I)
             if m:
                 try:fields["inceptionDate"]=datetime.strptime(m[1],"%B %d, %Y").date().isoformat()
                 except ValueError:pass
-        return [(name,hits.pop(),fields)]
+        return [(name,benchmark,fields)] if benchmark or fields else []
 
 class HDFCAdapter(GenericAdapter):
     name="hdfc"
