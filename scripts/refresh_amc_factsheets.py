@@ -167,6 +167,15 @@ def main():
         "candidateCodes":len(codes & set(found)),
         "codesWithMetrics":sum(bool(prior["schemes"].get(code,{}).get("metrics")) for code in codes)}
         for name,codes in sorted(amcs.items())]
+    # Reconcile HDFC against the actual NAV catalog, not a guessed scheme count.
+    hdfc_codes=set().union(*(codes for name,codes in amcs.items() if name.casefold().startswith("hdfc ")))
+    report["hdfcSchemeInventory"]=[]
+    for name,entries in sorted(names.items()):
+        codes={code for code,_ in entries} & hdfc_codes
+        if not codes:continue
+        extracted=codes & set(found)
+        stored={code for code in codes if prior["schemes"].get(code,{}).get("metrics")}
+        report["hdfcSchemeInventory"].append({"normalizedName":name,"amfiCodes":sorted(codes),"candidateCodes":sorted(extracted),"codesWithMetrics":sorted(stored),"missingCodes":sorted(codes-stored)})
     report["amcCount"]=len(amcs)
     report["unclassifiedAmfiCodes"]=len({code for entries in names.values() for code,_ in entries}-set().union(*amcs.values()))
     report.update(acceptedCodes=accepted,candidateCodes=len(found),catalogCodes=len(prior["schemes"]),amfiCodes=len({code for entries in names.values() for code,_ in entries}))
