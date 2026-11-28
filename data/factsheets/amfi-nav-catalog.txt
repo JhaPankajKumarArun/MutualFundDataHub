@@ -5359,7 +5359,7 @@ DSP Mutual Fund
  
 Groww Mutual Fund
  
-152891;INF666M01IP5;-;Groww Nifty 1D Rate Liquid ETF;;;111.8371;27-Nov-2026
+152891;INF666M01IP5;-;Groww Nifty 1D Rate Liquid ETF;;;111.8533;28-Nov-2026
  
 Mirae Asset Mutual Fund
  
@@ -8941,16 +8941,16 @@ DSP Mutual Fund
  
 Groww Mutual Fund
  
-119135;INF666M01451;-;Groww Liquid Fund;Direct Plan;Growth;2789.5838;27-Nov-2026
-119136;-;INF666M01469;Groww Liquid Fund;Direct Plan;Income Distribution cum capital withdrawal;1002.0907;27-Nov-2026
-115991;INF666M01014;-;Groww Liquid Fund;Regular Plan;Growth;2751.9473;27-Nov-2026
-119138;INF666M01501;INF666M01485;Groww Liquid Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1002.0288;27-Nov-2026
-119139;INF666M01519;INF666M01493;Groww Liquid Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1034.2563;27-Nov-2026
-119137;INF666M01527;INF666M01477;Groww Liquid Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.4033;27-Nov-2026
-115992;-;INF666M01022;Groww Liquid Fund;Regular Plan;Income Distribution cum capital withdrawal;1002.0894;27-Nov-2026
-115995;INF666M01071;INF666M01055;Groww Liquid Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1006.3987;27-Nov-2026
-115993;INF666M01089;INF666M01030;Groww Liquid Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1002.3935;27-Nov-2026
-115994;INF666M01063;INF666M01048;Groww Liquid Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1002.0234;27-Nov-2026
+119135;INF666M01451;-;Groww Liquid Fund;Direct Plan;Growth;2790.1174;28-Nov-2026
+119136;-;INF666M01469;Groww Liquid Fund;Direct Plan;Income Distribution cum capital withdrawal;1002.2721;28-Nov-2026
+115991;INF666M01014;-;Groww Liquid Fund;Regular Plan;Growth;2752.4659;28-Nov-2026
+119138;INF666M01501;INF666M01485;Groww Liquid Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1002.2205;28-Nov-2026
+119139;INF666M01519;INF666M01493;Groww Liquid Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1034.4541;28-Nov-2026
+119137;INF666M01527;INF666M01477;Groww Liquid Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.595;28-Nov-2026
+115992;-;INF666M01022;Groww Liquid Fund;Regular Plan;Income Distribution cum capital withdrawal;1002.2798;28-Nov-2026
+115995;INF666M01071;INF666M01055;Groww Liquid Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1006.5884;28-Nov-2026
+115993;INF666M01089;INF666M01030;Groww Liquid Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1002.5824;28-Nov-2026
+115994;INF666M01063;INF666M01048;Groww Liquid Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1002.2122;28-Nov-2026
  
 HSBC Mutual Fund
  
@@ -9671,20 +9671,20 @@ Choice Mutual Fund
  
 Groww Mutual Fund
  
-147458;-;INF666M01GM6;Groww Overnight Fund;Direct Plan;Income Distribution cum capital withdrawal;1001.5683;27-Nov-2026
-147452;INF666M01GP9;INF666M01GQ7;Groww Overnight Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1215.1127;27-Nov-2026
-147450;INF666M01GL8;-;Groww Overnight Fund;Direct Plan;Growth;1434.8881;27-Nov-2026
-147453;INF666M01GR5;INF666M01GS3;Groww Overnight Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1005.2643;27-Nov-2026
-147451;INF666M01GN4;INF666M01GO2;Groww Overnight Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.178;27-Nov-2026
-147455;-;INF666M01GU9;Groww Overnight Fund;Regular Plan;Income Distribution cum capital withdrawal;1001.0536;27-Nov-2026
-147457;INF666M01GX3;INF666M01GY1;Groww Overnight Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1001.2441;27-Nov-2026
-147454;INF666M01GT1;-;Groww Overnight Fund;Regular Plan;Growth;1424.8152;27-Nov-2026
-147459;INF666M01GZ8;INF666M01HA9;Groww Overnight Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1005.1789;27-Nov-2026
-147456;INF666M01GV7;INF666M01GW5;Groww Overnight Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1001.515;27-Nov-2026
-149394;-;-;Groww Overnight Fund;;;1331.6635;27-Nov-2026
+147458;-;INF666M01GM6;Groww Overnight Fund;Direct Plan;Income Distribution cum capital withdrawal;1001.5729;28-Nov-2026
+147452;INF666M01GP9;INF666M01GQ7;Groww Overnight Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1215.2992;28-Nov-2026
+147450;INF666M01GL8;-;Groww Overnight Fund;Direct Plan;Growth;1435.1083;28-Nov-2026
+147453;INF666M01GR5;INF666M01GS3;Groww Overnight Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1005.4184;28-Nov-2026
+147451;INF666M01GN4;INF666M01GO2;Groww Overnight Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.3295;28-Nov-2026
+147455;-;INF666M01GU9;Groww Overnight Fund;Regular Plan;Income Distribution cum capital withdrawal;1001.2289;28-Nov-2026
+147457;INF666M01GX3;INF666M01GY1;Groww Overnight Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1001.3944;28-Nov-2026
+147454;INF666M01GT1;-;Groww Overnight Fund;Regular Plan;Growth;1425.0294;28-Nov-2026
+147459;INF666M01GZ8;INF666M01HA9;Groww Overnight Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1005.33;28-Nov-2026
+147456;INF666M01GV7;INF666M01GW5;Groww Overnight Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1001.6655;28-Nov-2026
+149394;-;-;Groww Overnight Fund;;;1331.8646;28-Nov-2026
 149393;-;-;Groww Overnight Fund;;;1183.0934;27-Nov-2024
-149396;-;-;Groww Overnight Fund;;;1316.9505;27-Nov-2026
-149395;-;-;Groww Overnight Fund;;;1000;27-Nov-2026
+149396;-;-;Groww Overnight Fund;;;1317.1534;28-Nov-2026
+149395;-;-;Groww Overnight Fund;;;1000;28-Nov-2026
  
 Helios Mutual Fund
  

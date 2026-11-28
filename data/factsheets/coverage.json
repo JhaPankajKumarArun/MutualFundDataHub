@@ -841,9 +841,14 @@
         "Edelweiss"
       ],
       "datedLinks": 0,
-      "errorType": "HTTPError",
-      "pdfLinks": 0,
-      "status": "failed",
+      "pdfLinks": 19,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Edelweiss Factsheet - November 2026",
+          "url": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__November_2026_13112026161651.pdf"
+        }
+      ],
       "url": "https://www.edelweissmf.com/downloads/factsheets"
     },
     {
