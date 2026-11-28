@@ -16,7 +16,7 @@ on:
       - scripts/portfolio_movements.py
       - .github/workflows/hsbc-reference-parser.yml
 permissions:
-  contents: read
+  contents: write
 jobs:
   reference:
     runs-on: ubuntu-latest
@@ -47,6 +47,7 @@ jobs:
       - name: Normalize financial candidates
         run: |
           python scripts/normalize_observations.py observations.json normalized.json
+          python -c 'import json,collections; d=json.load(open("normalized.json"))["observations"]; v=[o for o in d if o["kind"]=="value_candidate"]; json.dump({"labels":collections.Counter(o["originalLabel"] for o in v).most_common(200),"samples":v[:200],"tableSamples":[o for o in d if o["kind"]=="table_cell"][:300]},open("normalization-samples.json","w"),indent=2)'
           python -c 'import json; d=json.load(open("normalized.json")); c=json.load(open("coverage.json")); c["normalization"]=d["coverage"]; assert d["coverage"]["total"]==c["observations"]["observations"]; json.dump(c,open("coverage.json","w"),indent=2); print(json.dumps(c,indent=2))'
       - name: Map AMFI scheme families
         run: |
@@ -55,10 +56,27 @@ jobs:
           python -c 'import json; d=json.load(open("identities.json")); c=json.load(open("coverage.json")); c["identity"]=d["coverage"]; c["unmatchedNames"]=[r["schemeName"] for r in d["mappings"] if not r["variants"]]; json.dump(c,open("coverage.json","w"),indent=2); print(json.dumps(c,indent=2))'
       - name: Reconcile evidence and report blockers
         run: python scripts/audit_reference.py raw.json sections.json normalized.json identities.json audit.json
+      - name: Persist diagnostic feedback
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p diagnostics/hsbc-reference
+          for file in coverage.json audit.json normalization-samples.json; do
+            if test -f "$file"; then cp "$file" diagnostics/hsbc-reference/; fi
+          done
+          printf '%s\n' "$GITHUB_SHA" > diagnostics/hsbc-reference/source-commit.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add diagnostics/hsbc-reference
+          if ! git diff --cached --quiet; then
+            git commit -m "Persist HSBC parser diagnostics [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: hsbc-reference-coverage
           path: |
+            normalization-samples.json
             coverage.json
             audit.json
