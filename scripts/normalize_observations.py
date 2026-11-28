@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 from decimal import Decimal, InvalidOperation
+from datetime import datetime
 from pathlib import Path
 
 REGISTRY = {
@@ -41,14 +42,44 @@ def canonical_label(value):
     label = re.sub(r"\s*[\(\[]\s*(?:%|years?|annualised|annualized)\s*[\)\]]\s*$", "", label)
     return ALIASES.get(label, label)
 
+TEXT_FIELDS = {
+    "inception date": "inceptionDate",
+    "date of inception / allotment": "inceptionDate",
+    "benchmark name": "benchmark",
+    "type of scheme": "schemeType",
+    "exit load": "exitLoad",
+}
 def normalize(o):
     result = dict(o)
     label = canonical_label(o.get("originalLabel"))
     field = REGISTRY.get(label)
+    text_field = TEXT_FIELDS.get(label.rstrip(":").strip())
     result["canonicalField"] = field[0] if field else None
     result["normalizedValue"] = None
     result["normalizedUnit"] = None
     result["normalizationIssues"] = []
+    if text_field and o.get("kind") == "value_candidate" and len(o.get("schemeCandidates", [])) == 1:
+        value = " ".join((o.get("originalText") or "").split())
+        result["canonicalField"] = text_field
+        if text_field == "inceptionDate":
+            parsed = None
+            for fmt in ("%d %B %Y", "%d %b %Y", "%d-%b-%Y", "%d/%m/%Y", "%d.%m.%Y", "%d-%m-%Y"):
+                try:
+                    parsed = datetime.strptime(value, fmt).date().isoformat()
+                    break
+                except ValueError:
+                    pass
+            if parsed:
+                result["normalizedValue"] = parsed
+                result["status"] = "normalized_candidate"
+            else:
+                result["normalizationIssues"].append("date_unresolved")
+        elif value:
+            # Text may be a partial line; retain as a candidate, not a complete disclosure.
+            result["normalizedValue"] = value
+            result["status"] = "normalized_candidate"
+            result["normalizationIssues"].append("text_completeness_unverified")
+        return result
     if o.get("kind") not in ("value_candidate", "table_cell") or not field:
         return result
     value = o.get("numericText")
