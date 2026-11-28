@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 278,
+  "acceptedCodes": 274,
   "amcCount": 56,
   "amcUniverse": [
     {
@@ -263,7 +263,7 @@
     },
     {
       "amfiCodes": 1870,
-      "candidateCodes": 4,
+      "candidateCodes": 0,
       "catalogCodes": 4,
       "codesWithMetrics": 4,
       "name": "Nippon India Mutual Fund"
@@ -397,7 +397,7 @@
   ],
   "amfiCatalogStatus": "live",
   "amfiCodes": 14486,
-  "candidateCodes": 278,
+  "candidateCodes": 274,
   "catalogCodes": 438,
   "documents": [
     {
@@ -2381,15 +2381,12 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "beta": 4,
-        "sharpe": 4
-      },
-      "reportingMonth": "2026-03-31",
-      "status": "extracted",
-      "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheets/Nippon-FS-Mar-2026.pdf"
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-October-2026.pdf"
     },
     {
       "adapter": "generic",
@@ -5240,41 +5237,13 @@
       "configuredAMCs": [
         "Nippon India"
       ],
-      "datedLinks": 99,
+      "datedLinks": 106,
       "pdfLinks": 180,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
           "title": "Download",
-          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-APR-2026.pdf"
-        },
-        {
-          "title": "Download",
-          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-AUGUST-2026.pdf"
-        },
-        {
-          "title": "Download",
-          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-JULY-2026.pdf"
-        },
-        {
-          "title": "Download",
-          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-JUNE-2026.pdf"
-        },
-        {
-          "title": "Download",
-          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-MAY-2026.pdf"
-        },
-        {
-          "title": "Download",
           "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-November-2026.pdf"
-        },
-        {
-          "title": "Download",
-          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-October-2026.pdf"
-        },
-        {
-          "title": "Download",
-          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-September-2026.pdf"
         },
         {
           "title": "Download",
@@ -5291,6 +5260,34 @@
         {
           "title": "D\u200bownload",
           "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Changes-in-Riskometers-in-FY24.pdf"
+        },
+        {
+          "title": "D\u200bownload",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Changes-in-Riskometers-in-FY25.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Fundamental-March-2016.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Fundamental-November-2018.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Fundamental-October-2018.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Fundamentals%20-%20August%202014.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Fundamentals%20-%20December%202018.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Fundamentals%20-%20February-2016.pdf"
         }
       ],
       "url": "https://mf.nipponindiaim.com/investor-service/downloads/factsheet-portfolio-and-other-disclosures"
