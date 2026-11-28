@@ -754,21 +754,21 @@ Navi Mutual Fund
  
 Nippon India Mutual Fund
  
-100852;-;INF204K01UM1;Nippon India Liquid Fund;Regular Plan;DAILY IDCW OPTION;1529.0272;28-Nov-2026
-118695;-;INF204K01ZG2;Nippon India Liquid Fund;Direct Plan;DAILY IDCW OPTION;1529.0337;28-Nov-2026
-118696;INF204K01ZI8;INF204K01ZJ6;Nippon India Liquid Fund;Direct Plan;MONTHLY IDCW OPTION;1587.7966;28-Nov-2026
-118698;INF204K01ZK4;INF204K01ZL2;Nippon India Liquid Fund;Direct Plan;QUARTERLY IDCW OPTION;1015.6214;28-Nov-2026
-118700;INF204KC1FN6;INF204K01ZM0;Nippon India Liquid Fund;Direct Plan;WEEKLY IDCW OPTION;1530.9438;28-Nov-2026
-118701;INF204K01ZH0;-;Nippon India Liquid Fund;Direct Plan;Growth Option;7045.5794;28-Nov-2026
-100855;INF204K01UO7;INF204K01UP4;Nippon India Liquid Fund;Regular Plan;MONTHLY IDCW OPTION;1584.4692;28-Nov-2026
-112340;INF204K01UQ2;INF204K01UR0;Nippon India Liquid Fund;Regular Plan;QUARTERLY IDCW OPTION;1015.2700;28-Nov-2026
-100837;INF204K01UL3;-;Nippon India Liquid Fund;Regular Plan;Retail Plan - Growth Option;6150.0306;28-Nov-2026
-100842;-;INF204K01UJ7;Nippon India Liquid Fund;Regular Plan;RETAIL Plan - DAILY IDCW OPTION;1524.5632;28-Nov-2026
-100843;INF204K01UT6;INF204K01UU4;Nippon India Liquid Fund;Regular Plan;RETAIL plan - MONTHLY IDCW OPTION;1326.9911;28-Nov-2026
-100844;INF204K01UV2;INF204K01UW0;Nippon India Liquid Fund;Regular Plan;RETAIL Plan - QUARTERLY IDCW OPTION;1226.2610;28-Nov-2026
-100838;-;INF204K01UK5;Nippon India Liquid Fund;Regular Plan;RETAIL Plan - WEEKLY IDCW OPTION;1034.5780;28-Nov-2026
-100853;INF204KC1FM8;INF204K01US8;Nippon India Liquid Fund;Regular Plan;WEEKLY IDCW OPTION;1530.9224;28-Nov-2026
-100851;INF204K01UN9;-;Nippon India Liquid Fund;Regular Plan;Growth Option;6942.4633;28-Nov-2026
+100852;-;INF204K01UM1;Nippon India Liquid Fund;Regular Plan;DAILY IDCW OPTION;1528.7400;29-Nov-2026
+118695;-;INF204K01ZG2;Nippon India Liquid Fund;Direct Plan;DAILY IDCW OPTION;1528.7400;29-Nov-2026
+118696;INF204K01ZI8;INF204K01ZJ6;Nippon India Liquid Fund;Direct Plan;MONTHLY IDCW OPTION;1588.1018;29-Nov-2026
+118698;INF204K01ZK4;INF204K01ZL2;Nippon India Liquid Fund;Direct Plan;QUARTERLY IDCW OPTION;1015.8166;29-Nov-2026
+118700;INF204KC1FN6;INF204K01ZM0;Nippon India Liquid Fund;Direct Plan;WEEKLY IDCW OPTION;1531.2381;29-Nov-2026
+118701;INF204K01ZH0;-;Nippon India Liquid Fund;Direct Plan;Growth Option;7046.9338;29-Nov-2026
+100855;INF204K01UO7;INF204K01UP4;Nippon India Liquid Fund;Regular Plan;MONTHLY IDCW OPTION;1584.7660;29-Nov-2026
+112340;INF204K01UQ2;INF204K01UR0;Nippon India Liquid Fund;Regular Plan;QUARTERLY IDCW OPTION;1015.4602;29-Nov-2026
+100837;INF204K01UL3;-;Nippon India Liquid Fund;Regular Plan;Retail Plan - Growth Option;6151.1744;29-Nov-2026
+100842;-;INF204K01UJ7;Nippon India Liquid Fund;Regular Plan;RETAIL Plan - DAILY IDCW OPTION;1524.2800;29-Nov-2026
+100843;INF204K01UT6;INF204K01UU4;Nippon India Liquid Fund;Regular Plan;RETAIL plan - MONTHLY IDCW OPTION;1327.2379;29-Nov-2026
+100844;INF204K01UV2;INF204K01UW0;Nippon India Liquid Fund;Regular Plan;RETAIL Plan - QUARTERLY IDCW OPTION;1226.4889;29-Nov-2026
+100838;-;INF204K01UK5;Nippon India Liquid Fund;Regular Plan;RETAIL Plan - WEEKLY IDCW OPTION;1034.7705;29-Nov-2026
+100853;INF204KC1FM8;INF204K01US8;Nippon India Liquid Fund;Regular Plan;WEEKLY IDCW OPTION;1531.2092;29-Nov-2026
+100851;INF204K01UN9;-;Nippon India Liquid Fund;Regular Plan;Growth Option;6943.7641;29-Nov-2026
 100849;-;-;Nippon India Liquid Fund;Regular Plan;Daily Dividend Reinvestment Option;1114.1500;20-May-2018
 100845;-;-;Nippon India Liquid Fund;Regular Plan;Growth Option;2714.7678;20-May-2018
 114251;-;-;Nippon India Liquid Fund;Regular Plan;Monthly Dividend Option;1004.4865;20-May-2018
@@ -1415,16 +1415,16 @@ Mahindra Manulife Mutual Fund
  
 Nippon India Mutual Fund
  
-145830;-;INF204KB1Q73;Nippon India Overnight Fund;Regular Plan;DAILY IDCW Option;100.0203;28-Nov-2026
-145812;-;INF204KB1R49;Nippon India Overnight Fund;Direct Plan;DAILY IDCW Option;100.0206;28-Nov-2026
-145810;INF204KB1R31;-;Nippon India Overnight Fund;Direct Plan;Growth Option;149.7378;28-Nov-2026
-145824;INF204KB1R64;INF204KB1R72;Nippon India Overnight Fund;Direct Plan;MONTHLY IDCW Option;100.1677;28-Nov-2026
-145825;INF204KB1R80;INF204KB1R98;Nippon India Overnight Fund;Direct Plan;QUARTERLY IDCW Option;101.3402;28-Nov-2026
-145823;-;INF204KB1R56;Nippon India Overnight Fund;Direct Plan;WEEKLY IDCW Option;100.0206;28-Nov-2026
-145827;INF204KB1Q99;INF204KB1R07;Nippon India Overnight Fund;Regular Plan;MONTHLY IDCW Option;100.1582;28-Nov-2026
-145833;INF204KB1R15;INF204KB1R23;Nippon India Overnight Fund;Regular Plan;QUARTERLY IDCW Option;101.3225;28-Nov-2026
-145811;INF204KB1Q65;-;Nippon India Overnight Fund;Regular Plan;Growth Option;148.6595;28-Nov-2026
-145826;-;INF204KB1Q81;Nippon India Overnight Fund;Regular Plan;WEEKLY IDCW Option;100.0204;28-Nov-2026
+145830;-;INF204KB1Q73;Nippon India Overnight Fund;Regular Plan;DAILY IDCW Option;100.0050;29-Nov-2026
+145812;-;INF204KB1R49;Nippon India Overnight Fund;Direct Plan;DAILY IDCW Option;100.0050;29-Nov-2026
+145810;INF204KB1R31;-;Nippon India Overnight Fund;Direct Plan;Growth Option;149.7611;29-Nov-2026
+145824;INF204KB1R64;INF204KB1R72;Nippon India Overnight Fund;Direct Plan;MONTHLY IDCW Option;100.1833;29-Nov-2026
+145825;INF204KB1R80;INF204KB1R98;Nippon India Overnight Fund;Direct Plan;QUARTERLY IDCW Option;101.3560;29-Nov-2026
+145823;-;INF204KB1R56;Nippon India Overnight Fund;Direct Plan;WEEKLY IDCW Option;100.0362;29-Nov-2026
+145827;INF204KB1Q99;INF204KB1R07;Nippon India Overnight Fund;Regular Plan;MONTHLY IDCW Option;100.1736;29-Nov-2026
+145833;INF204KB1R15;INF204KB1R23;Nippon India Overnight Fund;Regular Plan;QUARTERLY IDCW Option;101.3381;29-Nov-2026
+145811;INF204KB1Q65;-;Nippon India Overnight Fund;Regular Plan;Growth Option;148.6823;29-Nov-2026
+145826;-;INF204KB1Q81;Nippon India Overnight Fund;Regular Plan;WEEKLY IDCW Option;100.0357;29-Nov-2026
  
 PGIM India Mutual Fund
  
@@ -13109,7 +13109,7 @@ Nippon India Mutual Fund
 147579;INF204KB15D0;-;Nippon India ETF BSE Sensex Next 50;Direct Plan;;92.9088;27-Nov-2026
 140095;INF204KB19I1;-;Nippon India ETF Hang Seng BeES;Direct Plan;;402.2210;27-Nov-2026
 121146;INF204K014N5;-;Nippon India ETF Nifty 100;Direct Plan;;280.9200;27-Nov-2026
-140086;INF732E01037;-;Nippon India ETF Nifty 1D Rate Liquid BeES;Direct Plan;;1000.0000;27-Nov-2026
+140086;INF732E01037;-;Nippon India ETF Nifty 1D Rate Liquid BeES;Direct Plan;;1000.0000;29-Nov-2026
 148800;INF204KC1030;-;Nippon India ETF Nifty 5 yr Benchmark G-Sec;Direct Plan;;66.0442;27-Nov-2026
 140084;INF204KB14I2;-;Nippon India ETF Nifty 50 BeES;Direct Plan;;292.2645;27-Nov-2026
 140094;INF732E01128;-;Nippon India ETF Nifty 50 Shariah BeES;Direct Plan;;475.4376;27-Nov-2026
@@ -13124,7 +13124,7 @@ Nippon India Mutual Fund
 140085;INF732E01045;-;Nippon India ETF Nifty Next 50 Junior BeES;Direct Plan;;786.9513;27-Nov-2026
 140089;INF204KB16I7;-;Nippon India ETF Nifty PSU Bank BeES;Direct Plan;;105.9271;27-Nov-2026
 148798;INF204KC1022;-;Nippon India ETF Nifty SDL Apr 2026 Top 20 Equal Weight;Direct Plan;;137.8305;30-Apr-2026
-153725;INF204KC1FU1;-;Nippon India Nifty 1D Rate Liquid ETF- Growth;Direct Plan;;1066.2771;27-Nov-2026
+153725;INF204KC1FU1;-;Nippon India Nifty 1D Rate Liquid ETF- Growth;Direct Plan;;1066.5965;29-Nov-2026
 149465;INF204KC1337;-;Nippon India Nifty Auto ETF;Direct Plan;;291.8265;27-Nov-2026
 153810;INF204KC1GH6;-;Nippon India Nifty India Manufacturing ETF;Direct Plan;;160.8539;27-Nov-2026
 149008;INF204KC1089;-;Nippon India Nifty Pharma ETF;Direct Plan;;29.7881;27-Nov-2026
