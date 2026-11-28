@@ -68,7 +68,7 @@ def dated_pdf(url,title,today):
         year=2000+int(m[2])
         dates.add(dt.date(year,month,1))
     # Numeric reporting dates in link titles or filenames, never directory upload dates.
-    for m in re.finditer(r"(?<!\d)(20\d{2})[ ./](0?[1-9]|1[0-2])(?:[ ./](\d{1,2}))?(?!\d)",text):
+    for m in re.finditer(r"(?<!\d)(20\d{2})[ ./](0?[1-9]|1[0-2])(?:[ ./](\d{1,2}))?(?!\d|[ ./]\d)",text):
         try:
             d=dt.date(int(m[1]),int(m[2]),int(m[3] or 1))
             dates.add(d.replace(day=1))
