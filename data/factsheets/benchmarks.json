@@ -1,16 +1,28 @@
 {
   "hsbcHistoricalDocuments": {
-    "modifiedDuration": {
+    "2026-04-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/0ad32e13-42ac-49ca-8482-548c6cc735ac/the-asset-april-2026.pdf": {
       "codes": 120,
       "reportingMonth": "2026-04-30"
     },
-    "publishedPerformance": {
-      "codes": 216,
-      "reportingMonth": "2026-09-30"
+    "2026-05-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/bdbc1cbb-fe09-4ec2-8680-62857249a5ea/the-asset-may-2026.pdf": {
+      "codes": 120,
+      "reportingMonth": "2026-05-31"
     },
-    "ytm": {
+    "2026-06-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5b15dfe0-604c-4ff5-a161-8073a9bbaae7/the-asset-june-2026.pdf": {
+      "codes": 120,
+      "reportingMonth": "2026-06-30"
+    },
+    "2026-07-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/baebe6b0-a743-464f-a639-5069594ff653/the-asset-july-2026.pdf": {
+      "codes": 112,
+      "reportingMonth": "2026-07-31"
+    },
+    "2026-08-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/877d5650-5ef4-4c3e-88d7-1cf5c7446f23/the-asset-august-2026.pdf": {
       "codes": 193,
       "reportingMonth": "2026-08-31"
+    },
+    "2026-09-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/ca9f21ff-717b-482c-bd54-3663d5e578c0/the-asset-factsheet-september-2026.pdf": {
+      "codes": 216,
+      "reportingMonth": "2026-09-30"
     }
   },
   "schema": 1,

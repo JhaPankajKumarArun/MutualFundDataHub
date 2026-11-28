@@ -8986,9 +8986,9 @@ Invesco Mutual Fund
  
 Jio BlackRock Mutual Fund
  
-153651;INF22M001010;-;JioBlackRock Liquid Fund;Direct Plan;Growth Option;1091.1952;27-Nov-2026
-154117;INF22M001127;INF22M001135;JioBlackRock Liquid Fund;Direct Plan;Weekly IDCW Option;1001.5592;27-Nov-2026
-154645;INF22M001267;-;JioBlackRock Liquid Fund;Regular Plan;Growth Option;1016.4054;27-Nov-2026
+153651;INF22M001010;-;JioBlackRock Liquid Fund;Direct Plan;Growth Option;1091.4034;28-Nov-2026
+154117;INF22M001127;INF22M001135;JioBlackRock Liquid Fund;Direct Plan;Weekly IDCW Option;1001.7503;28-Nov-2026
+154645;INF22M001267;-;JioBlackRock Liquid Fund;Regular Plan;Growth Option;1016.5957;28-Nov-2026
  
 JM Financial Mutual Fund
  
@@ -9721,9 +9721,9 @@ Invesco Mutual Fund
  
 Jio BlackRock Mutual Fund
  
-153650;INF22M001036;-;JioBlackRock Overnight Fund;Direct Plan;Growth Option;1076.1288;27-Nov-2026
-154640;INF22M001317;-;JioBlackRock Overnight Fund;Regular Plan;Growth Option;1013.7383;27-Nov-2026
-154070;-;-;JioBlackRock Overnight Fund;;Unclaimed Redemption - Upto 3 years - Growth Option;1052.2921;27-Nov-2026
+153650;INF22M001036;-;JioBlackRock Overnight Fund;Direct Plan;Growth Option;1076.2953;28-Nov-2026
+154640;INF22M001317;-;JioBlackRock Overnight Fund;Regular Plan;Growth Option;1013.8929;28-Nov-2026
+154070;-;-;JioBlackRock Overnight Fund;;Unclaimed Redemption - Upto 3 years - Growth Option;1052.4549;28-Nov-2026
  
 JM Financial Mutual Fund
  
@@ -9769,9 +9769,9 @@ NJ Mutual Fund
  
 Samco Mutual Fund
  
-150631;INF0K1H01040;-;Samco Overnight Fund;Direct Plan;Growth;1270.5531;27-Nov-2026
-150632;INF0K1H01032;-;Samco Overnight Fund;Regular Plan;Growth;1259.4688;27-Nov-2026
-153021;-;-;Samco Overnight Fund;;;1111.6706;27-Nov-2026
+150631;INF0K1H01040;-;Samco Overnight Fund;Direct Plan;Growth;1270.7499;28-Nov-2026
+150632;INF0K1H01032;-;Samco Overnight Fund;Regular Plan;Growth;1259.6572;28-Nov-2026
+153021;-;-;Samco Overnight Fund;;;1111.8428;28-Nov-2026
  
 Shriram Mutual Fund
  

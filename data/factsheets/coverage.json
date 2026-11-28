@@ -1741,6 +1741,7 @@
     {
       "adapter": "hsbc",
       "candidateCodes": 116,
+      "checkpointSaved": true,
       "distinctSchemes": 24,
       "fieldCodeCounts": {
         "largeCap": 4,
@@ -1749,6 +1750,7 @@
         "stddev": 66
       },
       "historical": true,
+      "persistedMetricCodes": 112,
       "reportingMonth": "2026-07-31",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/baebe6b0-a743-464f-a639-5069594ff653/the-asset-july-2026.pdf"
@@ -1756,6 +1758,7 @@
     {
       "adapter": "hsbc",
       "candidateCodes": 120,
+      "checkpointSaved": true,
       "distinctSchemes": 25,
       "fieldCodeCounts": {
         "largeCap": 4,
@@ -1764,6 +1767,7 @@
         "stddev": 70
       },
       "historical": true,
+      "persistedMetricCodes": 120,
       "reportingMonth": "2026-06-30",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5b15dfe0-604c-4ff5-a161-8073a9bbaae7/the-asset-june-2026.pdf"
@@ -1771,6 +1775,7 @@
     {
       "adapter": "hsbc",
       "candidateCodes": 120,
+      "checkpointSaved": true,
       "distinctSchemes": 25,
       "fieldCodeCounts": {
         "modifiedDuration": 62,
@@ -1778,6 +1783,7 @@
         "stddev": 70
       },
       "historical": true,
+      "persistedMetricCodes": 120,
       "reportingMonth": "2026-05-31",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/bdbc1cbb-fe09-4ec2-8680-62857249a5ea/the-asset-may-2026.pdf"
@@ -4835,9 +4841,9 @@
     }
   ],
   "hsbcHistoricalAttempts": 6,
-  "hsbcHistoricalCheckpointCount": 3,
-  "hsbcHistoricalNewCheckpoints": 0,
-  "hsbcHistoricalUncheckpointedAttempts": 3,
+  "hsbcHistoricalCheckpointCount": 6,
+  "hsbcHistoricalNewCheckpoints": 6,
+  "hsbcHistoricalUncheckpointedAttempts": 0,
   "sources": [
     {
       "configuredAMCs": [
@@ -5065,14 +5071,9 @@
         "Edelweiss"
       ],
       "datedLinks": 0,
-      "pdfLinks": 19,
-      "status": "no_dated_pdf",
-      "unrecognizedDateSamples": [
-        {
-          "title": "Edelweiss Factsheet - November 2026",
-          "url": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__November_2026_13112026161651.pdf"
-        }
-      ],
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
       "url": "https://www.edelweissmf.com/downloads/factsheets"
     },
     {
