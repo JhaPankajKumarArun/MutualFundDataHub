@@ -122,8 +122,14 @@ def main():
                     codes=set()
                     matched_names=set()
                     matched_pages=0
-                    for page in content.split("\f"):
+                    rejected_profiles=[]
+                    for page_number,page in enumerate(content.split("\f"),1):
                         rows=adapter.rows(page,names)
+                        if adapter.name=="hdfc" and not rows:
+                            lines=[line.strip() for line in page.splitlines() if line.strip()]
+                            titles=[re.split(r"\s{2,}",line)[0] for line in lines[:6]]
+                            if any(norm(t).startswith("hdfc ") for t in titles):
+                                rejected_profiles.append({"page":page_number,"titles":titles,"exactMatches":[t for t in titles if norm(t) in names],"benchmarkEvidence":[line[:250] for i,line in enumerate(lines) if re.search(r"benchmark name",line,re.I) or (i and re.search(r"benchmark name",lines[i-1],re.I))][:8]})
                         for name,benchmark,fields in rows:
                             matched_names.add(name)
                         for n,value,fields in rows:
@@ -137,6 +143,7 @@ def main():
                                 for key in fields:field_codes.setdefault(key,set()).add(code)
                                 found.setdefault(code,[]).append({"name":value,"isins":isins,"source":u,"verifiedAsOf":asof,"metrics":fields})
                     doc.update(status="extracted" if codes else "no_matches",adapter=adapter.name,reportingMonth=asof,distinctSchemes=len(matched_names),candidateCodes=len(codes),fieldCodeCounts={k:len(v) for k,v in field_codes.items()})
+                    if adapter.name=="hdfc":doc["rejectedProfiles"]=rejected_profiles
                     print("Matched pages:",matched_pages,"adapter:",adapter.name,"distinct schemes:",len(matched_names),"fields:",sorted(coverage),flush=True)
                 except (requests.RequestException, subprocess.SubprocessError, OSError, ValueError) as exc:
                     doc.update(status='failed',errorType=type(exc).__name__)
