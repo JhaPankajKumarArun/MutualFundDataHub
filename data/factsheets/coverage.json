@@ -419,8 +419,10 @@
       "fieldCodeCounts": {
         "aum": 60,
         "averageAum": 36,
+        "beta": 48,
         "inceptionDate": 56,
-        "schemeType": 32
+        "schemeType": 32,
+        "stddev": 48
       },
       "reportingMonth": "2026-10-31",
       "status": "extracted",
