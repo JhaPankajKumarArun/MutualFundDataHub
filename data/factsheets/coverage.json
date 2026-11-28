@@ -1,6 +1,6 @@
 {
   "acceptedCodes": 218,
-  "amcCount": 55,
+  "amcCount": 56,
   "amcUniverse": [
     {
       "amfiCodes": 45,
@@ -122,7 +122,7 @@
       "name": "Edelweiss Mutual Fund"
     },
     {
-      "amfiCodes": 321,
+      "amfiCodes": 309,
       "candidateCodes": 0,
       "catalogCodes": 0,
       "codesWithMetrics": 0,
@@ -157,11 +157,18 @@
       "name": "Helios Mutual Fund"
     },
     {
-      "amfiCodes": 2524,
+      "amfiCodes": 2507,
       "candidateCodes": 0,
       "catalogCodes": 0,
       "codesWithMetrics": 0,
       "name": "ICICI Prudential Mutual Fund"
+    },
+    {
+      "amfiCodes": 12,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "IL&FS Mutual Fund (IDF)"
     },
     {
       "amfiCodes": 114,
@@ -346,7 +353,7 @@
       "name": "Trust Mutual Fund"
     },
     {
-      "amfiCodes": 1379,
+      "amfiCodes": 1374,
       "candidateCodes": 0,
       "catalogCodes": 0,
       "codesWithMetrics": 0,
@@ -1252,5 +1259,5 @@
       "url": "https://www.zerodhafundhouse.com/resources/fund-documents/"
     }
   ],
-  "unclassifiedAmfiCodes": 0
+  "unclassifiedAmfiCodes": 22
 }
