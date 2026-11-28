@@ -136,6 +136,7 @@ def main():
                             validated=validate_fields(fields,asof)
                             if set(fields)-set(validated):print('Rejected fields:',n,sorted(set(fields)-set(validated)),flush=True)
                             fields=validated
+                            if not value and not fields:continue
                             coverage.update(fields.keys())
                             matched_pages+=1
                             for code,isins in names[n]:
@@ -156,7 +157,6 @@ def main():
     for code,rows in found.items():
         latest=max(x["verifiedAsOf"] for x in rows)
         candidates=[x for x in rows if x["verifiedAsOf"]==latest]
-        if len({norm(x["name"]) for x in candidates})!=1:continue
         old=prior["schemes"].get(code,{})
         if latest>=old.get("verifiedAsOf",""):
             if old.get("verifiedAsOf")==latest:
