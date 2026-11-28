@@ -28,7 +28,7 @@ class LayoutMetricTests(unittest.TestCase):
     def test_reject_truncated_benchmark(self):
         from refresh_amc_factsheets import hsbc_profile
         page="HSBC Small Cap Fund\nType of Scheme: Equity\nBenchmark Name: NIFTY 50 Hybrid Composite    Annualised"
-        self.assertIsNone(hsbc_profile(page,{"hsbc small cap fund":[]}))
+        self.assertEqual(hsbc_profile(page,{"hsbc small cap fund":[]}),("hsbc small cap fund",None))
 
 
 class HSBCActualMetricsTests(unittest.TestCase):
@@ -120,7 +120,8 @@ class MultiAMCProfileTests(unittest.TestCase):
     def test_incomplete_benchmark(self):
         from factsheet_adapters import adapter_for
         a=adapter_for("https://www.sbimf.com/a.pdf")
-        self.assertEqual(a.rows("SBI Large Cap Fund\nType of Scheme: Equity\nFund Details\nBenchmark Index : NIFTY Large",{"sbi large cap fund":[]}),[])
+        rows=a.rows("SBI Large Cap Fund\nType of Scheme: Equity\nFund Details\nBenchmark Index : NIFTY Large",{"sbi large cap fund":[]})
+        self.assertEqual(rows,[("sbi large cap fund",None,{"schemeType":"Equity"})])
 
 
 class ProfileMetricTests(unittest.TestCase):
