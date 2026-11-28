@@ -15,6 +15,9 @@ on:
       - scripts/ingest_reference_history.py
       - scripts/portfolio_movements.py
       - .github/workflows/hsbc-reference-parser.yml
+concurrency:
+  group: hsbc-reference-${{ github.ref }}
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -60,6 +63,8 @@ jobs:
         if: always() && github.ref == 'refs/heads/main'
         run: |
           mkdir -p diagnostics/hsbc-reference
+          rm -f diagnostics/hsbc-reference/{coverage.json,audit.json,normalization-samples.json}
+          printf '%s\n' '${{ job.status }}' > diagnostics/hsbc-reference/job-status.txt
           for file in coverage.json audit.json normalization-samples.json; do
             if test -f "$file"; then cp "$file" diagnostics/hsbc-reference/; fi
           done
