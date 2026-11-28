@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 1901,
+  "acceptedCodes": 1905,
   "amcCount": 56,
   "amcUniverse": [
     {
@@ -137,9 +137,9 @@
     },
     {
       "amfiCodes": 579,
-      "candidateCodes": 241,
-      "catalogCodes": 241,
-      "codesWithMetrics": 241,
+      "candidateCodes": 245,
+      "catalogCodes": 245,
+      "codesWithMetrics": 245,
       "name": "HDFC Mutual Fund"
     },
     {
@@ -397,8 +397,8 @@
   ],
   "amfiCatalogStatus": "live",
   "amfiCodes": 14486,
-  "candidateCodes": 1901,
-  "catalogCodes": 1901,
+  "candidateCodes": 1905,
+  "catalogCodes": 1905,
   "documents": [
     {
       "adapter": "ppfas",
@@ -1681,6 +1681,107 @@
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/f111d9ef-4a93-4e3e-9c50-e7ff6c83b330/the-asset-as-on-october-2026.pdf"
     },
     {
+      "adapter": "hsbc",
+      "candidateCodes": 216,
+      "distinctSchemes": 41,
+      "fieldCodeCounts": {
+        "aum": 141,
+        "averageAum": 141,
+        "beta": 82,
+        "directBER": 135,
+        "equityTurnoverMultiple": 78,
+        "grossTurnoverMultiple": 83,
+        "inceptionDate": 141,
+        "macaulayDuration": 85,
+        "modifiedDuration": 81,
+        "publishedPerformance": 97,
+        "regularBER": 141,
+        "schemeType": 141,
+        "sharpe": 62,
+        "stddev": 82,
+        "ytm": 127
+      },
+      "reportingMonth": "2026-09-30",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/ca9f21ff-717b-482c-bd54-3663d5e578c0/the-asset-factsheet-september-2026.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 193,
+      "distinctSchemes": 35,
+      "fieldCodeCounts": {
+        "aum": 34,
+        "averageAum": 34,
+        "beta": 82,
+        "directBER": 34,
+        "inceptionDate": 28,
+        "macaulayDuration": 26,
+        "modifiedDuration": 83,
+        "publishedPerformance": 22,
+        "regularBER": 34,
+        "schemeType": 34,
+        "stddev": 82,
+        "ytm": 114
+      },
+      "reportingMonth": "2026-08-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/877d5650-5ef4-4c3e-88d7-1cf5c7446f23/the-asset-august-2026.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 116,
+      "distinctSchemes": 24,
+      "fieldCodeCounts": {
+        "largeCap": 4,
+        "modifiedDuration": 62,
+        "sharpe": 70,
+        "stddev": 66
+      },
+      "reportingMonth": "2026-07-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/baebe6b0-a743-464f-a639-5069594ff653/the-asset-july-2026.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 120,
+      "distinctSchemes": 25,
+      "fieldCodeCounts": {
+        "largeCap": 4,
+        "modifiedDuration": 62,
+        "sharpe": 74,
+        "stddev": 70
+      },
+      "reportingMonth": "2026-06-30",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5b15dfe0-604c-4ff5-a161-8073a9bbaae7/the-asset-june-2026.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 120,
+      "distinctSchemes": 25,
+      "fieldCodeCounts": {
+        "modifiedDuration": 62,
+        "sharpe": 74,
+        "stddev": 70
+      },
+      "reportingMonth": "2026-05-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/bdbc1cbb-fe09-4ec2-8680-62857249a5ea/the-asset-may-2026.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 120,
+      "distinctSchemes": 25,
+      "fieldCodeCounts": {
+        "modifiedDuration": 62,
+        "sharpe": 74,
+        "stddev": 70
+      },
+      "reportingMonth": "2026-04-30",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/0ad32e13-42ac-49ca-8482-548c6cc735ac/the-asset-april-2026.pdf"
+    },
+    {
       "adapter": "generic",
       "candidateCodes": 92,
       "distinctSchemes": 22,
@@ -1867,14 +1968,19 @@
         "148610",
         "148611"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "148608",
         "148609",
         "148610",
         "148611"
       ],
+      "codesWithMetrics": [
+        "148608",
+        "148609",
+        "148610",
+        "148611"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc"
     },
     {
@@ -4698,6 +4804,8 @@
       "normalizedName": "hdfc value fund"
     }
   ],
+  "hsbcHistoricalAttempts": 6,
+  "hsbcHistoricalCheckpointCount": 3,
   "sources": [
     {
       "configuredAMCs": [

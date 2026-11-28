@@ -791,14 +791,14 @@ PGIM India Mutual Fund
 138282;INF223J01BB6;-;PGIM India Liquid Fund;;;26.2743;28-Jul-2019
 138304;INF223J01VD0;-;PGIM India Liquid Fund;;;140.0664;28-Jul-2019
 138286;INF223J01BQ4;-;PGIM India Liquid Fund;;;186.8975;21-Jan-2022
-138285;-;INF223J01BO9;PGIM India Liquid Fund;Regular Plan;Regular IDCW;100.304;28-Nov-2026
-138297;INF223J01NR7;-;PGIM India Liquid Fund;Direct Plan;Direct IDCW;133.831;28-Nov-2026
-138299;INF223J01NS5;-;PGIM India Liquid Fund;Direct Plan;Direct Growth;375.5222;28-Nov-2026
-138298;INF223J01NT3;INF223J01NU1;PGIM India Liquid Fund;Direct Plan;Direct IDCW;115.0401;28-Nov-2026
-138301;INF223J01NV9;INF223J01NW7;PGIM India Liquid Fund;Direct Plan;Direct IDCW;100.5242;28-Nov-2026
-138288;INF223J01BP6;-;PGIM India Liquid Fund;Regular Plan;Regular Growth;370.525;28-Nov-2026
-138287;INF223J01BL5;-;PGIM India Liquid Fund;Regular Plan;Regular IDCW;115.4189;28-Nov-2026
-138289;INF223J01BU6;-;PGIM India Liquid Fund;Regular Plan;Regular IDCW;100.5239;28-Nov-2026
+138285;-;INF223J01BO9;PGIM India Liquid Fund;Regular Plan;Regular IDCW;100.304;29-Nov-2026
+138297;INF223J01NR7;-;PGIM India Liquid Fund;Direct Plan;Direct IDCW;133.8573;29-Nov-2026
+138299;INF223J01NS5;-;PGIM India Liquid Fund;Direct Plan;Direct Growth;375.596;29-Nov-2026
+138298;INF223J01NT3;INF223J01NU1;PGIM India Liquid Fund;Direct Plan;Direct IDCW;115.0627;29-Nov-2026
+138301;INF223J01NV9;INF223J01NW7;PGIM India Liquid Fund;Direct Plan;Direct IDCW;100.544;29-Nov-2026
+138288;INF223J01BP6;-;PGIM India Liquid Fund;Regular Plan;Regular Growth;370.5968;29-Nov-2026
+138287;INF223J01BL5;-;PGIM India Liquid Fund;Regular Plan;Regular IDCW;115.4413;29-Nov-2026
+138289;INF223J01BU6;-;PGIM India Liquid Fund;Regular Plan;Regular IDCW;100.5434;29-Nov-2026
 138280;-;INF223J01BI1;PGIM India Liquid Fund;;;10.301;28-Jul-2019
 138279;INF223J01BR2;INF223J01BS0;PGIM India Liquid Fund;;;10.0577;30-Jul-2018
 138281;INF223J01BJ9;-;PGIM India Liquid Fund;;;27.706;28-Jul-2019
@@ -1388,10 +1388,10 @@ ITI Mutual Fund
  
 Kotak Mahindra Mutual Fund
  
-146141;INF174KA1BF9;-;Kotak Overnight Fund;Direct Plan;Growth;1486.9329;27-Nov-2026
-146142;INF174KA1BC6;-;Kotak Overnight Fund;Regular Plan;Growth;1476.1725;27-Nov-2026
-146140;-;INF174KA1BE2;Kotak Overnight Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1003.6055;27-Nov-2026
-146138;-;INF174KA1BB8;Kotak Overnight Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1004.7568;27-Nov-2026
+146141;INF174KA1BF9;-;Kotak Overnight Fund;Direct Plan;Growth;1487.1672;28-Nov-2026
+146142;INF174KA1BC6;-;Kotak Overnight Fund;Regular Plan;Growth;1476.4007;28-Nov-2026
+146140;-;INF174KA1BE2;Kotak Overnight Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1003.7635;28-Nov-2026
+146138;-;INF174KA1BB8;Kotak Overnight Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1004.911;28-Nov-2026
  
 LIC Mutual Fund
  
@@ -1428,12 +1428,12 @@ Nippon India Mutual Fund
  
 PGIM India Mutual Fund
  
-147605;-;INF663L01T35;PGIM India Overnight Fund;Direct Plan;Direct IDCW;1000.0088;28-Nov-2026
-147606;INF663L01T01;-;PGIM India Overnight Fund;Direct Plan;Direct Growth;1435.9137;28-Nov-2026
-147608;INF663L01T19;INF663L01T27;PGIM India Overnight Fund;Direct Plan;Direct IDCW;1000.2079;28-Nov-2026
-147609;-;INF663L01T76;PGIM India Overnight Fund;Regular Plan;Regular IDCW;1000;28-Nov-2026
-147607;INF663L01T50;INF663L01T68;PGIM India Overnight Fund;Regular Plan;Regular IDCW;1006.8663;28-Nov-2026
-147600;INF663L01T43;-;PGIM India Overnight Fund;Regular Plan;Regular Growth;1429.3412;28-Nov-2026
+147605;-;INF663L01T35;PGIM India Overnight Fund;Direct Plan;Direct IDCW;1000.0088;29-Nov-2026
+147606;INF663L01T01;-;PGIM India Overnight Fund;Direct Plan;Direct Growth;1436.1349;29-Nov-2026
+147608;INF663L01T19;INF663L01T27;PGIM India Overnight Fund;Direct Plan;Direct IDCW;1000.3704;29-Nov-2026
+147609;-;INF663L01T76;PGIM India Overnight Fund;Regular Plan;Regular IDCW;1000;29-Nov-2026
+147607;INF663L01T50;INF663L01T68;PGIM India Overnight Fund;Regular Plan;Regular IDCW;1007.0207;29-Nov-2026
+147600;INF663L01T43;-;PGIM India Overnight Fund;Regular Plan;Regular Growth;1429.5604;29-Nov-2026
  
 quant Mutual Fund
  
@@ -5359,7 +5359,7 @@ DSP Mutual Fund
  
 Groww Mutual Fund
  
-152891;INF666M01IP5;-;Groww Nifty 1D Rate Liquid ETF;;;111.8533;28-Nov-2026
+152891;INF666M01IP5;-;Groww Nifty 1D Rate Liquid ETF;;;111.8695;29-Nov-2026
  
 Mirae Asset Mutual Fund
  
@@ -5383,7 +5383,7 @@ UTI Mutual Fund
  
 Zerodha CASE Mutual Fund
  
-152327;INF0R8F01034;-;Zerodha CASE Nifty 1D Rate Liquid ETF;Direct Plan;Growth Option;117.1203;27-Nov-2026
+152327;INF0R8F01034;-;Zerodha CASE Nifty 1D Rate Liquid ETF;Direct Plan;Growth Option;117.1552;29-Nov-2026
 153811;INF0R8F01133;-;Zerodha CASE Nifty 8-13 Yr G-Sec ETF;Direct Plan;;30.2355;27-Nov-2026
  
 Open Ended Schemes(Exchange Traded Funds (ETFs) - Equity ETF)
@@ -8941,16 +8941,16 @@ DSP Mutual Fund
  
 Groww Mutual Fund
  
-119135;INF666M01451;-;Groww Liquid Fund;Direct Plan;Growth;2790.1174;28-Nov-2026
-119136;-;INF666M01469;Groww Liquid Fund;Direct Plan;Income Distribution cum capital withdrawal;1002.2721;28-Nov-2026
-115991;INF666M01014;-;Groww Liquid Fund;Regular Plan;Growth;2752.4659;28-Nov-2026
-119138;INF666M01501;INF666M01485;Groww Liquid Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1002.2205;28-Nov-2026
-119139;INF666M01519;INF666M01493;Groww Liquid Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1034.4541;28-Nov-2026
-119137;INF666M01527;INF666M01477;Groww Liquid Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.595;28-Nov-2026
-115992;-;INF666M01022;Groww Liquid Fund;Regular Plan;Income Distribution cum capital withdrawal;1002.2798;28-Nov-2026
-115995;INF666M01071;INF666M01055;Groww Liquid Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1006.5884;28-Nov-2026
-115993;INF666M01089;INF666M01030;Groww Liquid Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1002.5824;28-Nov-2026
-115994;INF666M01063;INF666M01048;Groww Liquid Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1002.2122;28-Nov-2026
+119135;INF666M01451;-;Groww Liquid Fund;Direct Plan;Growth;2790.6517;29-Nov-2026
+119136;-;INF666M01469;Groww Liquid Fund;Direct Plan;Income Distribution cum capital withdrawal;1002.0907;29-Nov-2026
+115991;INF666M01014;-;Groww Liquid Fund;Regular Plan;Growth;2752.9854;29-Nov-2026
+119138;INF666M01501;INF666M01485;Groww Liquid Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1002.4124;29-Nov-2026
+119139;INF666M01519;INF666M01493;Groww Liquid Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1034.6522;29-Nov-2026
+119137;INF666M01527;INF666M01477;Groww Liquid Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.787;29-Nov-2026
+115992;-;INF666M01022;Groww Liquid Fund;Regular Plan;Income Distribution cum capital withdrawal;1002.0894;29-Nov-2026
+115995;INF666M01071;INF666M01055;Groww Liquid Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1006.7784;29-Nov-2026
+115993;INF666M01089;INF666M01030;Groww Liquid Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1002.7716;29-Nov-2026
+115994;INF666M01063;INF666M01048;Groww Liquid Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1002.4012;29-Nov-2026
  
 HSBC Mutual Fund
  
@@ -8969,20 +8969,20 @@ HSBC Mutual Fund
  
 Invesco Mutual Fund
  
-104484;-;INF205K01HN3;Invesco India Liquid Fund;Regular Plan;Daily IDCW;1002.7594;27-Nov-2026
-120537;INF205K01MF9;-;Invesco India Liquid Fund;Direct Plan;Growth;3948.2852;27-Nov-2026
-120536;INF205K01MG7;INF205K01MH5;Invesco India Liquid Fund;Direct Plan;Monthly IDCW;1082.1049;27-Nov-2026
-120535;INF205KA1BE5;INF205K01MI3;Invesco India Liquid Fund;Direct Plan;Weekly IDCW;1073.0323;27-Nov-2026
-120534;-;INF205K01ME2;Invesco India Liquid Fund;Direct Plan;Daily IDCW;1005.8604;27-Nov-2026
-104486;INF205K01HM5;-;Invesco India Liquid Fund;Regular Plan;Growth;3911.3435;27-Nov-2026
-104492;INF205K01HQ6;INF205K01HP8;Invesco India Liquid Fund;Regular Plan;Monthly IDCW;1003.135;27-Nov-2026
-104488;INF205K01HG7;-;Invesco India Liquid Fund;Regular Plan;Growth;3439.6187;27-Nov-2026
-104489;-;INF205K01HH5;Invesco India Liquid Fund;Regular Plan;Weekly IDCW;1004.6506;27-Nov-2026
-139390;-;-;Invesco India Liquid Fund;Direct Plan;Growth;1000;27-Nov-2026
-139389;-;-;Invesco India Liquid Fund;Direct Plan;Growth;1871.4059;27-Nov-2026
-139388;-;-;Invesco India Liquid Fund;Direct Plan;Growth;1000;27-Nov-2026
-139387;-;-;Invesco India Liquid Fund;Direct Plan;Growth;1870.9859;27-Nov-2026
-104485;INF205KA1BD7;INF205K01HO1;Invesco India Liquid Fund;Regular Plan;Weekly IDCW;1019.1991;27-Nov-2026
+104484;-;INF205K01HN3;Invesco India Liquid Fund;Regular Plan;Daily IDCW;1002.7594;28-Nov-2026
+120537;INF205K01MF9;-;Invesco India Liquid Fund;Direct Plan;Growth;3949.0325;28-Nov-2026
+120536;INF205K01MG7;INF205K01MH5;Invesco India Liquid Fund;Direct Plan;Monthly IDCW;1082.3101;28-Nov-2026
+120535;INF205KA1BE5;INF205K01MI3;Invesco India Liquid Fund;Direct Plan;Weekly IDCW;1073.2354;28-Nov-2026
+120534;-;INF205K01ME2;Invesco India Liquid Fund;Direct Plan;Daily IDCW;1005.8604;28-Nov-2026
+104486;INF205K01HM5;-;Invesco India Liquid Fund;Regular Plan;Growth;3912.0763;28-Nov-2026
+104492;INF205K01HQ6;INF205K01HP8;Invesco India Liquid Fund;Regular Plan;Monthly IDCW;1003.3232;28-Nov-2026
+104488;INF205K01HG7;-;Invesco India Liquid Fund;Regular Plan;Growth;3440.2207;28-Nov-2026
+104489;-;INF205K01HH5;Invesco India Liquid Fund;Regular Plan;Weekly IDCW;1004.8264;28-Nov-2026
+139390;-;-;Invesco India Liquid Fund;Direct Plan;Growth;1000;28-Nov-2026
+139389;-;-;Invesco India Liquid Fund;Direct Plan;Growth;1871.7601;28-Nov-2026
+139388;-;-;Invesco India Liquid Fund;Direct Plan;Growth;1000;28-Nov-2026
+139387;-;-;Invesco India Liquid Fund;Direct Plan;Growth;1871.34;28-Nov-2026
+104485;INF205KA1BD7;INF205K01HO1;Invesco India Liquid Fund;Regular Plan;Weekly IDCW;1019.3901;28-Nov-2026
  
 Jio BlackRock Mutual Fund
  
@@ -9013,14 +9013,14 @@ JM Financial Mutual Fund
  
 Kotak Mahindra Mutual Fund
  
-154606;INF174KA1E09;INF174KA1D83;Kotak Liquid Fund;Direct Plan;IDCW;1018.3242;27-Nov-2026
-119764;-;INF174K01NH1;Kotak Liquid Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1222.81;27-Nov-2026
-119766;INF174K01NE8;-;Kotak Liquid Fund;Direct Plan;Growth;5811.1831;27-Nov-2026
-153585;INF174KA1WL3;INF174KA1WJ7;Kotak Liquid Fund;Direct Plan;Weekly - Reinvestment & Payout of Income Distribution cum capital withdrawal option;1014.1807;27-Nov-2026
-100833;-;INF174K01NL3;Kotak Liquid Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1283.5466;27-Nov-2026
-100835;INF174K01NI9;-;Kotak Liquid Fund;Regular Plan;Growth;5745.9796;27-Nov-2026
-153586;INF174KA1WK5;INF174KA1WM1;Kotak Liquid Fund;Direct Plan;Weekly - Reinvestment & Payout of Income Distribution cum capital withdrawal option;1044.582;27-Nov-2026
-154605;INF174KA1D91;INF174KA1E17;Kotak Liquid Fund;;;1013.5513;27-Nov-2026
+154606;INF174KA1E09;INF174KA1D83;Kotak Liquid Fund;Direct Plan;IDCW;1018.521;28-Nov-2026
+119764;-;INF174K01NH1;Kotak Liquid Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1223.0463;28-Nov-2026
+119766;INF174K01NE8;-;Kotak Liquid Fund;Direct Plan;Growth;5812.3064;28-Nov-2026
+153585;INF174KA1WL3;INF174KA1WJ7;Kotak Liquid Fund;Direct Plan;Weekly - Reinvestment & Payout of Income Distribution cum capital withdrawal option;1014.3767;28-Nov-2026
+100833;-;INF174K01NL3;Kotak Liquid Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1283.7884;28-Nov-2026
+100835;INF174K01NI9;-;Kotak Liquid Fund;Regular Plan;Growth;5747.062;28-Nov-2026
+153586;INF174KA1WK5;INF174KA1WM1;Kotak Liquid Fund;Direct Plan;Weekly - Reinvestment & Payout of Income Distribution cum capital withdrawal option;1044.7788;28-Nov-2026
+154605;INF174KA1D91;INF174KA1E17;Kotak Liquid Fund;;;1013.7423;28-Nov-2026
  
 Mahindra Manulife Mutual Fund
  
@@ -9671,20 +9671,20 @@ Choice Mutual Fund
  
 Groww Mutual Fund
  
-147458;-;INF666M01GM6;Groww Overnight Fund;Direct Plan;Income Distribution cum capital withdrawal;1001.5729;28-Nov-2026
-147452;INF666M01GP9;INF666M01GQ7;Groww Overnight Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1215.2992;28-Nov-2026
-147450;INF666M01GL8;-;Groww Overnight Fund;Direct Plan;Growth;1435.1083;28-Nov-2026
-147453;INF666M01GR5;INF666M01GS3;Groww Overnight Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1005.4184;28-Nov-2026
-147451;INF666M01GN4;INF666M01GO2;Groww Overnight Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.3295;28-Nov-2026
-147455;-;INF666M01GU9;Groww Overnight Fund;Regular Plan;Income Distribution cum capital withdrawal;1001.2289;28-Nov-2026
-147457;INF666M01GX3;INF666M01GY1;Groww Overnight Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1001.3944;28-Nov-2026
-147454;INF666M01GT1;-;Groww Overnight Fund;Regular Plan;Growth;1425.0294;28-Nov-2026
-147459;INF666M01GZ8;INF666M01HA9;Groww Overnight Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1005.33;28-Nov-2026
-147456;INF666M01GV7;INF666M01GW5;Groww Overnight Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1001.6655;28-Nov-2026
-149394;-;-;Groww Overnight Fund;;;1331.8646;28-Nov-2026
+147458;-;INF666M01GM6;Groww Overnight Fund;Direct Plan;Income Distribution cum capital withdrawal;1001.5701;29-Nov-2026
+147452;INF666M01GP9;INF666M01GQ7;Groww Overnight Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1215.4856;29-Nov-2026
+147450;INF666M01GL8;-;Groww Overnight Fund;Direct Plan;Growth;1435.3285;29-Nov-2026
+147453;INF666M01GR5;INF666M01GS3;Groww Overnight Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1005.5725;29-Nov-2026
+147451;INF666M01GN4;INF666M01GO2;Groww Overnight Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.4811;29-Nov-2026
+147455;-;INF666M01GU9;Groww Overnight Fund;Regular Plan;Income Distribution cum capital withdrawal;1001.0536;29-Nov-2026
+147457;INF666M01GX3;INF666M01GY1;Groww Overnight Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1001.5447;29-Nov-2026
+147454;INF666M01GT1;-;Groww Overnight Fund;Regular Plan;Growth;1425.2436;29-Nov-2026
+147459;INF666M01GZ8;INF666M01HA9;Groww Overnight Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1005.4812;29-Nov-2026
+147456;INF666M01GV7;INF666M01GW5;Groww Overnight Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1001.8159;29-Nov-2026
+149394;-;-;Groww Overnight Fund;;;1332.0709;29-Nov-2026
 149393;-;-;Groww Overnight Fund;;;1183.0934;27-Nov-2024
-149396;-;-;Groww Overnight Fund;;;1317.1534;28-Nov-2026
-149395;-;-;Groww Overnight Fund;;;1000;28-Nov-2026
+149396;-;-;Groww Overnight Fund;;;1317.3563;29-Nov-2026
+149395;-;-;Groww Overnight Fund;;;1000;29-Nov-2026
  
 Helios Mutual Fund
  
@@ -9710,14 +9710,14 @@ HSBC Mutual Fund
  
 Invesco Mutual Fund
  
-147884;-;INF205KA1122;Invesco India Overnight Fund;Direct Plan;Daily IDCW;1000.5303;27-Nov-2026
-147883;INF205KA1163;-;Invesco India Overnight Fund;Direct Plan;Growth;1408.1948;27-Nov-2026
-147886;INF205KA1155;INF205KA1148;Invesco India Overnight Fund;Direct Plan;Monthly IDCW;1000.047;27-Nov-2026
+147884;-;INF205KA1122;Invesco India Overnight Fund;Direct Plan;Daily IDCW;1000.5303;28-Nov-2026
+147883;INF205KA1163;-;Invesco India Overnight Fund;Direct Plan;Growth;1408.4205;28-Nov-2026
+147886;INF205KA1155;INF205KA1148;Invesco India Overnight Fund;Direct Plan;Monthly IDCW;1000.2237;28-Nov-2026
 147885;-;INF205KA1130;Invesco India Overnight Fund;Direct Plan;Weekly IDCW;1001.7173;22-Apr-2025
-147880;-;INF205KA1072;Invesco India Overnight Fund;Regular Plan;Daily IDCW;1000.1395;27-Nov-2026
-147878;INF205KA1114;-;Invesco India Overnight Fund;Regular Plan;Growth;1402.749;27-Nov-2026
-147879;INF205KA1106;INF205KA1098;Invesco India Overnight Fund;Regular Plan;Monthly IDCW;1000.9183;27-Nov-2026
-147881;-;INF205KA1080;Invesco India Overnight Fund;Regular Plan;Weekly IDCW;1000.9178;27-Nov-2026
+147880;-;INF205KA1072;Invesco India Overnight Fund;Regular Plan;Daily IDCW;1000.1395;28-Nov-2026
+147878;INF205KA1114;-;Invesco India Overnight Fund;Regular Plan;Growth;1402.9715;28-Nov-2026
+147879;INF205KA1106;INF205KA1098;Invesco India Overnight Fund;Regular Plan;Monthly IDCW;1001.0314;28-Nov-2026
+147881;-;INF205KA1080;Invesco India Overnight Fund;Regular Plan;Weekly IDCW;1001.0766;28-Nov-2026
  
 Jio BlackRock Mutual Fund
  
@@ -9784,7 +9784,7 @@ Shriram Mutual Fund
  
 Zerodha CASE Mutual Fund
  
-153436;INF0R8F01075;-;Zerodha CASE Overnight Fund;Direct Plan;Growth Option;10.9010;28-Nov-2026
+153436;INF0R8F01075;-;Zerodha CASE Overnight Fund;Direct Plan;Growth Option;10.9026;29-Nov-2026
  
 Open Ended Schemes(Income/Debt Oriented Schemes - Sectoral Fund)
  
@@ -13043,7 +13043,7 @@ Kotak Mahindra Mutual Fund
 153314;INF174KA1VD2;-;Kotak MSCI India ETF;;;30.987;27-Nov-2026
 153315;INF174KA1UW4;-;Kotak Nifty 100 Equal Weight ETF;;;35.519;27-Nov-2026
 150000;INF174KA1IY5;-;Kotak Nifty 100 Low Volatility 30 ETF;;;21.7924;27-Nov-2026
-151358;INF174KA1LV5;-;Kotak Nifty 1D Rate Liquid ETF;;;1134.0038;27-Nov-2026
+151358;INF174KA1LV5;-;Kotak Nifty 1D Rate Liquid ETF;;;1134.1752;28-Nov-2026
 153904;INF174KA1XS6;-;Kotak Nifty 200 Momentum 30 ETF;;;30.215;27-Nov-2026
 112351;INF174K014P6;-;Kotak Nifty 50 ETF;;;284.7311;27-Nov-2026
 135744;INF174KA1ZE1;-;Kotak Nifty 50 Value 20 ETF;;;14.902;27-Nov-2026
