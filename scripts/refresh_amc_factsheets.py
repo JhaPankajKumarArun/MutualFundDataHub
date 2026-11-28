@@ -89,7 +89,7 @@ def main():
             if not dated:continue
             newest=max(d for d,u in dated)
             for date,u in sorted(set(dated),reverse=True):
-                if date!=newest or date>dt.date.today():continue
+                if (date!=newest and url!=SOURCES.get("HSBC")) or date>dt.date.today():continue
                 doc={'url':u,'status':'downloading'}
                 report['documents'].append(doc)
                 try:
@@ -155,18 +155,22 @@ def main():
             print("Source failed:",url,str(e),flush=True)
     accepted=0
     for code,rows in found.items():
-        latest=max(x["verifiedAsOf"] for x in rows)
-        candidates=[x for x in rows if x["verifiedAsOf"]==latest]
         old=prior["schemes"].get(code,{})
-        if latest>=old.get("verifiedAsOf",""):
-            if old.get("verifiedAsOf")==latest:
-                candidates.append(old)
+        history=dict(old.get("history",{}))
+        if old.get("verifiedAsOf"):
+            history[old["verifiedAsOf"]]={k:v for k,v in old.items() if k!="history"}
+        changed=False
+        for month in sorted({x["verifiedAsOf"] for x in rows}):
+            candidates=[x for x in rows if x["verifiedAsOf"]==month]
+            previous=history.get(month,{})
+            if previous:candidates.append(previous)
             chosen=merge_candidates(candidates)
-            if not chosen or not chosen["metrics"] and old.get("metrics"):continue
-            history=dict(old.get("history",{}))
-            if old.get("verifiedAsOf"):history[old["verifiedAsOf"]]={k:v for k,v in old.items() if k!="history"}
-            history[latest]=dict(chosen)
-            prior["schemes"][code]={**chosen,"history":history}
+            if not chosen or not chosen["metrics"] and previous.get("metrics"):continue
+            history[month]=dict(chosen)
+            changed=True
+        if changed:
+            latest=max(history)
+            prior["schemes"][code]={**history[latest],"history":history}
             accepted+=1
     print("Extracted candidates:",len(found),"catalog total:",len(prior["schemes"]))
     report["amcUniverse"]=[{"name":name,"amfiCodes":len(codes),
