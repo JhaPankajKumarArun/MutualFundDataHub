@@ -30,14 +30,23 @@ def catalog(text):
             "option": "growth" if re.search(r"\bgrowth\b", clean(name)) else "idcw" if re.search(r"\b(?:idcw|dividend)\b", clean(name)) else None}
     return rows
 
+def equivalent_family(key):
+    return re.sub(r"\b(?:fund of funds|fof)\b", "fof", key)
+
 def map_sections(sections, nav_text):
     rows = catalog(nav_text)
     results = []
     for name in sorted({s["name"] for s in sections["sections"]}):
         key = family(name)
         variants = list(rows.get(key, {}).values())
+        status = "exact_family_candidate" if variants else "unmatched"
+        if not variants:
+            matches = [k for k in rows if equivalent_family(k) == equivalent_family(key)]
+            if len(matches) == 1:
+                variants = list(rows[matches[0]].values())
+                status = "abbreviation_family_candidate"
         results.append({"schemeName": name, "familyKey": key,
-            "status": "exact_family_candidate" if variants else "unmatched",
+            "status": status,
             "variants": sorted(variants, key=lambda v: v["amfiCode"]),
             "scope": "scheme_family", "validated": False})
     return {"schema": 1, "documentSha256": sections["documentSha256"], "mappings": results,
