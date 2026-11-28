@@ -741,16 +741,16 @@ Motilal Oswal Mutual Fund
  
 Navi Mutual Fund
  
-119163;-;INF959L01GK1;Navi Liquid Fund;Direct Plan;Daily IDCW - ReInvestment;10.0129;27-Nov-2026
-119161;INF959L01GG9;INF959L01GH7;Navi Liquid Fund;Direct Plan;Monthly IDCW - Payout;10.0589;27-Nov-2026
-119162;INF959L01GI5;INF959L01GJ3;Navi Liquid Fund;Direct Plan;Weekly IDCW - Payout;10.0097;27-Nov-2026
-112645;-;INF959L01GM7;Navi Liquid Fund;Regular Plan;Daily IDCW;10.0129;27-Nov-2026
-112647;INF959L01GN5;INF959L01GO3;Navi Liquid Fund;Regular Plan;Monthly IDCW;10.0584;27-Nov-2026
-112646;INF959L01GP0;INF959L01GQ8;Navi Liquid Fund;Regular Plan;Weekly IDCW;10.0101;27-Nov-2026
-119164;INF959L01GF1;-;Navi Liquid Fund;;;30.985;27-Nov-2026
-112636;INF959L01GL9;-;Navi Liquid Fund;Regular Plan;Growth Option;30.6881;27-Nov-2026
-140437;INF959L01CO2;-;Navi Liquid Fund;Direct Plan;Unclaimed Redemption and Dividend Plan less than 3 years;10;27-Nov-2026
-139386;INF959L01CN4;-;Navi Liquid Fund;Regular Plan;Unclaimed Redemption and Dividend Plan less than 3 years;30.8867;27-Nov-2026
+119163;-;INF959L01GK1;Navi Liquid Fund;Direct Plan;Daily IDCW - ReInvestment;10.0147;28-Nov-2026
+119161;INF959L01GG9;INF959L01GH7;Navi Liquid Fund;Direct Plan;Monthly IDCW - Payout;10.0143;28-Nov-2026
+119162;INF959L01GI5;INF959L01GJ3;Navi Liquid Fund;Direct Plan;Weekly IDCW - Payout;10.0115;28-Nov-2026
+112645;-;INF959L01GM7;Navi Liquid Fund;Regular Plan;Daily IDCW;10.0146;28-Nov-2026
+112647;INF959L01GN5;INF959L01GO3;Navi Liquid Fund;Regular Plan;Monthly IDCW;10.0142;28-Nov-2026
+112646;INF959L01GP0;INF959L01GQ8;Navi Liquid Fund;Regular Plan;Weekly IDCW;10.0118;28-Nov-2026
+119164;INF959L01GF1;-;Navi Liquid Fund;;;30.9904;28-Nov-2026
+112636;INF959L01GL9;-;Navi Liquid Fund;Regular Plan;Growth Option;30.6935;28-Nov-2026
+140437;INF959L01CO2;-;Navi Liquid Fund;Direct Plan;Unclaimed Redemption and Dividend Plan less than 3 years;10.0018;28-Nov-2026
+139386;INF959L01CN4;-;Navi Liquid Fund;Regular Plan;Unclaimed Redemption and Dividend Plan less than 3 years;30.8921;28-Nov-2026
  
 Nippon India Mutual Fund
  
@@ -911,8 +911,8 @@ Trust Mutual Fund
  
 Unifi Mutual Fund
  
-153570;INF1MIY01056;-;UNIFI LIQUID FUND;Direct Plan;GROWTH;1087.2343;27-Nov-2026
-153571;INF1MIY01064;-;UNIFI LIQUID FUND;Regular Plan;GROWTH;1086.2154;27-Nov-2026
+153570;INF1MIY01056;-;UNIFI LIQUID FUND;Direct Plan;GROWTH;1087.4058;28-Nov-2026
+153571;INF1MIY01064;-;UNIFI LIQUID FUND;Regular Plan;GROWTH;1086.385;28-Nov-2026
  
 Union Mutual Fund
  
@@ -5546,7 +5546,7 @@ Open Ended Schemes(Exchange Traded Funds (ETFs) - Gold ETF)
  
 Angel One Mutual Fund
  
-153826;INF1J2R01114;-;ANGEL ONE GOLD ETF;Direct Plan;;11.407;26-Nov-2026
+153826;INF1J2R01114;-;ANGEL ONE GOLD ETF;Direct Plan;;11.7427;27-Nov-2026
  
 Axis Mutual Fund
  
@@ -5639,7 +5639,7 @@ Open Ended Schemes(Exchange Traded Funds (ETFs) - Silver ETF)
  
 Angel One Mutual Fund
  
-154205;INF1J2R01171;-;ANGEL ONE SILVER ETF;Direct Plan;;5.6567;26-Nov-2026
+154205;INF1J2R01171;-;ANGEL ONE SILVER ETF;Direct Plan;;5.9202;27-Nov-2026
  
 Axis Mutual Fund
  
@@ -8993,18 +8993,18 @@ Jio BlackRock Mutual Fund
 JM Financial Mutual Fund
  
 120410;INF192K01CN4;-;JM Liquid Fund;;;22.4898;27-Jan-2025
-120411;-;INF192K01CH6;JM Liquid Fund;Direct Plan;Daily IDCW Option;10.4302;28-Nov-2026
-120406;INF192K01CM6;-;JM Liquid Fund;Direct Plan;Growth Option;78.4772;28-Nov-2026
-120408;INF192K01CK0;INF192K01CL8;JM Liquid Fund;Direct Plan;Quarterly IDCW Option;44.5547;28-Nov-2026
-120407;INF192K01CI4;INF192K01CJ2;JM Liquid Fund;Direct Plan;Weekly IDCW Option;11.0123;28-Nov-2026
-101549;INF192K01890;-;JM Liquid Fund;Regular Plan;Bonus Option - Principal Units;24.8279;28-Nov-2026
-101078;-;INF192K01833;JM Liquid Fund;Regular Plan;Daily IDCW Option;10.4302;28-Nov-2026
-100244;INF192K01866;INF192K01874;JM Liquid Fund;Regular Plan;Quarterly IDCW Option;43.8872;28-Nov-2026
-100247;INF192K01981;-;JM Liquid Fund;Regular Plan;Super Institutional Plan - Growth Option;44.5825;28-Nov-2026
-100233;INF192K01841;INF192K01858;JM Liquid Fund;Regular Plan;Weekly IDCW Option;11.0097;28-Nov-2026
-100234;INF192K01882;-;JM Liquid Fund;Regular Plan;Growth Option;77.5379;28-Nov-2026
-148414;-;-;JM Liquid Fund;Direct Plan;Unclaimed Application Refund Amount I.E.F - Growth Plan;41.4437;28-Nov-2026
-148413;-;-;JM Liquid Fund;Direct Plan;Unclaimed Brokerage I.E.F - Growth Plan;41.4437;28-Nov-2026
+120411;-;INF192K01CH6;JM Liquid Fund;Direct Plan;Daily IDCW Option;10.4302;29-Nov-2026
+120406;INF192K01CM6;-;JM Liquid Fund;Direct Plan;Growth Option;78.4924;29-Nov-2026
+120408;INF192K01CK0;INF192K01CL8;JM Liquid Fund;Direct Plan;Quarterly IDCW Option;44.5633;29-Nov-2026
+120407;INF192K01CI4;INF192K01CJ2;JM Liquid Fund;Direct Plan;Weekly IDCW Option;11.0144;29-Nov-2026
+101549;INF192K01890;-;JM Liquid Fund;Regular Plan;Bonus Option - Principal Units;24.8326;29-Nov-2026
+101078;-;INF192K01833;JM Liquid Fund;Regular Plan;Daily IDCW Option;10.4302;29-Nov-2026
+100244;INF192K01866;INF192K01874;JM Liquid Fund;Regular Plan;Quarterly IDCW Option;43.8956;29-Nov-2026
+100247;INF192K01981;-;JM Liquid Fund;Regular Plan;Super Institutional Plan - Growth Option;44.591;29-Nov-2026
+100233;INF192K01841;INF192K01858;JM Liquid Fund;Regular Plan;Weekly IDCW Option;11.0118;29-Nov-2026
+100234;INF192K01882;-;JM Liquid Fund;Regular Plan;Growth Option;77.5526;29-Nov-2026
+148414;-;-;JM Liquid Fund;Direct Plan;Unclaimed Application Refund Amount I.E.F - Growth Plan;41.4437;29-Nov-2026
+148413;-;-;JM Liquid Fund;Direct Plan;Unclaimed Brokerage I.E.F - Growth Plan;41.4437;29-Nov-2026
 148415;-;-;JM Liquid Fund;;;41.4437;27-Mar-2025
 139258;INF192K01LB0;-;JM Liquid Fund;;;57.8229;24-Jan-2022
 139260;INF192K01LD6;-;JM Liquid Fund;;;41.4437;24-Jan-2022
@@ -9727,16 +9727,16 @@ Jio BlackRock Mutual Fund
  
 JM Financial Mutual Fund
  
-147838;-;INF192K01LY2;JM Overnight Fund;Direct Plan;Daily IDCW Option;1000;28-Nov-2026
-147835;INF192K01LZ9;INF192K01MA0;JM Overnight Fund;Direct Plan;Weekly IDCW Option;1000.604;28-Nov-2026
-147839;-;INF192K01LU0;JM Overnight Fund;Regular Plan;Daily IDCW Option;1000;28-Nov-2026
-147836;INF192K01LX4;-;JM Overnight Fund;Regular Plan;Growth Option;1404.2849;28-Nov-2026
-147834;INF192K01LV8;INF192K01LW6;JM Overnight Fund;Regular Plan;Weekly IDCW Option;1000.5883;28-Nov-2026
-147837;INF192K01MB8;-;JM Overnight Fund;Direct Plan;Growth Option;1411.1485;28-Nov-2026
-149828;INF192K01MJ1;-;JM Overnight Fund;Direct Plan;Unclaimed IDCW - Growth Plan;1416.7706;28-Nov-2026
-149827;INF192K01ML7;-;JM Overnight Fund;Direct Plan;Unclaimed IDCW I.E.F - Growth Plan;1073.9936;28-Nov-2026
-149829;INF192K01MI3;-;JM Overnight Fund;Direct Plan;Unclaimed Redemption - Growth Plan;1411.1711;28-Nov-2026
-149826;INF192K01MK9;-;JM Overnight Fund;Direct Plan;Unclaimed Redemption I.E.F - Growth Plan;1073.9936;28-Nov-2026
+147838;-;INF192K01LY2;JM Overnight Fund;Direct Plan;Daily IDCW Option;1000;29-Nov-2026
+147835;INF192K01LZ9;INF192K01MA0;JM Overnight Fund;Direct Plan;Weekly IDCW Option;1000.7576;29-Nov-2026
+147839;-;INF192K01LU0;JM Overnight Fund;Regular Plan;Daily IDCW Option;1000;29-Nov-2026
+147836;INF192K01LX4;-;JM Overnight Fund;Regular Plan;Growth Option;1404.4977;29-Nov-2026
+147834;INF192K01LV8;INF192K01LW6;JM Overnight Fund;Regular Plan;Weekly IDCW Option;1000.7401;29-Nov-2026
+147837;INF192K01MB8;-;JM Overnight Fund;Direct Plan;Growth Option;1411.3651;29-Nov-2026
+149828;INF192K01MJ1;-;JM Overnight Fund;Direct Plan;Unclaimed IDCW - Growth Plan;1416.9881;29-Nov-2026
+149827;INF192K01ML7;-;JM Overnight Fund;Direct Plan;Unclaimed IDCW I.E.F - Growth Plan;1073.9936;29-Nov-2026
+149829;INF192K01MI3;-;JM Overnight Fund;Direct Plan;Unclaimed Redemption - Growth Plan;1411.3877;29-Nov-2026
+149826;INF192K01MK9;-;JM Overnight Fund;Direct Plan;Unclaimed Redemption I.E.F - Growth Plan;1073.9936;29-Nov-2026
  
 Lakshya Mutual Fund
  
@@ -9784,7 +9784,7 @@ Shriram Mutual Fund
  
 Zerodha CASE Mutual Fund
  
-153436;INF0R8F01075;-;Zerodha CASE Overnight Fund;Direct Plan;Growth Option;10.8993;27-Nov-2026
+153436;INF0R8F01075;-;Zerodha CASE Overnight Fund;Direct Plan;Growth Option;10.9010;28-Nov-2026
  
 Open Ended Schemes(Income/Debt Oriented Schemes - Sectoral Fund)
  

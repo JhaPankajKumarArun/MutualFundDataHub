@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 274,
+  "acceptedCodes": 1901,
   "amcCount": 56,
   "amcUniverse": [
     {
@@ -74,9 +74,9 @@
     },
     {
       "amfiCodes": 255,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 92,
+      "catalogCodes": 92,
+      "codesWithMetrics": 92,
       "name": "Baroda BNP Paribas Mutual Fund"
     },
     {
@@ -137,16 +137,16 @@
     },
     {
       "amfiCodes": 579,
-      "candidateCodes": 60,
-      "catalogCodes": 60,
-      "codesWithMetrics": 60,
+      "candidateCodes": 241,
+      "catalogCodes": 241,
+      "codesWithMetrics": 241,
       "name": "HDFC Mutual Fund"
     },
     {
       "amfiCodes": 282,
-      "candidateCodes": 56,
-      "catalogCodes": 216,
-      "codesWithMetrics": 56,
+      "candidateCodes": 220,
+      "catalogCodes": 220,
+      "codesWithMetrics": 220,
       "name": "HSBC Mutual Fund"
     },
     {
@@ -193,9 +193,9 @@
     },
     {
       "amfiCodes": 35,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 23,
+      "catalogCodes": 23,
+      "codesWithMetrics": 23,
       "name": "Jio BlackRock Mutual Fund"
     },
     {
@@ -207,9 +207,9 @@
     },
     {
       "amfiCodes": 220,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 153,
+      "catalogCodes": 153,
+      "codesWithMetrics": 149,
       "name": "LIC Mutual Fund"
     },
     {
@@ -242,9 +242,9 @@
     },
     {
       "amfiCodes": 231,
-      "candidateCodes": 60,
-      "catalogCodes": 60,
-      "codesWithMetrics": 60,
+      "candidateCodes": 122,
+      "catalogCodes": 122,
+      "codesWithMetrics": 122,
       "name": "Motilal Oswal Mutual Fund"
     },
     {
@@ -263,23 +263,23 @@
     },
     {
       "amfiCodes": 1870,
-      "candidateCodes": 0,
-      "catalogCodes": 4,
-      "codesWithMetrics": 4,
+      "candidateCodes": 434,
+      "catalogCodes": 434,
+      "codesWithMetrics": 434,
       "name": "Nippon India Mutual Fund"
     },
     {
       "amfiCodes": 12,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 4,
+      "catalogCodes": 4,
+      "codesWithMetrics": 4,
       "name": "Old Bridge Mutual Fund"
     },
     {
       "amfiCodes": 199,
-      "candidateCodes": 32,
-      "catalogCodes": 32,
-      "codesWithMetrics": 32,
+      "candidateCodes": 191,
+      "catalogCodes": 191,
+      "codesWithMetrics": 191,
       "name": "PGIM India Mutual Fund"
     },
     {
@@ -291,30 +291,30 @@
     },
     {
       "amfiCodes": 44,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 34,
+      "catalogCodes": 34,
+      "codesWithMetrics": 32,
       "name": "Quantum Mutual Fund"
     },
     {
       "amfiCodes": 494,
-      "candidateCodes": 60,
-      "catalogCodes": 60,
-      "codesWithMetrics": 60,
+      "candidateCodes": 272,
+      "catalogCodes": 272,
+      "codesWithMetrics": 272,
       "name": "SBI Mutual Fund"
     },
     {
       "amfiCodes": 31,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 9,
+      "catalogCodes": 9,
+      "codesWithMetrics": 9,
       "name": "Samco Mutual Fund"
     },
     {
       "amfiCodes": 39,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 33,
+      "catalogCodes": 33,
+      "codesWithMetrics": 33,
       "name": "Shriram Mutual Fund"
     },
     {
@@ -382,23 +382,23 @@
     },
     {
       "amfiCodes": 25,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 23,
+      "catalogCodes": 23,
+      "codesWithMetrics": 23,
       "name": "Zerodha CASE Mutual Fund"
     },
     {
       "amfiCodes": 149,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 44,
+      "catalogCodes": 44,
+      "codesWithMetrics": 44,
       "name": "quant Mutual Fund"
     }
   ],
   "amfiCatalogStatus": "live",
   "amfiCodes": 14486,
-  "candidateCodes": 274,
-  "catalogCodes": 438,
+  "candidateCodes": 1901,
+  "catalogCodes": 1901,
   "documents": [
     {
       "adapter": "ppfas",
@@ -414,15 +414,17 @@
     },
     {
       "adapter": "hdfc",
-      "candidateCodes": 60,
-      "distinctSchemes": 15,
+      "candidateCodes": 241,
+      "distinctSchemes": 52,
       "fieldCodeCounts": {
-        "aum": 60,
-        "averageAum": 36,
-        "beta": 48,
-        "inceptionDate": 56,
-        "schemeType": 32,
-        "stddev": 48
+        "aum": 241,
+        "averageAum": 183,
+        "beta": 98,
+        "inceptionDate": 237,
+        "macaulayDuration": 90,
+        "modifiedDuration": 90,
+        "schemeType": 111,
+        "stddev": 98
       },
       "rejectedProfiles": [
         {
@@ -480,24 +482,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year         -7.83         -7.30           -8.18            -8.18"
-          ],
-          "exactMatches": [
-            "HDFC Large Cap Fund"
-          ],
-          "page": 11,
-          "titles": [
-            "HDFC Large Cap Fund",
-            "An open ended equity scheme predominantly investing in large cap stocks",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022To generate long-term capital appreciation / income \u2022Investment predominantly in Large-cap companies/entities",
-            "~Investors should consult their financial advisers, if in doubt about whether the product is suitable for them",
-            "FUND DETAILS"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: BSE SENSEX Index (TRI)",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -516,24 +500,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year         -3.07         -2.50            -3.90           -3.90"
-          ],
-          "exactMatches": [
-            "HDFC Mid Cap Fund"
-          ],
-          "page": 13,
-          "titles": [
-            "HDFC Mid Cap Fund",
-            "An open ended equity scheme predominantly investing in mid cap stocks",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long-term capital appreciation / income \u2022 Investment predominantly in Mid-cap companies/entities",
-            "~Investors should consult their financial advisers, if in doubt about whether the product is suitable for them",
-            "FUND DETAILS"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: Nifty 50 Index (TRI)",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -548,24 +514,6 @@
             "Major Changes w.r.t previous month",
             "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
             "Name of securities Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year        -10.11         -9.38           -4.62            -4.62"
-          ],
-          "exactMatches": [
-            "HDFC Small Cap Fund"
-          ],
-          "page": 15,
-          "titles": [
-            "HDFC Small Cap Fund",
-            "An open ended equity scheme predominantly investing in small cap stocks",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long-term capital appreciation / income \u2022 Investment predominantly in Small-cap companies/entities",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them",
-            "FUND DETAILS"
           ]
         },
         {
@@ -710,24 +658,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "NIFTY India Defence Index TRI                      Last 1 year        11.57         12.64            7.55             7.55"
-          ],
-          "exactMatches": [
-            "HDFC Defence Fund"
-          ],
-          "page": 29,
-          "titles": [
-            "HDFC Defence Fund",
-            "An open-ended equity scheme investing in Defence theme",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long-term capital appreciation/income \u2022 Investment predominantly in equity & equity related instruments of defence and allied sector",
-            "companies/entities.",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: Nifty 50 Index (TRI)",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -804,42 +734,6 @@
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
           "exactMatches": [
-            "HDFC Housing Opportunities Fund"
-          ],
-          "page": 38,
-          "titles": [
-            "HDFC Housing Opportunities Fund",
-            "An open ended equity scheme investing in housing and allied activities theme",
-            "THEMATIC FUND",
-            "QUANTITATIVE MEASURES/RISK",
-            "MEASURES*",
-            "Risk Ratio"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year        -11.05       -10.26        -10.43          -10.43"
-          ],
-          "exactMatches": [
-            "HDFC Infrastructure Fund"
-          ],
-          "page": 39,
-          "titles": [
-            "HDFC Infrastructure Fund",
-            "An open-ended equity scheme investing in infrastructure theme",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long-term capital appreciation / income \u2022 Investment predominantly in equity and equity related securities of companies/entities",
-            "engaged in or expected to benefit from the growth and development of infrastructure",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
             "HDFC Infrastructure Fund"
           ],
           "page": 40,
@@ -872,24 +766,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year        -11.20        -10.18           -9.97            -9.97"
-          ],
-          "exactMatches": [
-            "HDFC Consumption Fund"
-          ],
-          "page": 43,
-          "titles": [
-            "HDFC Consumption Fund",
-            "(Erstwhile HDFC Non-Cyclical Consumer Fund scheme name changed w.e.f. March 11, 2026.) An open",
-            "THEMATIC FUND",
-            "ended equity scheme investing in consumption theme",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long-term capital appreciation / income. \u2022 Investment in equity and equity related securities of companies/entities with a focus on"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: Nifty 50 Index (TRI)",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -904,24 +780,6 @@
             "Major Changes w.r.t previous month",
             "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
             "Name of securities added"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year        -1.76        -0.83          -1.52            -1.52"
-          ],
-          "exactMatches": [
-            "HDFC Manufacturing Fund"
-          ],
-          "page": 45,
-          "titles": [
-            "HDFC Manufacturing Fund",
-            "An open-ended equity scheme investing in manufacturing theme",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long term capital appreciation \u2022 Investment predominantly in equity & equity related securities of companies/entities engaged in the",
-            "manufacturing theme.",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
           ]
         },
         {
@@ -962,24 +820,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name                                  Last 1 year         -5.54        -5.01         -4.68           -4.68",
-            "NIFTY 50 Hybrid Composite Debt 50:50 Index                Last 3 years         9.87        10.52           6.71           6.71"
-          ],
-          "exactMatches": [
-            "HDFC Balanced Advantage Fund"
-          ],
-          "page": 49,
-          "titles": [
-            "HDFC Balanced Advantage Fund",
-            "An open ended dynamic asset allocation fund investing in debt and equity instruments only.",
-            "BALANCED ADVANTAGE FUND",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long-term capital appreciation / income \u2022 Investments in a mix of equity and debt instruments",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: Nifty 50 Index (TRI)",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -994,24 +834,6 @@
             "FUND",
             "Major Changes w.r.t previous month",
             "1. (Top 10 changes in Holding) in portfolio of the scheme, if any"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year         -9.16       -8.59          -6.09           -6.09"
-          ],
-          "exactMatches": [
-            "HDFC Aggressive Hybrid Fund"
-          ],
-          "page": 51,
-          "titles": [
-            "HDFC Aggressive Hybrid Fund",
-            "(Erstwhile HDFC Hybrid Equity Fund scheme name changed w.e.f. August 26, 2026.) An open ended hybrid",
-            "scheme investing predominantly in equity and equity related instruments",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long-term capital appreciation / income. \u2022 Investments predominantly in equity & equity related instruments. The Scheme will also",
-            "invest in debt and money market instruments."
           ]
         },
         {
@@ -1033,42 +855,6 @@
           ]
         },
         {
-          "benchmarkEvidence": [
-            "#Benchmark Name                                  Last 1 year        -3.08        -2.08         -4.13          -4.13",
-            "65% Nifty 50 TRI + 22.5% Nifty Composite Debt                Last 3 years       9.91        11.12           9.78           9.78"
-          ],
-          "exactMatches": [
-            "HDFC Multi Asset Allocation Fund"
-          ],
-          "page": 53,
-          "titles": [
-            "HDFC Multi Asset Allocation Fund",
-            "(Erstwhile HDFC Multi-Asset Allocation Fund scheme name changed w.e.f. August 26, 2026.) An open-ended scheme",
-            "investing in Equity and Equity related instruments, Debt & Money Market Instruments, Gold/SiIver/other permitted",
-            "Commodities ETFs and Exchange Traded Commodity Derivatives.",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long-term capital appreciation / income \u2022 Investments in a diversified portfolio of equity & equity related instruments, debt & money"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "54 | October 2026"
-          ],
-          "exactMatches": [
-            "HDFC Multi Asset Allocation Fund"
-          ],
-          "page": 54,
-          "titles": [
-            "HDFC Multi Asset Allocation Fund",
-            "(Erstwhile HDFC Multi-Asset Allocation Fund scheme name changed w.e.f. August 26, 2026.) An open-ended scheme",
-            "investing in Equity and Equity related instruments, Debt & Money Market Instruments, Gold/SiIver/other permitted",
-            "Commodities ETFs and Exchange Traded Commodity Derivatives.",
-            "FUND",
-            "QUANTITATIVE MEASURES/RISK"
-          ]
-        },
-        {
           "benchmarkEvidence": [],
           "exactMatches": [
             "HDFC Multi Asset Allocation Fund"
@@ -1084,78 +870,6 @@
           ]
         },
         {
-          "benchmarkEvidence": [
-            "#Benchmark Name                                  Last 1 year         -0.34         0.58            0.39            0.39",
-            "NIFTY Equity Savings Index (Total Returns                 Last 3 years        7.30          8.31            7.58            7.58"
-          ],
-          "exactMatches": [
-            "HDFC Equity Savings Fund"
-          ],
-          "page": 56,
-          "titles": [
-            "HDFC Equity Savings Fund",
-            "An open ended scheme investing in equity, arbitrage and debt",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Capital appreciation while generating income over medium to long term. \u2022 Provide capital appreciation and income distribution to the investors by",
-            "using equity and equity related instruments, arbitrage opportunities, and investments in debt and money market instruments.",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Equity Savings Fund"
-          ],
-          "page": 57,
-          "titles": [
-            "HDFC Equity Savings Fund",
-            "An open ended scheme investing in equity, arbitrage and debt",
-            "EQUITY SAVINGS FUND",
-            "QUANTITATIVE MEASURES/RISK",
-            "MEASURES*",
-            "Risk Ratio"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name                                   Last 1 year          -0.57        -0.04         -1.44             -1.44",
-            "NIFTY 50 Hybrid Composite Debt 15:85 Index                  Last 3 years          6.61         7.20          5.75             5.75"
-          ],
-          "exactMatches": [
-            "HDFC Conservative Hybrid Fund"
-          ],
-          "page": 58,
-          "titles": [
-            "HDFC Conservative Hybrid Fund",
-            "(Erstwhile HDFC Hybrid Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended hybrid",
-            "CONSERVATIVE HYBRID FUND",
-            "scheme investing predominantly in debt instruments",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 To generate long-term income / capital appreciation \u2022 Investments primarily in debt securities, money market instruments and moderate exposure"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Conservative Hybrid Fund"
-          ],
-          "page": 59,
-          "titles": [
-            "HDFC Conservative Hybrid Fund",
-            "(Erstwhile HDFC Hybrid Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended hybrid",
-            "scheme investing predominantly in debt instruments",
-            "FUND",
-            "QUANTITATIVE MEASURES/RISK",
-            "MEASURES*"
-          ]
-        },
-        {
           "benchmarkEvidence": [],
           "exactMatches": [
             "HDFC Conservative Hybrid Fund"
@@ -1168,24 +882,6 @@
             "FUND",
             "IDCW History",
             "HDFC CONSERVATIVE HYBRID FUND (Past 5"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year          -0.77          0.24          -2.97           -2.97"
-          ],
-          "exactMatches": [
-            "HDFC Multi-Asset Active FOF"
-          ],
-          "page": 61,
-          "titles": [
-            "HDFC Multi-Asset Active FOF",
-            "An open ended Fund of Funds scheme investing in equity oriented, debt oriented and gold ETFs schemes",
-            "Hybrid FOF",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Capital appreciation over long term \u2022 Investment predominantly in equity oriented, debt oriented and Gold ETF schemes",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
           ]
         },
         {
@@ -1225,24 +921,6 @@
           ]
         },
         {
-          "benchmarkEvidence": [
-            "#Benchmark Name                                 Last 1 year        14.79         15.13           16.10            16.10",
-            "Domestic Price of Physical Gold                    Last 3 years       29.87         30.26           31.54            31.54"
-          ],
-          "exactMatches": [
-            "HDFC Gold ETF Fund of Fund"
-          ],
-          "page": 65,
-          "titles": [
-            "HDFC Gold ETF Fund of Fund",
-            "An open ended Fund of Fund scheme investing in HDFC Gold ETF",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Capital appreciation over long term \u2022 Investment in Units of HDFC Gold ETF(HGETF). HGETF invests in gold bullion of 0.995 fineness",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them",
-            "FUND DETAILS"
-          ]
-        },
-        {
           "benchmarkEvidence": [],
           "exactMatches": [
             "HDFC Gold ETF Fund of Fund"
@@ -1255,24 +933,6 @@
             "(DOMESTIC)",
             "Major Changes w.r.t previous month",
             "1. (Top 10 changes in Holding) in portfolio of the scheme, if any"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name                                 Last 1 year        19.98         20.45           22.68            22.68",
-            "Domestic Prices of physical Silver (derived as"
-          ],
-          "exactMatches": [
-            "HDFC Silver ETF Fund of Fund"
-          ],
-          "page": 67,
-          "titles": [
-            "HDFC Silver ETF Fund of Fund",
-            "An open ended Fund of Fund scheme investing in HDFC Silver ETF",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Capital appreciation over long term. \u2022 Investment in Units of HDFC Silver ETF (HSETF). HSETF invests in Silver and Silver related instruments.",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them",
-            "FUND DETAILS"
           ]
         },
         {
@@ -1310,24 +970,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year         -6.54         -5.79            -6.09            -6.09"
-          ],
-          "exactMatches": [
-            "HDFC Children's Fund"
-          ],
-          "page": 71,
-          "titles": [
-            "HDFC Children's Fund",
-            "An open ended fund for investment for children having a lock-in for atleast 5 years or till the child attains",
-            "CHILDREN\u2019S FUND",
-            "age of majority (whichever is earlier) \u03a9",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Capital appreciation over long term \u2022 Investment in equity and equity related instruments as well as debt and money market instruments."
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: Nifty 50 Index (TRI)",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -1342,24 +984,6 @@
             "QUANTITATIVE MEASURES/RISK",
             "MEASURES*",
             "Risk Ratio"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name                                 Last 1 year         -9.56         -8.67           -6.83            -6.83",
-            "NIFTY 500 (Total Returns Index)"
-          ],
-          "exactMatches": [
-            "HDFC Retirement Fund - Equity Plan"
-          ],
-          "page": 73,
-          "titles": [
-            "HDFC Retirement Fund - Equity Plan",
-            "(Erstwhile HDFC Retirement Savings Fund - Equity Plan scheme name changed w.e.f. August 26, 2026.)A notified Tax",
-            "Savings Cum Pension Scheme An open ended retirement solution oriented scheme having a lock-in of 5 years or till",
-            "retirement age (whichever is earlier)",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 A corpus to provide for pension in the form of income to the extent of the redemption value of their holding after the age of 60 years. \u2022 Investment"
           ]
         },
         {
@@ -1382,24 +1006,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name                                   Last 1 year         -8.88         -7.90           -6.09            -6.09",
-            "NIFTY 50 Hybrid Composite Debt 65:35 Index"
-          ],
-          "exactMatches": [
-            "HDFC Retirement Fund - Hybrid Equity Plan"
-          ],
-          "page": 75,
-          "titles": [
-            "HDFC Retirement Fund - Hybrid Equity Plan",
-            "(Erstwhile HDFC Retirement Savings Fund - Hybrid- Equity Plan scheme name changed w.e.f. August 26, 2026.)A notified",
-            "Tax Savings Cum Pension Scheme An open ended retirement solution oriented scheme having a lock-in of 5 years or till",
-            "retirement age (whichever is earlier)",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 A corpus to provide for pension in the form of income to the extent of the redemption value of their holding after the age of 60 years \u2022 Investment"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: Nifty 50 Index (TRI)",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -1414,24 +1020,6 @@
             "retirement age (whichever is earlier)",
             "LOCK-IN PERIOD",
             "Existing investments by investors including"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name                                   Last 1 year         -2.04       -1.03          -1.44           -1.44",
-            "NIFTY 50 Hybrid Composite Debt 15:85 Index                  Last 3 years        5.38         6.53           5.75           5.75"
-          ],
-          "exactMatches": [
-            "HDFC Retirement Fund - Hybrid Debt Plan"
-          ],
-          "page": 77,
-          "titles": [
-            "HDFC Retirement Fund - Hybrid Debt Plan",
-            "(Erstwhile HDFC Retirement Savings Fund - Hybrid-Debt Plan scheme name changed w.e.f. August 26, 2026.) A notified",
-            "Tax Savings Cum Pension Scheme [An open ended retirement solution oriented scheme having a lock-in of 5 years or till",
-            "retirement age (whichever is earlier)]",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 A corpus to provide for pension in the form of income to the extent of the redemption value of their holding after the age of 60 years. \u2022 Investment"
           ]
         },
         {
@@ -1454,24 +1042,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "CRISIL Liquid Overnight Index                      Last 7 days         5.47       5.56         5.67        5.67"
-          ],
-          "exactMatches": [
-            "HDFC Overnight Fund"
-          ],
-          "page": 79,
-          "titles": [
-            "HDFC Overnight Fund",
-            "An open ended debt scheme investing in overnight securities. A Relatively Low Interest Rate Risk and",
-            "OVERNIGHT FUND",
-            "Relatively Low Credit Risk",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Regular income over short term that may be in line with the overnight call rates \u2022 To generate returns by investing in debt and money market"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -1486,24 +1056,6 @@
             "QUANTITATIVE MEASURES/RISK",
             "MEASURES*",
             "Risk Ratio"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "CRISIL Liquid Debt A-I Index                      Last 7 days          7.00      7.09         6.75        6.75"
-          ],
-          "exactMatches": [
-            "HDFC Liquid Fund"
-          ],
-          "page": 81,
-          "titles": [
-            "HDFC Liquid Fund",
-            "An open ended liquid scheme. A Relatively Low Interest Rate Risk and Moderate Credit Risk.",
-            "LIQUID FUND",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Regular income over short term \u2022 To generate income through a portfolio comprising money market and debt instruments",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
           ]
         },
         {
@@ -1541,24 +1093,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "CRISIL Ultra Short Duration Debt A-I Index               Last 1 year         5.76          6.12           6.21              6.21"
-          ],
-          "exactMatches": [
-            "HDFC Ultra Short Term Fund"
-          ],
-          "page": 84,
-          "titles": [
-            "HDFC Ultra Short Term Fund",
-            "An open ended ultra-short term debt scheme investing in instruments such that the Macaulay Duration of the",
-            "portfolio is between 3 months to 6 months. A Moderate Interest Rate Risk and Moderate Credit Risk.",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over short term \u2022 Income/capital appreciation through investment in debt securities and money market instruments",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index",
             "IDCW History"
           ],
@@ -1573,24 +1107,6 @@
             "Major Changes w.r.t previous month",
             "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
             "Name of"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "NIFTY Low Duration Debt Index A-I                     Last 1 year         5.05       5.68         6.08          6.08"
-          ],
-          "exactMatches": [
-            "HDFC Ultra Short to Short Term Fund"
-          ],
-          "page": 86,
-          "titles": [
-            "HDFC Ultra Short to Short Term Fund",
-            "(Erstwhile HDFC Low Duration Fund scheme name changed w.e.f. August 26, 2026.) An open ended debt scheme",
-            "investing in instruments such that the Macaulay Duration of the portfolio is between 6 months to 12 months. A",
-            "Relatively High Interest Rate Risk and Moderate Credit Risk.",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over short term. \u2022 To generate income / capital appreciation through investment in debt securities and money market instruments"
           ]
         },
         {
@@ -1613,24 +1129,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "CRISIL Money Market A-I Index                      Last 1 year          6.13      6.33         5.92        5.92"
-          ],
-          "exactMatches": [
-            "HDFC Money Market Fund"
-          ],
-          "page": 88,
-          "titles": [
-            "HDFC Money Market Fund",
-            "An open ended debt scheme investing in money market instruments. A Relatively Low Interest Rate Risk",
-            "MONEY MARKET FUND",
-            "and Moderate Credit Risk",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over short term \u2022 To generate income / capital appreciation by investing in money market instruments"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -1645,24 +1143,6 @@
             "Major Changes w.r.t previous month",
             "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
             "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "CRISIL Short Duration Debt A-II Index                  Last 1 year         3.91        4.24        4.27        4.27"
-          ],
-          "exactMatches": [
-            "HDFC Short Term Fund"
-          ],
-          "page": 90,
-          "titles": [
-            "HDFC Short Term Fund",
-            "(Erstwhile HDFC Short Term Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended short term debt",
-            "scheme investing in instruments such that the Macaulay Duration of the portfolio is between 1 year to 3 years. A",
-            "Relatively High Interest Rate Risk and Moderate Credit Risk.",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over short term. \u2022 To generate income / capital appreciation through investments in Debt and Money Market Instruments"
           ]
         },
         {
@@ -1685,24 +1165,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "Last 1 year         4.75          5.41           1.29              1.29"
-          ],
-          "exactMatches": [
-            "HDFC Medium Term Fund"
-          ],
-          "page": 92,
-          "titles": [
-            "HDFC Medium Term Fund",
-            "(Erstwhile HDFC Medium Term Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended medium term",
-            "debt scheme investing in instruments such that the Macaulay Duration of the portfolio is between 3 to 4 years. A",
-            "Relatively High Interest Rate Risk and Relatively High Credit Risk.",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over medium term \u2022 To generate income / capital appreciation through investments in Debt and Money Market Instruments"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -1717,24 +1179,6 @@
             "Relatively High Interest Rate Risk and Relatively High Credit Risk.",
             "MEDIUM TERM FUND",
             "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "CRISIL Medium To Long Duration Debt A-III               Last 1 year         2.11         2.72       1.30         1.30"
-          ],
-          "exactMatches": [
-            "HDFC Medium to Long Term Fund"
-          ],
-          "page": 94,
-          "titles": [
-            "HDFC Medium to Long Term Fund",
-            "(Erstwhile HDFC Income Fund scheme name changed w.e.f. August 26, 2026.) An open ended medium term debt scheme",
-            "investing in instruments such that the Macaulay Duration of the Portfolio is between 4 years to 7 years. A Relatively High",
-            "Interest Rate Risk and Moderate Credit Risk.",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over medium to long term \u2022 To generate income / capital appreciation through investments in debt and money market instruments"
           ]
         },
         {
@@ -1757,24 +1201,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "NIFTY Long Duration Debt Index - A-III                  Last 1 year        -0.33         0.00      -2.73        -2.73"
-          ],
-          "exactMatches": [
-            "HDFC Long Term Fund"
-          ],
-          "page": 96,
-          "titles": [
-            "HDFC Long Term Fund",
-            "(Erstwhile HDFC Long Duration Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended debt scheme",
-            "investing in instruments such that the Macaulay duration of the portfolio is greater than 7 years. A Relatively High",
-            "Interest Rate Risk and Relatively Low Credit Risk",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over the long term \u2022 To generate income / capital appreciation through investments in debt and money market instruments"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -1789,24 +1215,6 @@
             "Interest Rate Risk and Relatively Low Credit Risk",
             "LONG TERM FUND",
             "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name                                  Last 1 year           6.12         6.69          7.32             7.32",
-            "NIFTY 50 Arbitrage Index (Total Returns Index)               Last 3 years          6.69         7.26          7.41             7.41"
-          ],
-          "exactMatches": [
-            "HDFC Arbitrage Fund"
-          ],
-          "page": 98,
-          "titles": [
-            "HDFC Arbitrage Fund",
-            "An open ended scheme investing in arbitrage opportunities. No investment in InvITs is permitted.",
-            "ARBITRAGE FUND",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over short term. \u2022 Income through arbitrage opportunities between cash and derivative market and arbitrage opportunities within the",
-            "derivative segment."
           ]
         },
         {
@@ -1829,24 +1237,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "CRISIL Short Duration Debt A-II Index                  Last 1 year         4.89       5.13          4.27           4.27"
-          ],
-          "exactMatches": [
-            "HDFC Floating Interest Rates Fund"
-          ],
-          "page": 100,
-          "titles": [
-            "HDFC Floating Interest Rates Fund",
-            "(Erstwhile HDFC Floating Rate Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended debt scheme",
-            "predominantly investing in floating rate instruments (including fixed rate instruments converted to floating rate",
-            "exposures using swaps / derivatives) A Relatively High Interest Rate Risk and Moderate Credit Risk",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over short term \u2022 To generate income / capital appreciation through investment in a portfolio comprising substantially of floating rate debt,"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -1861,24 +1251,6 @@
             "exposures using swaps / derivatives) A Relatively High Interest Rate Risk and Moderate Credit Risk",
             "RATES FUND",
             "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "NIFTY Corporate Bond Index A- II                     Last 1 year         2.52      2.77       2.76         2.76"
-          ],
-          "exactMatches": [
-            "HDFC Corporate Bond Fund"
-          ],
-          "page": 102,
-          "titles": [
-            "HDFC Corporate Bond Fund",
-            "An open ended debt scheme predominantly investing in AA+ and above rated corporate bonds. A",
-            "CORPORATE BOND FUND",
-            "Relatively High Interest Rate Risk and Moderate Credit Risk",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over short to medium term \u2022 To generate income/capital appreciation through investments predominantly in AA+ and above rated corporate"
           ]
         },
         {
@@ -1901,24 +1273,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name",
-            "NIFTY Banking & PSU Debt Index A-II                    Last 1 year         3.04        3.41        3.61         3.61"
-          ],
-          "exactMatches": [
-            "HDFC Banking and PSU Debt Fund"
-          ],
-          "page": 104,
-          "titles": [
-            "HDFC Banking and PSU Debt Fund",
-            "[An open ended debt scheme predominantly investing in debt instruments of banks, public sector undertakings, public",
-            "financial institutions and municipal bonds. A Relatively High Interest Rate Risk and Moderate Credit Risk]",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over short to medium term \u2022 To generate income / capital appreciation through investments in debt and money market instruments",
-            "consisting predominantly of securities issued by entities such as Scheduled Commercial Banks (SCBs),Public Sector undertakings (PSUs), Public"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -1933,39 +1287,6 @@
             "BANKING AND PSU DEBT",
             "FUND",
             "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "NIFTY Credit Risk Bond Index B-II                    Last 1 year         5.62        6.18         2.61         2.61"
-          ],
-          "exactMatches": [
-            "HDFC Credit Risk Fund"
-          ],
-          "page": 106,
-          "titles": [
-            "HDFC Credit Risk Fund",
-            "(Erstwhile HDFC Credit Risk Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended debt scheme",
-            "predominantly investing in AA and below rated corporate bonds (excluding AA+ rated corporate bonds) A Relatively",
-            "High Interest Rate Risk and Relatively High Credit Risk",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over short to medium term \u2022 To generate income/capital appreciation by investing predominantly in AA and below rated corporate debt"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC Credit Risk Fund"
-          ],
-          "page": 107,
-          "titles": [
-            "HDFC Credit Risk Fund",
-            "(Erstwhile HDFC Credit Risk Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended debt scheme",
-            "predominantly investing in AA and below rated corporate bonds (excluding AA+ rated corporate bonds) A Relatively",
-            "High Interest Rate Risk and Relatively High Credit Risk",
-            "CREDIT RISK FUND",
-            "QUANTITATIVE MEASURES/RISK"
           ]
         },
         {
@@ -1988,24 +1309,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name                                                                     t",
-            "NIFTY Composite Debt Index A- III                    Last 1 year           2.59         3.26          0.57              0.57"
-          ],
-          "exactMatches": [
-            "HDFC Dynamic Term Fund"
-          ],
-          "page": 109,
-          "titles": [
-            "HDFC Dynamic Term Fund",
-            "(Erstwhile HDFC Dynamic Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended dynamic",
-            "debt scheme investing across duration. A Relatively High Interest Rate Risk and Moderate Credit Risk",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Income over medium to long term \u2022 To generate income / capital appreciation by investing in a range of debt and money market instruments",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -2020,24 +1323,6 @@
             "Major Changes w.r.t previous month",
             "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
             "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name",
-            "NIFTY All Duration G-Sec Index                     Last 1 year         1.50       1.93         0.59         0.59"
-          ],
-          "exactMatches": [
-            "HDFC Gilt Fund"
-          ],
-          "page": 111,
-          "titles": [
-            "HDFC Gilt Fund",
-            "An open ended debt scheme investing in government securities across maturity. A Relatively High",
-            "GILT FUND",
-            "Interest Rate Risk and Relatively Low Credit Risk.",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Credit risk free returns over medium to long term \u2022 To generate credit risk-free returns through investments in sovereign securities issued by the"
           ]
         },
         {
@@ -2060,24 +1345,6 @@
         },
         {
           "benchmarkEvidence": [
-            "#Benchmark Name                                    Last 1 year           4.42          4.74          2.83            2.83",
-            "40% NIFTY 50 Arbitrage Index (TRI) + 60%"
-          ],
-          "exactMatches": [
-            "HDFC Income Plus Arbitrage Active FOF"
-          ],
-          "page": 113,
-          "titles": [
-            "HDFC Income Plus Arbitrage Active FOF",
-            "An open ended Fund of Fund scheme investing in Arbitrage and Debt Mutual Fund Schemes",
-            "Hybrid FOF (Domestic)",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Capital appreciation over long term \u2022 investment in Units of Arbitrage and Debt schemes",
-            "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
             "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
             "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
           ],
@@ -2092,24 +1359,6 @@
             "Hybrid FOF (Domestic)",
             "Major Changes w.r.t previous month",
             "1. (Top 10 changes in Holding) in portfolio of the scheme, if any"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "#Benchmark Name                                 Since Inception          6.81          7.15          5.33               5.33",
-            "40% NIFTY 50 Arbitrage Index (TRI) + 60%"
-          ],
-          "exactMatches": [
-            "HDFC Income Plus Arbitrage Omni FOF"
-          ],
-          "page": 115,
-          "titles": [
-            "HDFC Income Plus Arbitrage Omni FOF",
-            "An open-ended Fund of Fund Scheme investing in units of domestic Arbitrage Schemes and active/",
-            "passive Debt-oriented Schemes.",
-            "Product Labelling: (This product is suitable for investors who are seeking ~)",
-            "\u2022 Capital appreciation / generate income over long term. \u2022 Investment in Units of domestic Arbitrage schemes and active/ passive Debt-oriented",
-            "schemes."
           ]
         },
         {
@@ -2381,39 +1630,51 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 434,
+      "distinctSchemes": 68,
+      "fieldCodeCounts": {
+        "beta": 211,
+        "macaulayDuration": 240,
+        "modifiedDuration": 236,
+        "stddev": 211
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-October-2026.pdf"
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 44,
+      "distinctSchemes": 8,
+      "fieldCodeCounts": {
+        "macaulayDuration": 44,
+        "modifiedDuration": 44,
+        "ytm": 44
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://quantmutual.com/Admin/Factsheet/quant_Factsheet_October_2026.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 56,
-      "distinctSchemes": 14,
+      "candidateCodes": 220,
+      "distinctSchemes": 42,
       "fieldCodeCounts": {
-        "aum": 56,
-        "averageAum": 56,
-        "beta": 44,
-        "directBER": 56,
-        "equityTurnoverMultiple": 52,
-        "grossTurnoverMultiple": 56,
-        "inceptionDate": 44,
-        "publishedPerformance": 52,
-        "regularBER": 56,
-        "schemeType": 56,
-        "sharpe": 44,
-        "stddev": 44
+        "aum": 198,
+        "averageAum": 198,
+        "beta": 82,
+        "directBER": 200,
+        "equityTurnoverMultiple": 90,
+        "grossTurnoverMultiple": 98,
+        "inceptionDate": 175,
+        "macaulayDuration": 89,
+        "modifiedDuration": 89,
+        "publishedPerformance": 123,
+        "regularBER": 216,
+        "schemeType": 216,
+        "sharpe": 78,
+        "stddev": 82,
+        "ytm": 117
       },
       "reportingMonth": "2026-10-31",
       "status": "extracted",
@@ -2421,11 +1682,14 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 92,
+      "distinctSchemes": 22,
+      "fieldCodeCounts": {
+        "beta": 92,
+        "stddev": 92
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://www.barodabnpparibasmf.in/assets/download_documents/Factsheet-October_2026_20826.pdf"
     },
     {
@@ -2439,39 +1703,49 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 23,
+      "distinctSchemes": 12,
+      "fieldCodeCounts": {
+        "equityTurnover": 19,
+        "macaulayDuration": 4,
+        "modifiedDuration": 4
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-mwsxmrd2-541a52.pdf"
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 153,
+      "distinctSchemes": 30,
+      "fieldCodeCounts": {
+        "beta": 78,
+        "macaulayDuration": 47,
+        "modifiedDuration": 47,
+        "stddev": 78,
+        "ytm": 83
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/11/lic-mf-factsheet-31st-october-2026-294800677.pdf"
     },
     {
       "adapter": "motilal-oswal",
-      "candidateCodes": 60,
-      "distinctSchemes": 15,
+      "candidateCodes": 122,
+      "distinctSchemes": 25,
       "fieldCodeCounts": {
-        "aum": 60,
-        "averageAum": 60,
-        "beta": 24,
-        "directBER": 32,
-        "directTER": 32,
-        "fundManagers": 60,
-        "regularBER": 24,
-        "regularTER": 24,
-        "schemeType": 52,
-        "sharpe": 16,
-        "stddev": 24,
-        "ytm": 4
+        "aum": 122,
+        "averageAum": 122,
+        "beta": 38,
+        "directBER": 86,
+        "directTER": 86,
+        "fundManagers": 94,
+        "regularBER": 74,
+        "regularTER": 74,
+        "schemeType": 96,
+        "sharpe": 20,
+        "stddev": 28,
+        "ytm": 38
       },
       "reportingMonth": "2026-10-31",
       "status": "extracted",
@@ -2479,24 +1753,29 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 4,
+      "distinctSchemes": 1,
+      "fieldCodeCounts": {
+        "beta": 4
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
     },
     {
       "adapter": "pgim",
-      "candidateCodes": 32,
-      "distinctSchemes": 7,
+      "candidateCodes": 191,
+      "distinctSchemes": 23,
       "fieldCodeCounts": {
-        "aum": 32,
-        "averageAum": 32,
-        "beta": 24,
-        "fundManagers": 20,
-        "schemeType": 32,
-        "stddev": 24
+        "aum": 191,
+        "averageAum": 191,
+        "beta": 63,
+        "fundManagers": 65,
+        "macaulayDuration": 31,
+        "modifiedDuration": 74,
+        "schemeType": 191,
+        "stddev": 63,
+        "ytm": 146
       },
       "reportingMonth": "2026-10-31",
       "status": "extracted",
@@ -2504,11 +1783,17 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 34,
+      "distinctSchemes": 9,
+      "fieldCodeCounts": {
+        "beta": 20,
+        "macaulayDuration": 6,
+        "modifiedDuration": 6,
+        "stddev": 20,
+        "ytm": 16
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://www.quantumamc.com/FileCDN/FactSheet/85cf48e2-ce33-4b90-a887-b89ce36b45f4.pdf"
     },
     {
@@ -2518,28 +1803,31 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 9,
+      "distinctSchemes": 3,
+      "fieldCodeCounts": {
+        "macaulayDuration": 6,
+        "ytm": 9
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://media.samcomf.com/scomamc/amc_documents/Factsheet-October2026_1793705471.pdf"
     },
     {
       "adapter": "sbi",
-      "candidateCodes": 60,
-      "distinctSchemes": 15,
+      "candidateCodes": 272,
+      "distinctSchemes": 55,
       "fieldCodeCounts": {
-        "aum": 60,
-        "beta": 40,
-        "directBER": 4,
-        "directTER": 4,
-        "macaulayDuration": 4,
-        "modifiedDuration": 4,
-        "regularBER": 4,
-        "regularTER": 4,
-        "schemeType": 60,
-        "sharpe": 40
+        "aum": 272,
+        "beta": 88,
+        "directBER": 22,
+        "directTER": 22,
+        "macaulayDuration": 158,
+        "modifiedDuration": 158,
+        "regularBER": 22,
+        "regularTER": 22,
+        "schemeType": 264,
+        "sharpe": 88
       },
       "reportingMonth": "2026-10-31",
       "status": "extracted",
@@ -2547,20 +1835,27 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 33,
+      "distinctSchemes": 9,
+      "fieldCodeCounts": {
+        "beta": 18,
+        "macaulayDuration": 23,
+        "modifiedDuration": 19,
+        "ytm": 23
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://cdn.shriramamc.in/uploads/fact-sheet/Fact-Sheet/2026-2027/Shriram-AMC-October-2026.pdf"
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 23,
+      "distinctSchemes": 23,
+      "fieldCodeCounts": {
+        "beta": 23
+      },
       "reportingMonth": "2026-10-31",
-      "status": "no_matches",
+      "status": "extracted",
       "url": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
     }
   ],
@@ -2589,14 +1884,19 @@
         "119061",
         "119062"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "102947",
         "102948",
         "119061",
         "119062"
       ],
+      "codesWithMetrics": [
+        "102947",
+        "102948",
+        "119061",
+        "119062"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc aggressive hybrid fund"
     },
     {
@@ -2606,14 +1906,19 @@
         "129052",
         "129054"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "106793",
         "129051",
         "129052",
         "129054"
       ],
+      "codesWithMetrics": [
+        "106793",
+        "129051",
+        "129052",
+        "129054"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc arbitrage fund"
     },
     {
@@ -2623,14 +1928,19 @@
         "118968",
         "118969"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "100119",
         "100120",
         "118968",
         "118969"
       ],
+      "codesWithMetrics": [
+        "100119",
+        "100120",
+        "118968",
+        "118969"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc balanced advantage fund"
     },
     {
@@ -2640,14 +1950,19 @@
         "128628",
         "128629"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "128626",
         "128627",
         "128628",
         "128629"
       ],
+      "codesWithMetrics": [
+        "128626",
+        "128627",
+        "128628",
+        "128629"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc banking and psu debt fund"
     },
     {
@@ -2796,14 +2111,19 @@
         "119066",
         "119067"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "100899",
         "100900",
         "119066",
         "119067"
       ],
+      "codesWithMetrics": [
+        "100899",
+        "100900",
+        "119066",
+        "119067"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc children s fund"
     },
     {
@@ -2815,9 +2135,7 @@
         "119119",
         "119120"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "102147",
         "102148",
         "102149",
@@ -2825,6 +2143,15 @@
         "119119",
         "119120"
       ],
+      "codesWithMetrics": [
+        "102147",
+        "102148",
+        "102149",
+        "119118",
+        "119119",
+        "119120"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc conservative hybrid fund"
     },
     {
@@ -2834,14 +2161,19 @@
         "151804",
         "151805"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "151802",
         "151803",
         "151804",
         "151805"
       ],
+      "codesWithMetrics": [
+        "151802",
+        "151803",
+        "151804",
+        "151805"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc consumption fund"
     },
     {
@@ -2853,9 +2185,7 @@
         "132848",
         "132849"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "113070",
         "113071",
         "118986",
@@ -2863,6 +2193,15 @@
         "132848",
         "132849"
       ],
+      "codesWithMetrics": [
+        "113070",
+        "113071",
+        "118986",
+        "118987",
+        "132848",
+        "132849"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc corporate bond fund"
     },
     {
@@ -2874,9 +2213,7 @@
         "133147",
         "133148"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "128050",
         "128051",
         "128052",
@@ -2884,6 +2221,15 @@
         "133147",
         "133148"
       ],
+      "codesWithMetrics": [
+        "128050",
+        "128051",
+        "128052",
+        "128053",
+        "133147",
+        "133148"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc credit risk fund"
     },
     {
@@ -2919,14 +2265,19 @@
         "151750",
         "151751"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "151748",
         "151749",
         "151750",
         "151751"
       ],
+      "codesWithMetrics": [
+        "151748",
+        "151749",
+        "151750",
+        "151751"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc defence fund"
     },
     {
@@ -2977,9 +2328,7 @@
         "133369",
         "133370"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "101872",
         "101873",
         "101874",
@@ -2991,6 +2340,19 @@
         "133369",
         "133370"
       ],
+      "codesWithMetrics": [
+        "101872",
+        "101873",
+        "101874",
+        "101875",
+        "119072",
+        "119073",
+        "119074",
+        "119075",
+        "133369",
+        "133370"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc dynamic term fund"
     },
     {
@@ -3056,14 +2418,19 @@
         "119128",
         "119129"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "101585",
         "101586",
         "119128",
         "119129"
       ],
+      "codesWithMetrics": [
+        "101585",
+        "101586",
+        "119128",
+        "119129"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc equity savings fund"
     },
     {
@@ -3099,9 +2466,7 @@
         "118961",
         "118962"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "106838",
         "106839",
         "106840",
@@ -3111,6 +2476,17 @@
         "118961",
         "118962"
       ],
+      "codesWithMetrics": [
+        "106838",
+        "106839",
+        "106840",
+        "106841",
+        "118959",
+        "118960",
+        "118961",
+        "118962"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc floating interest rates fund"
     },
     {
@@ -3968,14 +3344,19 @@
         "119115",
         "119116"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "101083",
         "101084",
         "119115",
         "119116"
       ],
+      "codesWithMetrics": [
+        "101083",
+        "101084",
+        "119115",
+        "119116"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc gilt fund"
     },
     {
@@ -3994,12 +3375,15 @@
         "115934",
         "119132"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "115934",
         "119132"
       ],
+      "codesWithMetrics": [
+        "115934",
+        "119132"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc gold etf fund of fund"
     },
     {
@@ -4044,14 +3428,19 @@
         "130543",
         "130547"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "130533",
         "130540",
         "130543",
         "130547"
       ],
+      "codesWithMetrics": [
+        "130533",
+        "130540",
+        "130543",
+        "130547"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc income plus arbitrage active fof"
     },
     {
@@ -4061,14 +3450,19 @@
         "154263",
         "154264"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "154261",
         "154262",
         "154263",
         "154264"
       ],
+      "codesWithMetrics": [
+        "154261",
+        "154262",
+        "154263",
+        "154264"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc income plus arbitrage omni fof"
     },
     {
@@ -4078,14 +3472,19 @@
         "118978",
         "118979"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "107524",
         "107525",
         "118978",
         "118979"
       ],
+      "codesWithMetrics": [
+        "107524",
+        "107525",
+        "118978",
+        "118979"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc infrastructure fund"
     },
     {
@@ -4117,14 +3516,19 @@
         "119017",
         "119018"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "102000",
         "102001",
         "119017",
         "119018"
       ],
+      "codesWithMetrics": [
+        "102000",
+        "102001",
+        "119017",
+        "119018"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc large cap fund"
     },
     {
@@ -4163,9 +3567,7 @@
         "119090",
         "119091"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "100868",
         "100872",
         "100874",
@@ -4178,6 +3580,20 @@
         "119090",
         "119091"
       ],
+      "codesWithMetrics": [
+        "100868",
+        "100872",
+        "100874",
+        "100875",
+        "100876",
+        "100878",
+        "100881",
+        "119088",
+        "119089",
+        "119090",
+        "119091"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc liquid fund"
     },
     {
@@ -4204,14 +3620,19 @@
         "151313",
         "151314"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "151311",
         "151312",
         "151313",
         "151314"
       ],
+      "codesWithMetrics": [
+        "151311",
+        "151312",
+        "151313",
+        "151314"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc long term fund"
     },
     {
@@ -4221,14 +3642,19 @@
         "152602",
         "152603"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "152600",
         "152601",
         "152602",
         "152603"
       ],
+      "codesWithMetrics": [
+        "152600",
+        "152601",
+        "152602",
+        "152603"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc manufacturing fund"
     },
     {
@@ -4240,9 +3666,7 @@
         "132852",
         "132853"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "101989",
         "101990",
         "119080",
@@ -4250,6 +3674,15 @@
         "132852",
         "132853"
       ],
+      "codesWithMetrics": [
+        "101989",
+        "101990",
+        "119080",
+        "119081",
+        "132852",
+        "132853"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc medium term fund"
     },
     {
@@ -4261,9 +3694,7 @@
         "133365",
         "133366"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "100123",
         "100124",
         "119068",
@@ -4271,6 +3702,15 @@
         "133365",
         "133366"
       ],
+      "codesWithMetrics": [
+        "100123",
+        "100124",
+        "119068",
+        "119069",
+        "133365",
+        "133366"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc medium to long term fund"
     },
     {
@@ -4280,14 +3720,19 @@
         "118988",
         "118989"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "105757",
         "105758",
         "118988",
         "118989"
       ],
+      "codesWithMetrics": [
+        "105757",
+        "105758",
+        "118988",
+        "118989"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc mid cap fund"
     },
     {
@@ -4321,9 +3766,7 @@
         "119093",
         "119094"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "101993",
         "101994",
         "101995",
@@ -4331,6 +3774,15 @@
         "119093",
         "119094"
       ],
+      "codesWithMetrics": [
+        "101993",
+        "101994",
+        "101995",
+        "119092",
+        "119093",
+        "119094"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc money market fund"
     },
     {
@@ -4340,14 +3792,19 @@
         "148902",
         "148903"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "148900",
         "148901",
         "148902",
         "148903"
       ],
+      "codesWithMetrics": [
+        "148900",
+        "148901",
+        "148902",
+        "148903"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc multi asset active fof"
     },
     {
@@ -4357,14 +3814,19 @@
         "119130",
         "119131"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "103130",
         "103131",
         "119130",
         "119131"
       ],
+      "codesWithMetrics": [
+        "103130",
+        "103131",
+        "119130",
+        "119131"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc multi asset allocation fund"
     },
     {
@@ -4927,14 +4389,19 @@
         "119109",
         "119110"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "101996",
         "101997",
         "119109",
         "119110"
       ],
+      "codesWithMetrics": [
+        "101996",
+        "101997",
+        "119109",
+        "119110"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc overnight fund"
     },
     {
@@ -4964,12 +4431,15 @@
         "136090",
         "136094"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "136090",
         "136094"
       ],
+      "codesWithMetrics": [
+        "136090",
+        "136094"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc retirement fund equity plan"
     },
     {
@@ -4977,12 +4447,15 @@
         "136465",
         "136466"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "136465",
         "136466"
       ],
+      "codesWithMetrics": [
+        "136465",
+        "136466"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc retirement fund hybrid debt plan"
     },
     {
@@ -4990,12 +4463,15 @@
         "136463",
         "136464"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "136463",
         "136464"
       ],
+      "codesWithMetrics": [
+        "136463",
+        "136464"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc retirement fund hybrid equity plan"
     },
     {
@@ -5007,9 +4483,7 @@
         "133367",
         "133368"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "113047",
         "113048",
         "119015",
@@ -5017,6 +4491,15 @@
         "133367",
         "133368"
       ],
+      "codesWithMetrics": [
+        "113047",
+        "113048",
+        "119015",
+        "119016",
+        "133367",
+        "133368"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc short term fund"
     },
     {
@@ -5035,12 +4518,15 @@
         "150736",
         "150737"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "150736",
         "150737"
       ],
+      "codesWithMetrics": [
+        "150736",
+        "150737"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc silver etf fund of fund"
     },
     {
@@ -5050,14 +4536,19 @@
         "130503",
         "130504"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "130501",
         "130502",
         "130503",
         "130504"
       ],
+      "codesWithMetrics": [
+        "130501",
+        "130502",
+        "130503",
+        "130504"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc small cap fund"
     },
     {
@@ -5115,9 +4606,7 @@
         "145040",
         "145041"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "145034",
         "145035",
         "145036",
@@ -5127,6 +4616,17 @@
         "145040",
         "145041"
       ],
+      "codesWithMetrics": [
+        "145034",
+        "145035",
+        "145036",
+        "145037",
+        "145038",
+        "145039",
+        "145040",
+        "145041"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc ultra short term fund"
     },
     {
@@ -5144,9 +4644,7 @@
         "118944",
         "118945"
       ],
-      "candidateCodes": [],
-      "codesWithMetrics": [],
-      "missingCodes": [
+      "candidateCodes": [
         "102452",
         "102453",
         "105543",
@@ -5160,6 +4658,21 @@
         "118944",
         "118945"
       ],
+      "codesWithMetrics": [
+        "102452",
+        "102453",
+        "105543",
+        "105544",
+        "105545",
+        "105546",
+        "105547",
+        "105548",
+        "118942",
+        "118943",
+        "118944",
+        "118945"
+      ],
+      "missingCodes": [],
       "normalizedName": "hdfc ultra short to short term fund"
     },
     {
