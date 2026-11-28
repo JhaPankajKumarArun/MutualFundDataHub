@@ -1,5 +1,7 @@
 import unittest
 from build_amc_registry import build
+from factsheet_sources import dated_pdf
+from datetime import date
 
 class RegistryTests(unittest.TestCase):
     def fixture(self):
@@ -22,6 +24,13 @@ class RegistryTests(unittest.TestCase):
         data=self.fixture()
         data["amcCount"]=3
         with self.assertRaises(ValueError): build(data)
+
+class ReportingDateTests(unittest.TestCase):
+    def test_invalid_numeric_day(self):
+        self.assertIsNone(dated_pdf("https://example.com/factsheet-2026-10-123.pdf", "", date(2026,11,28)))
+    def test_valid_numeric_day(self):
+        url="https://example.com/factsheet-2026-10-31.pdf"
+        self.assertEqual(dated_pdf(url, "", date(2026,11,28)), (date(2026,10,1),url))
 
 if __name__=="__main__":
     unittest.main()
