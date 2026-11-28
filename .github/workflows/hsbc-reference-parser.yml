@@ -16,7 +16,7 @@ on:
       - scripts/portfolio_movements.py
       - .github/workflows/hsbc-reference-parser.yml
 concurrency:
-  group: hsbc-reference-${{ github.ref }}
+  group: hsbc-reference-diagnostics
   cancel-in-progress: false
 permissions:
   contents: write
@@ -71,12 +71,26 @@ jobs:
           printf '%s\n' "$GITHUB_SHA" > diagnostics/hsbc-reference/source-commit.txt
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add diagnostics/hsbc-reference
-          if ! git diff --cached --quiet; then
+          snapshot=$(mktemp -d)
+          cp -a diagnostics/hsbc-reference/. "$snapshot/"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            mkdir -p diagnostics/hsbc-reference
+            previous=$(cat diagnostics/hsbc-reference/source-commit.txt 2>/dev/null || true)
+            if test -n "$previous" && test "$previous" != "$GITHUB_SHA" && git merge-base --is-ancestor "$GITHUB_SHA" "$previous"; then
+              echo "Newer diagnostics already published"
+              exit 0
+            fi
+            rm -f diagnostics/hsbc-reference/{coverage.json,audit.json,normalization-samples.json}
+            cp -a "$snapshot/." diagnostics/hsbc-reference/
+            git add diagnostics/hsbc-reference
+            if git diff --cached --quiet; then exit 0; fi
             git commit -m "Persist HSBC parser diagnostics [skip ci]"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1
       - uses: actions/upload-artifact@v4
         if: always()
         with:
