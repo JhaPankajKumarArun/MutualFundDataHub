@@ -7,7 +7,7 @@ on:
     branches: [main]
   push:
     branches: [main]
-    paths: ['data/factsheets/**', 'data/disclosures.json', 'scripts/build_api.py', '.github/workflows/publish-api.yml']
+    paths: ['data/factsheets/**', 'data/disclosures.json', 'scripts/build_api.py', 'scripts/build_amc_registry.py', 'scripts/test_amc_registry.py', 'scripts/factsheet_sources.py', '.github/workflows/publish-api.yml']
 permissions:
   contents: read
   actions: read
@@ -30,6 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python scripts/test_amc_registry.py
       - run: python scripts/build_api.py
       - uses: actions/upload-pages-artifact@v3
         with:
