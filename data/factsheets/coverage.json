@@ -1,0 +1,1256 @@
+{
+  "acceptedCodes": 218,
+  "amcCount": 55,
+  "amcUniverse": [
+    {
+      "amfiCodes": 45,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "360 ONE Mutual Fund"
+    },
+    {
+      "amfiCodes": 8,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "ASK MUTUAL FUND"
+    },
+    {
+      "amfiCodes": 19,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Abakkus Mutual Fund"
+    },
+    {
+      "amfiCodes": 425,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Aditya Birla Sun Life Mutual Fund"
+    },
+    {
+      "amfiCodes": 12,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "AlphaGrep Mutual Fund"
+    },
+    {
+      "amfiCodes": 16,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Angel One Mutual Fund"
+    },
+    {
+      "amfiCodes": 399,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Axis Mutual Fund"
+    },
+    {
+      "amfiCodes": 108,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Bajaj Finserv Mutual Fund"
+    },
+    {
+      "amfiCodes": 435,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Bandhan Mutual Fund"
+    },
+    {
+      "amfiCodes": 144,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Bank of India Mutual Fund"
+    },
+    {
+      "amfiCodes": 255,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Baroda BNP Paribas Mutual Fund"
+    },
+    {
+      "amfiCodes": 130,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Canara Robeco Mutual Fund"
+    },
+    {
+      "amfiCodes": 12,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Capitalmind Mutual Fund"
+    },
+    {
+      "amfiCodes": 9,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Carnelian Mutual Fund"
+    },
+    {
+      "amfiCodes": 12,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Choice Mutual Fund"
+    },
+    {
+      "amfiCodes": 363,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "DSP Mutual Fund"
+    },
+    {
+      "amfiCodes": 313,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Edelweiss Mutual Fund"
+    },
+    {
+      "amfiCodes": 321,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Franklin Templeton Mutual Fund"
+    },
+    {
+      "amfiCodes": 217,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Groww Mutual Fund"
+    },
+    {
+      "amfiCodes": 579,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "HDFC Mutual Fund"
+    },
+    {
+      "amfiCodes": 282,
+      "candidateCodes": 56,
+      "catalogCodes": 216,
+      "codesWithMetrics": 56,
+      "name": "HSBC Mutual Fund"
+    },
+    {
+      "amfiCodes": 34,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Helios Mutual Fund"
+    },
+    {
+      "amfiCodes": 2524,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "ICICI Prudential Mutual Fund"
+    },
+    {
+      "amfiCodes": 114,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "ITI Mutual Fund"
+    },
+    {
+      "amfiCodes": 254,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Invesco Mutual Fund"
+    },
+    {
+      "amfiCodes": 178,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "JM Financial Mutual Fund"
+    },
+    {
+      "amfiCodes": 35,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Jio BlackRock Mutual Fund"
+    },
+    {
+      "amfiCodes": 951,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Kotak Mahindra Mutual Fund"
+    },
+    {
+      "amfiCodes": 220,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "LIC Mutual Fund"
+    },
+    {
+      "amfiCodes": 2,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Lakshya Mutual Fund"
+    },
+    {
+      "amfiCodes": 122,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Mahindra Manulife Mutual Fund"
+    },
+    {
+      "amfiCodes": 284,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Mirae Asset Mutual Fund"
+    },
+    {
+      "amfiCodes": 4,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Monarch Mutual Fund"
+    },
+    {
+      "amfiCodes": 231,
+      "candidateCodes": 60,
+      "catalogCodes": 60,
+      "codesWithMetrics": 60,
+      "name": "Motilal Oswal Mutual Fund"
+    },
+    {
+      "amfiCodes": 25,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "NJ Mutual Fund"
+    },
+    {
+      "amfiCodes": 78,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Navi Mutual Fund"
+    },
+    {
+      "amfiCodes": 1870,
+      "candidateCodes": 4,
+      "catalogCodes": 4,
+      "codesWithMetrics": 4,
+      "name": "Nippon India Mutual Fund"
+    },
+    {
+      "amfiCodes": 12,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Old Bridge Mutual Fund"
+    },
+    {
+      "amfiCodes": 199,
+      "candidateCodes": 32,
+      "catalogCodes": 32,
+      "codesWithMetrics": 32,
+      "name": "PGIM India Mutual Fund"
+    },
+    {
+      "amfiCodes": 28,
+      "candidateCodes": 6,
+      "catalogCodes": 6,
+      "codesWithMetrics": 6,
+      "name": "PPFAS Mutual Fund"
+    },
+    {
+      "amfiCodes": 44,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Quantum Mutual Fund"
+    },
+    {
+      "amfiCodes": 494,
+      "candidateCodes": 60,
+      "catalogCodes": 60,
+      "codesWithMetrics": 60,
+      "name": "SBI Mutual Fund"
+    },
+    {
+      "amfiCodes": 31,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Samco Mutual Fund"
+    },
+    {
+      "amfiCodes": 39,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Shriram Mutual Fund"
+    },
+    {
+      "amfiCodes": 277,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Sundaram Mutual Fund"
+    },
+    {
+      "amfiCodes": 407,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Tata Mutual Fund"
+    },
+    {
+      "amfiCodes": 36,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Taurus Mutual Fund"
+    },
+    {
+      "amfiCodes": 49,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "The Wealth Company Mutual Fund"
+    },
+    {
+      "amfiCodes": 48,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Trust Mutual Fund"
+    },
+    {
+      "amfiCodes": 1379,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "UTI Mutual Fund"
+    },
+    {
+      "amfiCodes": 6,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Unifi Mutual Fund"
+    },
+    {
+      "amfiCodes": 151,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Union Mutual Fund"
+    },
+    {
+      "amfiCodes": 82,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "WhiteOak Capital Mutual Fund"
+    },
+    {
+      "amfiCodes": 25,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "Zerodha CASE Mutual Fund"
+    },
+    {
+      "amfiCodes": 149,
+      "candidateCodes": 0,
+      "catalogCodes": 0,
+      "codesWithMetrics": 0,
+      "name": "quant Mutual Fund"
+    }
+  ],
+  "amfiCatalogStatus": "live",
+  "amfiCodes": 14486,
+  "candidateCodes": 218,
+  "catalogCodes": 378,
+  "documents": [
+    {
+      "adapter": "ppfas",
+      "candidateCodes": 6,
+      "distinctSchemes": 2,
+      "fieldCodeCounts": {
+        "aum": 6,
+        "inceptionDate": 4
+      },
+      "reportingMonth": "2026-10-31",
+      "status": "extracted",
+      "url": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 4,
+      "distinctSchemes": 1,
+      "fieldCodeCounts": {
+        "beta": 4,
+        "sharpe": 4
+      },
+      "reportingMonth": "2026-03-31",
+      "status": "extracted",
+      "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheets/Nippon-FS-Mar-2026.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://quantmutual.com/Admin/Factsheet/quant_Factsheet_October_2026.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 56,
+      "distinctSchemes": 14,
+      "fieldCodeCounts": {
+        "aum": 56,
+        "averageAum": 56,
+        "beta": 44,
+        "directBER": 56,
+        "equityTurnoverMultiple": 52,
+        "grossTurnoverMultiple": 56,
+        "inceptionDate": 44,
+        "publishedPerformance": 52,
+        "regularBER": 56,
+        "schemeType": 56,
+        "sharpe": 44,
+        "stddev": 44
+      },
+      "reportingMonth": "2026-10-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/f111d9ef-4a93-4e3e-9c50-e7ff6c83b330/the-asset-as-on-october-2026.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://www.barodabnpparibasmf.in/assets/download_documents/Factsheet-October_2026_20826.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://www.heliosmf.in/wp-content/uploads/2026/11/helios-mutual-fund-factsheet-oct-26.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-mwsxmrd2-541a52.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/11/lic-mf-factsheet-31st-october-2026-294800677.pdf"
+    },
+    {
+      "adapter": "motilal-oswal",
+      "candidateCodes": 60,
+      "distinctSchemes": 15,
+      "fieldCodeCounts": {
+        "aum": 60,
+        "averageAum": 60,
+        "beta": 24,
+        "directBER": 32,
+        "directTER": 32,
+        "fundManagers": 60,
+        "regularBER": 24,
+        "regularTER": 24,
+        "schemeType": 52,
+        "sharpe": 16,
+        "stddev": 24,
+        "ytm": 4
+      },
+      "reportingMonth": "2026-10-31",
+      "status": "extracted",
+      "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/factsheet/2026/nov/Factsheet%20October%202026%20Active.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
+    },
+    {
+      "adapter": "pgim",
+      "candidateCodes": 32,
+      "distinctSchemes": 7,
+      "fieldCodeCounts": {
+        "aum": 32,
+        "averageAum": 32,
+        "beta": 24,
+        "fundManagers": 20,
+        "schemeType": 32,
+        "stddev": 24
+      },
+      "reportingMonth": "2026-10-31",
+      "status": "extracted",
+      "url": "https://www.pgimindia.com/api/v1/brochure/about-us/image/Factsheet-October2026.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://www.quantumamc.com/FileCDN/FactSheet/85cf48e2-ce33-4b90-a887-b89ce36b45f4.pdf"
+    },
+    {
+      "errorType": "HTTPError",
+      "status": "failed",
+      "url": "https://www.samcomf.com/amc-document-download/Factsheet-October2026_1793705471.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://media.samcomf.com/scomamc/amc_documents/Factsheet-October2026_1793705471.pdf"
+    },
+    {
+      "adapter": "sbi",
+      "candidateCodes": 60,
+      "distinctSchemes": 15,
+      "fieldCodeCounts": {
+        "aum": 60,
+        "beta": 40,
+        "directBER": 4,
+        "directTER": 4,
+        "macaulayDuration": 4,
+        "modifiedDuration": 4,
+        "regularBER": 4,
+        "regularTER": 4,
+        "schemeType": 60,
+        "sharpe": 40
+      },
+      "reportingMonth": "2026-10-31",
+      "status": "extracted",
+      "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://cdn.shriramamc.in/uploads/fact-sheet/Fact-Sheet/2026-2027/Shriram-AMC-October-2026.pdf"
+    },
+    {
+      "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "configuredAMCs": [
+        "PPFAS"
+      ],
+      "datedLinks": 159,
+      "pdfLinks": 164,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Download Factsheet",
+          "url": "https://amc.ppfas.com/downloads/factsheet/2018/pltvf-factsheet-februaryweb-2018.pdf?07022022"
+        },
+        {
+          "title": "Download Factsheet",
+          "url": "https://amc.ppfas.com/downloads/factsheet/2018/pltvf-factsheet-januaryweb-2018.pdf?07022022"
+        }
+      ],
+      "url": "https://amc.ppfas.com/downloads/factsheet/"
+    },
+    {
+      "configuredAMCs": [
+        "Bandhan"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://cmsnew.bandhanmutual.com/category/factsheet/"
+    },
+    {
+      "configuredAMCs": [
+        "NJ"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 8,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://downloads.njmutualfund.com/downloads.php"
+    },
+    {
+      "configuredAMCs": [
+        "Nippon India"
+      ],
+      "datedLinks": 99,
+      "pdfLinks": 180,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-APR-2026.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-AUGUST-2026.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-JULY-2026.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-JUNE-2026.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-MAY-2026.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-November-2026.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-October-2026.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-September-2026.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Changes-in-Riskometers-in-FY21.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Changes-in-Riskometers-in-FY22.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Changes-in-Riskometers-in-FY23.pdf"
+        },
+        {
+          "title": "D\u200bownload",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Changes-in-Riskometers-in-FY24.pdf"
+        }
+      ],
+      "url": "https://mf.nipponindiaim.com/investor-service/downloads/factsheet-portfolio-and-other-disclosures"
+    },
+    {
+      "configuredAMCs": [
+        "WhiteOak"
+      ],
+      "datedLinks": 0,
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
+      "url": "https://mf.whiteoakamc.com/download"
+    },
+    {
+      "configuredAMCs": [
+        "Navi"
+      ],
+      "datedLinks": 0,
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
+      "url": "https://navi.com/mutual-fund/downloads/factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "quant"
+      ],
+      "datedLinks": 10,
+      "pdfLinks": 16,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "",
+          "url": "https://quantmutual.com/Admin/Factsheet/quant_Factsheet_-_November_2026.pdf"
+        }
+      ],
+      "url": "https://quantmutual.com/downloads/factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "Union"
+      ],
+      "datedLinks": 0,
+      "errorType": "ConnectionError",
+      "pdfLinks": 0,
+      "status": "failed",
+      "url": "https://unionmf.com/about-us/downloads/factsheets"
+    },
+    {
+      "configuredAMCs": [
+        "360 ONE"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 8,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.360.one/asset/mutual-funds/downloads/"
+    },
+    {
+      "configuredAMCs": [
+        "ICICI Prudential"
+      ],
+      "datedLinks": 0,
+      "errorType": "ConnectionError",
+      "pdfLinks": 0,
+      "status": "failed",
+      "url": "https://www.archive.icicipruamc.com/downloads/factsheet-and-portfolio"
+    },
+    {
+      "configuredAMCs": [
+        "HSBC"
+      ],
+      "datedLinks": 79,
+      "pdfLinks": 8457,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources?Doc=fund-factsheets"
+    },
+    {
+      "configuredAMCs": [
+        "Axis"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.axismf.com/downloads"
+    },
+    {
+      "configuredAMCs": [
+        "Baroda BNP Paribas"
+      ],
+      "datedLinks": 1,
+      "pdfLinks": 11,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.barodabnpparibasmf.in/downloads/monthly-factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "Canara Robeco"
+      ],
+      "datedLinks": 0,
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
+      "url": "https://www.canararobeco.com/documents/forms-downloads/forms-information-documents/information-documents/factsheets/"
+    },
+    {
+      "configuredAMCs": [
+        "DSP"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 12,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.dspim.com/factsheets"
+    },
+    {
+      "configuredAMCs": [
+        "Edelweiss"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 19,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Edelweiss Factsheet - November 2026",
+          "url": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__November_2026_13112026161651.pdf"
+        }
+      ],
+      "url": "https://www.edelweissmf.com/downloads/factsheets"
+    },
+    {
+      "configuredAMCs": [
+        "Franklin Templeton"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.franklintempletonindia.com/downloads/fund-documents"
+    },
+    {
+      "configuredAMCs": [
+        "Groww"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 4,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [
+        {
+          "title": "GMF Factsheet Ratios.pdf",
+          "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Fact%20Sheet/Factsheet%20Disclosures/GMF%20Factsheet%20Ratios.pdf"
+        },
+        {
+          "title": "GMF Schemes Applicable risk factors.pdf",
+          "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Fact%20Sheet/Factsheet%20Disclosures/GMF%20Schemes%20Applicable%20risk%20factors.pdf"
+        }
+      ],
+      "url": "https://www.growwmf.in/downloads/fact-sheet"
+    },
+    {
+      "configuredAMCs": [
+        "HDFC"
+      ],
+      "datedLinks": 0,
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
+      "url": "https://www.hdfcfund.com/mutual-funds/factsheets"
+    },
+    {
+      "configuredAMCs": [
+        "Helios"
+      ],
+      "datedLinks": 35,
+      "pdfLinks": 457,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "October 31, 2025",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2025/11/Helios-Mutual-Fund-Factsheet_Oct25-Perf.pdf"
+        },
+        {
+          "title": "November 30, 2025",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2025/12/Helios-Mutual-Fund-Factsheet_Nov25-Perf.pdf"
+        },
+        {
+          "title": "December 31, 2025",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/01/Helios-Mutual-Fund-Factsheet_Dec25-Perf.pdf"
+        },
+        {
+          "title": "January 31, 2026",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/02/Performance_Helios-Factsheet_Jan26.pdf"
+        },
+        {
+          "title": "February 28, 2026",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/03/Perfromance_Helios-Factsheet-February-2026.pdf"
+        },
+        {
+          "title": "March 31, 2026",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/04/Perfromance_Helios-Factsheet-Mar26.pdf"
+        },
+        {
+          "title": "April 30, 2026",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/05/Performance-Helios-Factsheet_Apr-26.pdf"
+        },
+        {
+          "title": "May 31, 2026",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/06/Performance-Helios-Factsheet_May26-1.pdf"
+        },
+        {
+          "title": "June 30, 2026",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/07/Performance-Helios-Factsheet_Jun26.pdf"
+        },
+        {
+          "title": "July 31, 2026",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/08/performance-helios-factsheet-jul26.pdf"
+        },
+        {
+          "title": "August 31, 2026",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/09/performance-helios-mutual-fund-factsheet-aug26.pdf"
+        },
+        {
+          "title": "September 30, 2026",
+          "url": "https://www.heliosmf.in/wp-content/uploads/2026/10/performance-helios-mutual-fund-factsheet-sep26.pdf"
+        }
+      ],
+      "url": "https://www.heliosmf.in/downloads/"
+    },
+    {
+      "configuredAMCs": [
+        "Invesco"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.invescomutualfund.com/literature-and-form?tab=Factsheets"
+    },
+    {
+      "configuredAMCs": [
+        "ITI"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.itiamc.com/downloads"
+    },
+    {
+      "configuredAMCs": [
+        "Jio BlackRock"
+      ],
+      "datedLinks": 14,
+      "pdfLinks": 17,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Calculation and Methodology used in Factsheet",
+          "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/calculatio-mtk3p9u6-b87b54.pdf"
+        }
+      ],
+      "url": "https://www.jioblackrockamc.com/statutory-disclosure/fund-documents/factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "JM Financial"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.jmfinancialmf.com/downloads/Factsheet/Factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "Kotak"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.kotakmf.com/Information/forms-and-downloads"
+    },
+    {
+      "configuredAMCs": [
+        "LIC"
+      ],
+      "datedLinks": 8,
+      "pdfLinks": 31,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.licmf.com/downloads/factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "Mahindra Manulife"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.mahindramanulife.com/downloads#mandatory-disclosures"
+    },
+    {
+      "configuredAMCs": [
+        "Mirae Asset"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 17,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [
+        {
+          "title": "How to read a Factsheet?",
+          "url": "https://www.miraeassetmf.co.in/docs/default-source/fachsheet/mutual_fund_factsheet_how_to.pdf"
+        }
+      ],
+      "url": "https://www.miraeassetmf.co.in/downloads/factsheet"
+    },
+    {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/factsheet/2026/nov/Factsheet%20October%202026%20Active.pdf"
+    },
+    {
+      "configuredAMCs": [
+        "Motilal Oswal"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 21,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.motilaloswalmf.com/download/factsheets"
+    },
+    {
+      "configuredAMCs": [
+        "Old Bridge"
+      ],
+      "datedLinks": 26,
+      "pdfLinks": 37,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Download",
+          "url": "https://oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_11305a79bc.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_1667eaa6ab.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_2d258936b0.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_9e86cb1c2f.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_c89e4d53ae.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_f1a71a6cfc.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Sept_26_Factsheet_a930721e44.pdf"
+        }
+      ],
+      "url": "https://www.oldbridgemf.com/factsheet.html"
+    },
+    {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.pgimindia.com/api/v1/brochure/about-us/image/Factsheet-October2026.pdf"
+    },
+    {
+      "configuredAMCs": [
+        "PGIM"
+      ],
+      "datedLinks": 0,
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
+      "url": "https://www.pgimindiamf.com/forms-and-updates/fund-factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "Quantum"
+      ],
+      "datedLinks": 20,
+      "pdfLinks": 23,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.quantumamc.com/factsheets/combined/-1/0/0"
+    },
+    {
+      "configuredAMCs": [
+        "Samco"
+      ],
+      "datedLinks": 86,
+      "pdfLinks": 1254,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/FactsheetAugust2025_1756654934.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/July2024Factsheet_04_1722595917.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/June2024Factsheet_1719983821.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/MethodologyforFactsheet_1788179550.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/SamcoMF_Factsheet_May_1685628829.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/SamcoMutualFundFactsheetAugust2022_1662368994.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/SamcoMutualFundFactsheetDecember2024_1735742187.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/SamcoMutualFundFactsheetFeb2022_1646475996.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/SamcoMutualFundFactsheetJuly2022_1659529560.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/SamcoMutualFundFactsheetJune2022_1657029919.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/SamcoMutualFundFactsheetMay2024_1717414656.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://media.samcomf.com/scomamc/amc_documents/SamcoMutualFundFactsheetOctober2022_1667452917.pdf"
+        }
+      ],
+      "url": "https://www.samcomf.com/downloads"
+    },
+    {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf"
+    },
+    {
+      "configuredAMCs": [
+        "SBI"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 5,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.sbimf.com/factsheets"
+    },
+    {
+      "configuredAMCs": [
+        "Shriram"
+      ],
+      "datedLinks": 153,
+      "pdfLinks": 155,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Download",
+          "url": "https://cdn.shriramamc.in/uploads/fact-sheet/Fact-Sheet/2025-2026/SAMC-Factsheet-(Full)-Sept-2025.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://cdn.shriramamc.in/uploads/fact-sheet/Monthly-Fact-Sheet/2017-2018/Final-Factsheet-170118.pdf"
+        }
+      ],
+      "url": "https://www.shriramamc.in/factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "Sundaram"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 1,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.sundarammutual.com/Downloads"
+    },
+    {
+      "configuredAMCs": [
+        "Tata"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 5,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.tatamutualfund.com/information-documents"
+    },
+    {
+      "configuredAMCs": [
+        "Taurus"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 30,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.taurusmutualfund.com/factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "Trust"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.trustmf.com/downloads?activeTab=factsheets"
+    },
+    {
+      "configuredAMCs": [
+        "UTI"
+      ],
+      "datedLinks": 0,
+      "pdfLinks": 0,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.utimf.com/downloads/fact-sheet"
+    },
+    {
+      "configuredAMCs": [
+        "Zerodha"
+      ],
+      "datedLinks": 36,
+      "pdfLinks": 114,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.zerodhafundhouse.com/resources/fund-documents/"
+    }
+  ],
+  "unclassifiedAmfiCodes": 0
+}
