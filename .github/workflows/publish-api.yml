@@ -49,3 +49,32 @@ jobs:
           exit 1
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Smoke test deployed holdings API
+        env:
+          API_ROOT: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          python - <<'PY'
+          import json, os, time, urllib.request
+          root=os.environ["API_ROOT"].rstrip("/")+"/api/v1/holdings/"
+          for attempt in range(12):
+              try:
+                  def get(name):
+                      with urllib.request.urlopen(root+name+"?run="+os.environ["GITHUB_RUN_ID"], timeout=15) as r:
+                          return json.load(r)
+                  index=get("index.json")
+                  catalog=get("catalog.json")
+                  coverage=get("coverage.json")
+                  assert all(x["schema"]==1 for x in (index,catalog,coverage))
+                  codes={str(x["code"]) for x in catalog["rows"]}
+                  assert codes=={x["amfiCode"] for x in index["funds"]}
+                  assert len(codes)==coverage["availableCodes"]
+                  if codes:
+                      code=sorted(codes)[0]
+                      assert str(get(code+".json")["code"])==code
+                  print("Validated holdings API:",len(codes),"funds")
+                  break
+              except Exception as e:
+                  print("Attempt",attempt+1,str(e))
+                  if attempt==11: raise
+                  time.sleep(5)
+          PY
