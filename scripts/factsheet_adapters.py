@@ -105,7 +105,43 @@ class PPFASAdapter(GenericAdapter):
                 except ValueError:pass
         return [(name,hits.pop(),fields)]
 
+class HDFCAdapter(GenericAdapter):
+    name="hdfc"
+    def rows(self,page,names):
+        from datetime import datetime
+        lines=[x.strip() for x in page.splitlines() if x.strip()]
+        if not lines:return []
+        name=norm(re.split(r"\s{2,}",lines[0])[0])
+        if name not in names or not name.startswith("hdfc "):return []
+        if not any(re.match(r"FUND DETAILS\b",x,re.I) for x in lines[:15]):return []
+        hits=[]
+        fields={}
+        for i,line in enumerate(lines):
+            if re.match(r"#Benchmark Name\b",line,re.I) and i+1<len(lines):
+                v=re.split(r"\s{2,}",lines[i+1])[0]
+                if re.fullmatch(r"(?:Nifty|BSE)[ A-Za-z0-9&:./-]+\s*\(TRI\)",v,re.I):
+                    hits.append(re.sub(r"\s*\(TRI\)$"," TRI",v,flags=re.I))
+            if re.match(r"Date Of Inception / Allotment",line,re.I):
+                for x in lines[i+1:i+4]:
+                    m=re.match(r"([A-Za-z]+ \d{1,2}, \d{4})",x)
+                    if m:
+                        try:fields["inceptionDate"]=datetime.strptime(m[1],"%B %d, %Y").date().isoformat()
+                        except ValueError:pass
+                        break
+            if re.match(r"Assets Under Management",line,re.I):
+                for x in lines[i+1:i+5]:
+                    m=re.search(r"₹\s*([\d,]+\.\d+)\s*Cr\.",x)
+                    if m:
+                        key="averageAum" if x.startswith("Average for Month") else "aum"
+                        if key not in fields:fields[key]={"value":float(m[1].replace(",","")),"unit":"Cr"}
+        if len(set(hits))!=1:return []
+        if len(lines)>1 and lines[1].lower().startswith("an open ended"):
+            fields["schemeType"]=re.split(r"\s{2,}",lines[1])[0]
+        return [(name,hits[0],fields)]
+
 ADAPTERS={
+    "files.hdfcfund.com":HDFCAdapter(),
+    "www.hdfcfund.com":HDFCAdapter(),
     "amc.ppfas.com":PPFASAdapter(),
     "www.assetmanagement.hsbc.co.in":HSBCAdapter(),
     "www.motilaloswalmf.com":ProfileAdapter("motilal-oswal","motilal oswal"),
