@@ -5,6 +5,7 @@ on:
     paths:
       - scripts/extract_document.py
       - scripts/hsbc_sections.py
+      - scripts/extract_observations.py
       - scripts/test_extract_document.py
       - .github/workflows/hsbc-reference-parser.yml
 permissions:
@@ -31,6 +32,10 @@ jobs:
         run: |
           python scripts/hsbc_sections.py raw.json sections.json
           python -c 'import json; d=json.load(open("sections.json")); c=json.load(open("coverage.json")); c["sections"]=d["coverage"]; c["candidateNames"]=[s["name"] for s in d["sections"]]; json.dump(c,open("coverage.json","w"),indent=2); print(json.dumps(c,indent=2)); assert d["coverage"]["assignedPages"]+d["coverage"]["unassignedPages"]==d["coverage"]["totalPages"]'
+      - name: Index observations
+        run: |
+          python scripts/extract_observations.py raw.json sections.json observations.json
+          python -c 'import json; d=json.load(open("observations.json")); c=json.load(open("coverage.json")); c["observations"]=d["coverage"]; json.dump(c,open("coverage.json","w"),indent=2); assert len({o["id"] for o in d["observations"]})==len(d["observations"]); print(json.dumps(c,indent=2))'
       - uses: actions/upload-artifact@v4
         with:
           name: hsbc-reference-coverage
