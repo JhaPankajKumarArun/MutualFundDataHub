@@ -55,9 +55,15 @@ def main():
     amcs={}
     current_amc=None
     for line in nav.splitlines():
-        p=line.split(";")
-        if ";" not in line and re.search(r"\bMutual Fund\s*$",line.strip(),re.I):
-            current_amc=line.strip()
+        line=line.strip()
+        p=[part.strip() for part in line.split(";")]
+        if ";" not in line and line:
+            if re.search(r"^(?:open ended|close ended|interval fund)",line,re.I):
+                current_amc=None
+            elif re.search(r"\bMutual Fund(?:\s*\([^)]*\))?\s*$",line,re.I):
+                current_amc=line
+            else:
+                current_amc=None
         if len(p)>=6 and p[0].isdigit():
             if current_amc:amcs.setdefault(current_amc,set()).add(p[0])
             names.setdefault(scheme_name(p[3]),[]).append((p[0],[x for x in p[1:3] if x.startswith("INF")]))
