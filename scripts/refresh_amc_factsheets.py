@@ -71,6 +71,10 @@ def main():
     print("HSBC catalog names:",[n for n in names if n.startswith("hsbc ")],flush=True)
     prior=json.loads(ROOT.read_text()) if ROOT.exists() else {"schema":1,"schemes":{}}
     checkpoints=prior.setdefault("hsbcHistoricalDocuments",{})
+    # Remove legacy checkpoints accidentally keyed by metric name.
+    for legacy_key in list(checkpoints):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}\|https://.+",legacy_key):
+            del checkpoints[legacy_key]
     historical_budget=6
     pending_checkpoints={}
     initial_checkpoint_count=len(checkpoints)
@@ -97,8 +101,8 @@ def main():
                 if date>dt.date.today():continue
                 if historical:
                     if url!=SOURCES.get("HSBC"):continue
-                    key=date.isoformat()+"|"+u
-                    if key in checkpoints or historical_budget<=0:continue
+                    document_key=date.isoformat()+"|"+u
+                    if document_key in checkpoints or historical_budget<=0:continue
                     historical_budget-=1
                 print("Processing document:",date,u,flush=True)
                 doc={'url':u,'status':'downloading','historical':historical}
@@ -156,7 +160,7 @@ def main():
                                 found.setdefault(code,[]).append({"name":value,"isins":isins,"source":u,"verifiedAsOf":asof,"metrics":fields,"metricPages":{k:[{"source":u,"page":page_number}] for k in fields}})
                     doc.update(status="extracted" if codes else "no_matches",adapter=adapter.name,reportingMonth=asof,distinctSchemes=len(matched_names),candidateCodes=len(codes),fieldCodeCounts={k:len(v) for k,v in field_codes.items()})
                     if historical and codes and coverage:
-                        pending_checkpoints[key]=(doc,set(codes))
+                        pending_checkpoints[document_key]=(doc,set(codes))
                     if adapter.name=="hdfc":doc["rejectedProfiles"]=rejected_profiles
                     print("Matched pages:",matched_pages,"adapter:",adapter.name,"distinct schemes:",len(matched_names),"fields:",sorted(coverage),flush=True)
                 except (requests.RequestException, subprocess.SubprocessError, OSError, ValueError) as exc:
