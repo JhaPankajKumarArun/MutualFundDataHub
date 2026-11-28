@@ -408,6 +408,7 @@
         "aum": 6,
         "inceptionDate": 4
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
@@ -426,6 +427,7 @@
         "schemeType": 111,
         "stddev": 98
       },
+      "historical": false,
       "rejectedProfiles": [
         {
           "benchmarkEvidence": [],
@@ -1638,6 +1640,7 @@
         "modifiedDuration": 236,
         "stddev": 211
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-October-2026.pdf"
@@ -1651,6 +1654,7 @@
         "modifiedDuration": 44,
         "ytm": 44
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://quantmutual.com/Admin/Factsheet/quant_Factsheet_October_2026.pdf"
@@ -1676,6 +1680,7 @@
         "stddev": 82,
         "ytm": 117
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/f111d9ef-4a93-4e3e-9c50-e7ff6c83b330/the-asset-as-on-october-2026.pdf"
@@ -1683,6 +1688,7 @@
     {
       "adapter": "hsbc",
       "candidateCodes": 216,
+      "checkpointSaved": true,
       "distinctSchemes": 41,
       "fieldCodeCounts": {
         "aum": 141,
@@ -1701,6 +1707,8 @@
         "stddev": 82,
         "ytm": 127
       },
+      "historical": true,
+      "persistedMetricCodes": 216,
       "reportingMonth": "2026-09-30",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/ca9f21ff-717b-482c-bd54-3663d5e578c0/the-asset-factsheet-september-2026.pdf"
@@ -1708,6 +1716,7 @@
     {
       "adapter": "hsbc",
       "candidateCodes": 193,
+      "checkpointSaved": true,
       "distinctSchemes": 35,
       "fieldCodeCounts": {
         "aum": 34,
@@ -1723,6 +1732,8 @@
         "stddev": 82,
         "ytm": 114
       },
+      "historical": true,
+      "persistedMetricCodes": 193,
       "reportingMonth": "2026-08-31",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/877d5650-5ef4-4c3e-88d7-1cf5c7446f23/the-asset-august-2026.pdf"
@@ -1737,6 +1748,7 @@
         "sharpe": 70,
         "stddev": 66
       },
+      "historical": true,
       "reportingMonth": "2026-07-31",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/baebe6b0-a743-464f-a639-5069594ff653/the-asset-july-2026.pdf"
@@ -1751,6 +1763,7 @@
         "sharpe": 74,
         "stddev": 70
       },
+      "historical": true,
       "reportingMonth": "2026-06-30",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5b15dfe0-604c-4ff5-a161-8073a9bbaae7/the-asset-june-2026.pdf"
@@ -1764,6 +1777,7 @@
         "sharpe": 74,
         "stddev": 70
       },
+      "historical": true,
       "reportingMonth": "2026-05-31",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/bdbc1cbb-fe09-4ec2-8680-62857249a5ea/the-asset-may-2026.pdf"
@@ -1771,12 +1785,15 @@
     {
       "adapter": "hsbc",
       "candidateCodes": 120,
+      "checkpointSaved": true,
       "distinctSchemes": 25,
       "fieldCodeCounts": {
         "modifiedDuration": 62,
         "sharpe": 74,
         "stddev": 70
       },
+      "historical": true,
+      "persistedMetricCodes": 120,
       "reportingMonth": "2026-04-30",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/0ad32e13-42ac-49ca-8482-548c6cc735ac/the-asset-april-2026.pdf"
@@ -1789,6 +1806,7 @@
         "beta": 92,
         "stddev": 92
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.barodabnpparibasmf.in/assets/download_documents/Factsheet-October_2026_20826.pdf"
@@ -1798,6 +1816,7 @@
       "candidateCodes": 0,
       "distinctSchemes": 0,
       "fieldCodeCounts": {},
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "no_matches",
       "url": "https://www.heliosmf.in/wp-content/uploads/2026/11/helios-mutual-fund-factsheet-oct-26.pdf"
@@ -1811,6 +1830,7 @@
         "macaulayDuration": 4,
         "modifiedDuration": 4
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-mwsxmrd2-541a52.pdf"
@@ -1826,6 +1846,7 @@
         "stddev": 78,
         "ytm": 83
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/11/lic-mf-factsheet-31st-october-2026-294800677.pdf"
@@ -1848,6 +1869,7 @@
         "stddev": 28,
         "ytm": 38
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/factsheet/2026/nov/Factsheet%20October%202026%20Active.pdf"
@@ -1859,6 +1881,7 @@
       "fieldCodeCounts": {
         "beta": 4
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
@@ -1878,6 +1901,7 @@
         "stddev": 63,
         "ytm": 146
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.pgimindia.com/api/v1/brochure/about-us/image/Factsheet-October2026.pdf"
@@ -1893,12 +1917,14 @@
         "stddev": 20,
         "ytm": 16
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.quantumamc.com/FileCDN/FactSheet/85cf48e2-ce33-4b90-a887-b89ce36b45f4.pdf"
     },
     {
       "errorType": "HTTPError",
+      "historical": false,
       "status": "failed",
       "url": "https://www.samcomf.com/amc-document-download/Factsheet-October2026_1793705471.pdf"
     },
@@ -1910,6 +1936,7 @@
         "macaulayDuration": 6,
         "ytm": 9
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://media.samcomf.com/scomamc/amc_documents/Factsheet-October2026_1793705471.pdf"
@@ -1930,6 +1957,7 @@
         "schemeType": 264,
         "sharpe": 88
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf"
@@ -1944,6 +1972,7 @@
         "modifiedDuration": 19,
         "ytm": 23
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://cdn.shriramamc.in/uploads/fact-sheet/Fact-Sheet/2026-2027/Shriram-AMC-October-2026.pdf"
@@ -1955,6 +1984,7 @@
       "fieldCodeCounts": {
         "beta": 23
       },
+      "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
@@ -4806,6 +4836,8 @@
   ],
   "hsbcHistoricalAttempts": 6,
   "hsbcHistoricalCheckpointCount": 3,
+  "hsbcHistoricalNewCheckpoints": 0,
+  "hsbcHistoricalUncheckpointedAttempts": 3,
   "sources": [
     {
       "configuredAMCs": [
