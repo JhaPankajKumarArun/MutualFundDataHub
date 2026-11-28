@@ -2,12 +2,12 @@ name: Publish public fund API
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ['Refresh AMC fund intelligence']
+    workflows: ['Refresh AMC fund intelligence', 'Refresh public holdings']
     types: [completed]
     branches: [main]
   push:
     branches: [main]
-    paths: ['data/factsheets/**', 'scripts/build_api.py', '.github/workflows/publish-api.yml']
+    paths: ['data/factsheets/**', 'data/disclosures.json', 'scripts/build_api.py', '.github/workflows/publish-api.yml']
 permissions:
   contents: read
   actions: read
