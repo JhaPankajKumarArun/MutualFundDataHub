@@ -23,7 +23,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/build_api.py
-      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
