@@ -14,6 +14,8 @@ on:
       - 'scripts/factsheet_catalog.py'
       - 'scripts/factsheet_sources.py'
       - 'scripts/test_factsheet_metrics.py'
+      - 'scripts/factsheet_merge.py'
+      - 'scripts/test_factsheet_merge.py'
 permissions:
   contents: write
 concurrency:
@@ -32,7 +34,7 @@ jobs:
           python-version: '3.12'
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - run: pip install requests beautifulsoup4
-      - run: python -m unittest discover -s scripts -p test_factsheet_metrics.py
+      - run: python -m unittest discover -s scripts -p 'test_factsheet_*.py'
       - run: python scripts/refresh_amc_factsheets.py
       - run: python scripts/build_api.py
       - uses: actions/upload-artifact@v4
