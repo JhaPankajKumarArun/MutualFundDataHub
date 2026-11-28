@@ -13,7 +13,17 @@ class MergeTests(unittest.TestCase):
         self.assertEqual(r["metrics"],{"beta":2})
         self.assertEqual(r["conflictingMetrics"],["aum"])
     def test_benchmark_conflict(self):
-        self.assertIsNone(merge_candidates([self.row({}),self.row({},name="Other")]))
+        r=merge_candidates([self.row({"aum":1}),self.row({"beta":2},name="Other")])
+        self.assertIsNone(r["name"])
+        self.assertEqual(r["metrics"],{"aum":1,"beta":2})
+    def test_missing_benchmark(self):
+        r=merge_candidates([self.row({"aum":1},name=None)])
+        self.assertIsNone(r["name"])
+        self.assertEqual(r["metrics"],{"aum":1})
+    def test_complementary_benchmark(self):
+        r=merge_candidates([self.row({"aum":1},name=None),self.row({"beta":2})])
+        self.assertEqual(r["name"],"Nifty 50 TRI")
+        self.assertEqual(r["metrics"],{"aum":1,"beta":2})
     def test_no_cross_period(self):
         r=merge_candidates([self.row({"aum":1}),self.row({"beta":2},date="2026-09-30")])
         self.assertEqual(r["metrics"],{"aum":1})
