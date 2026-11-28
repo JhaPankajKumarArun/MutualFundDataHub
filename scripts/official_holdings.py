@@ -4,6 +4,7 @@ import requests
 from bs4 import BeautifulSoup
 
 SOURCES = {
+    "HSBC": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-services",
     "PPFAS": "https://amc.ppfas.com/downloads/portfolio-disclosure/",
 }
 
@@ -24,8 +25,12 @@ def discover(amc, session=None):
     return sorted(links)
 
 if __name__ == "__main__":
+    import argparse
     import json
-    links = discover("PPFAS")
-    print(json.dumps({"amc":"PPFAS","candidateCount":len(links),"links":links}, indent=2))
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--amc", choices=sorted(SOURCES), default="PPFAS")
+    args=parser.parse_args()
+    links = discover(args.amc)
+    print(json.dumps({"amc":args.amc,"candidateCount":len(links),"links":links}, indent=2))
     if not links:
         raise SystemExit("No official spreadsheet candidates found")
