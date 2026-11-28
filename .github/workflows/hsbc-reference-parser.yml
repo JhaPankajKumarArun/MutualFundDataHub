@@ -7,6 +7,7 @@ on:
       - scripts/hsbc_sections.py
       - scripts/extract_observations.py
       - scripts/normalize_observations.py
+      - scripts/map_amfi_identity.py
       - scripts/test_extract_document.py
       - .github/workflows/hsbc-reference-parser.yml
 permissions:
@@ -41,6 +42,11 @@ jobs:
         run: |
           python scripts/normalize_observations.py observations.json normalized.json
           python -c 'import json; d=json.load(open("normalized.json")); c=json.load(open("coverage.json")); c["normalization"]=d["coverage"]; assert d["coverage"]["total"]==c["observations"]["observations"]; json.dump(c,open("coverage.json","w"),indent=2); print(json.dumps(c,indent=2))'
+      - name: Map AMFI scheme families
+        run: |
+          curl --fail --location --proto '=https' --max-time 120 --retry 2 'https://www.amfiindia.com/spages/NAVAll.txt' -o nav.txt
+          python scripts/map_amfi_identity.py sections.json nav.txt identities.json
+          python -c 'import json; d=json.load(open("identities.json")); c=json.load(open("coverage.json")); c["identity"]=d["coverage"]; c["unmatchedNames"]=[r["schemeName"] for r in d["mappings"] if not r["variants"]]; json.dump(c,open("coverage.json","w"),indent=2); print(json.dumps(c,indent=2))'
       - uses: actions/upload-artifact@v4
         with:
           name: hsbc-reference-coverage
