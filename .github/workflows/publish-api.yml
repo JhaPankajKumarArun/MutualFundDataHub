@@ -1,6 +1,10 @@
 name: Publish public fund API
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Refresh AMC fund intelligence']
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths: ['data/factsheets/**', 'scripts/build_api.py', '.github/workflows/publish-api.yml']
@@ -13,12 +17,15 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
