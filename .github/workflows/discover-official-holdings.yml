@@ -1,0 +1,19 @@
+name: Discover official AMC holdings
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/official_holdings.py', '.github/workflows/discover-official-holdings.yml']
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python scripts/official_holdings.py
