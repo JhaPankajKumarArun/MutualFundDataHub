@@ -11,6 +11,7 @@ def build_catalog(prior, amcs):
             snapshots[date]={"source":record["source"],"benchmark":record["name"],
                 "metrics":validate_fields(record.get("metrics",{}),date),
                 "metricSources":record.get("metricSources",{}),
+                "metricPages":record.get("metricPages",{}),
                 "conflictingMetrics":record.get("conflictingMetrics",[])}
         schemes[code]={"amc":owners[code],"isins":row.get("isins",[]),
             "latestReportingDate":row["verifiedAsOf"],"snapshots":snapshots}
