@@ -95,6 +95,13 @@ def normalize(o):
     except InvalidOperation:
         result["normalizationIssues"].append("invalid_number")
         return result
+    # Explicit label units are evidence, not defaults inferred from the metric.
+    label_unit_match = re.search(r"[\(\[]\s*(%|years?)\s*[\)\]]\s*:?\s*$", (o.get("originalLabel") or "").casefold())
+    label_unit = label_unit_match.group(1) if label_unit_match else ""
+    if label_unit and unit and UNITS.get(label_unit) != UNITS.get(unit):
+        result["normalizationIssues"].append("conflicting_explicit_units")
+        return result
+    unit = unit or label_unit
     if unit and unit not in UNITS:
         result["normalizationIssues"].append("unknown_unit")
         return result
