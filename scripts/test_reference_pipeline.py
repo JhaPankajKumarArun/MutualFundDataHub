@@ -7,12 +7,17 @@ import pymupdf
 from extract_document import extract
 from hsbc_sections import index_document
 from extract_observations import index
-from normalize_observations import process
+from normalize_observations import process, canonical_label
 from map_amfi_identity import map_sections
 from audit_reference import audit
 from query_observations import build, query
 
 class PipelineTest(unittest.TestCase):
+    def test_metric_label_punctuation(self):
+        self.assertEqual(canonical_label('Standard Deviation (%):'), 'standard deviation')
+        self.assertEqual(canonical_label('YTM:'), 'yield to maturity')
+        self.assertEqual(canonical_label('Benchmark Beta:'), 'benchmark beta')
+
     def test_pipeline(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
