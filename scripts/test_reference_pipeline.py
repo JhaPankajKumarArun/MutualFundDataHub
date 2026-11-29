@@ -7,7 +7,7 @@ import pymupdf
 from extract_document import extract
 from hsbc_sections import index_document
 from extract_observations import index
-from normalize_observations import process, canonical_label
+from normalize_observations import process, canonical_label, normalize
 from map_amfi_identity import map_sections
 from audit_reference import audit
 from query_observations import build, query
@@ -17,6 +17,15 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual(canonical_label('Standard Deviation (%):'), 'standard deviation')
         self.assertEqual(canonical_label('YTM:'), 'yield to maturity')
         self.assertEqual(canonical_label('Benchmark Beta:'), 'benchmark beta')
+
+    def test_explicit_label_units(self):
+        base = dict(kind="value_candidate", originalLabel="Standard Deviation (%):",
+                    numericText="18.45", schemeCandidates=["HSBC Example Fund"])
+        self.assertEqual(normalize(base)["normalizedValue"], "18.45")
+        self.assertEqual(normalize(base)["normalizedUnit"], "%")
+        self.assertIsNone(normalize(dict(base, unitCandidate="bps"))["normalizedValue"])
+        self.assertIsNone(normalize(dict(base, originalLabel="Standard Deviation"))["normalizedValue"])
+        self.assertEqual(normalize(dict(base, originalLabel="Modified Duration (years)", unitCandidate="year"))["normalizedUnit"], "years")
 
     def test_pipeline(self):
         with tempfile.TemporaryDirectory() as tmp:
