@@ -1687,56 +1687,19 @@
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 216,
+      "candidateCodes": 120,
       "checkpointSaved": true,
-      "distinctSchemes": 41,
+      "distinctSchemes": 25,
       "fieldCodeCounts": {
-        "aum": 141,
-        "averageAum": 141,
-        "beta": 82,
-        "directBER": 135,
-        "equityTurnoverMultiple": 78,
-        "grossTurnoverMultiple": 83,
-        "inceptionDate": 141,
-        "macaulayDuration": 85,
-        "modifiedDuration": 81,
-        "publishedPerformance": 97,
-        "regularBER": 141,
-        "schemeType": 141,
-        "sharpe": 62,
-        "stddev": 82,
-        "ytm": 127
+        "modifiedDuration": 62,
+        "sharpe": 74,
+        "stddev": 70
       },
       "historical": true,
-      "persistedMetricCodes": 216,
-      "reportingMonth": "2026-09-30",
+      "persistedMetricCodes": 111,
+      "reportingMonth": "2026-03-31",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/ca9f21ff-717b-482c-bd54-3663d5e578c0/the-asset-factsheet-september-2026.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 193,
-      "checkpointSaved": true,
-      "distinctSchemes": 35,
-      "fieldCodeCounts": {
-        "aum": 34,
-        "averageAum": 34,
-        "beta": 82,
-        "directBER": 34,
-        "inceptionDate": 28,
-        "macaulayDuration": 26,
-        "modifiedDuration": 83,
-        "publishedPerformance": 22,
-        "regularBER": 34,
-        "schemeType": 34,
-        "stddev": 82,
-        "ytm": 114
-      },
-      "historical": true,
-      "persistedMetricCodes": 193,
-      "reportingMonth": "2026-08-31",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/877d5650-5ef4-4c3e-88d7-1cf5c7446f23/the-asset-august-2026.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/518c3cb5-2eb0-4e17-af78-fe20799ad084/the-asset-march-2026.pdf"
     },
     {
       "adapter": "hsbc",
@@ -1744,65 +1707,79 @@
       "checkpointSaved": true,
       "distinctSchemes": 24,
       "fieldCodeCounts": {
-        "largeCap": 4,
         "modifiedDuration": 62,
         "sharpe": 70,
         "stddev": 66
       },
       "historical": true,
+      "persistedMetricCodes": 107,
+      "reportingMonth": "2026-02-28",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/576d57f7-50a6-4faf-a822-53bb68387391/the-asset-february-2026.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 112,
+      "checkpointSaved": true,
+      "distinctSchemes": 23,
+      "fieldCodeCounts": {
+        "modifiedDuration": 62,
+        "sharpe": 66,
+        "stddev": 62
+      },
+      "historical": true,
+      "persistedMetricCodes": 103,
+      "reportingMonth": "2026-01-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/1b17eb3e-5390-4221-958a-88207f1faca4/the-asset-january-2026.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 112,
+      "checkpointSaved": true,
+      "distinctSchemes": 23,
+      "fieldCodeCounts": {
+        "modifiedDuration": 62,
+        "sharpe": 66,
+        "stddev": 62
+      },
+      "historical": true,
+      "persistedMetricCodes": 103,
+      "reportingMonth": "2025-12-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/147cb81f-5597-4038-b1ee-d68a49fbb81b/the-asset-december-2025.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 112,
+      "checkpointSaved": true,
+      "distinctSchemes": 23,
+      "fieldCodeCounts": {
+        "modifiedDuration": 62,
+        "sharpe": 66,
+        "stddev": 62
+      },
+      "historical": true,
       "persistedMetricCodes": 112,
-      "reportingMonth": "2026-07-31",
+      "reportingMonth": "2025-11-30",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/baebe6b0-a743-464f-a639-5069594ff653/the-asset-july-2026.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/b9d00d05-d568-4791-9a55-1b8754d1bb0e/the-asset-november-2025.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 120,
+      "candidateCodes": 116,
       "checkpointSaved": true,
-      "distinctSchemes": 25,
-      "fieldCodeCounts": {
-        "largeCap": 4,
-        "modifiedDuration": 62,
-        "sharpe": 74,
-        "stddev": 70
-      },
-      "historical": true,
-      "persistedMetricCodes": 120,
-      "reportingMonth": "2026-06-30",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5b15dfe0-604c-4ff5-a161-8073a9bbaae7/the-asset-june-2026.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 120,
-      "checkpointSaved": true,
-      "distinctSchemes": 25,
+      "distinctSchemes": 24,
       "fieldCodeCounts": {
         "modifiedDuration": 62,
-        "sharpe": 74,
-        "stddev": 70
+        "sharpe": 70,
+        "stddev": 66
       },
       "historical": true,
-      "persistedMetricCodes": 120,
-      "reportingMonth": "2026-05-31",
+      "persistedMetricCodes": 107,
+      "reportingMonth": "2025-10-31",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/bdbc1cbb-fe09-4ec2-8680-62857249a5ea/the-asset-may-2026.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 120,
-      "checkpointSaved": true,
-      "distinctSchemes": 25,
-      "fieldCodeCounts": {
-        "modifiedDuration": 62,
-        "sharpe": 74,
-        "stddev": 70
-      },
-      "historical": true,
-      "persistedMetricCodes": 120,
-      "reportingMonth": "2026-04-30",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/0ad32e13-42ac-49ca-8482-548c6cc735ac/the-asset-april-2026.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3ab1038e-f081-47fa-aee1-dd082c3267d5/the-asset-october-2025.pdf"
     },
     {
       "adapter": "generic",
@@ -1926,7 +1903,7 @@
       "historical": false,
       "reportingMonth": "2026-10-31",
       "status": "extracted",
-      "url": "https://www.quantumamc.com/FileCDN/FactSheet/85cf48e2-ce33-4b90-a887-b89ce36b45f4.pdf"
+      "url": "https://www.quantumamc.com/FileCDN/FactSheet/1a91801e-fe1e-41df-b11b-dbb6fe9e08ef.pdf"
     },
     {
       "errorType": "HTTPError",
@@ -4841,7 +4818,7 @@
     }
   ],
   "hsbcHistoricalAttempts": 6,
-  "hsbcHistoricalCheckpointCount": 6,
+  "hsbcHistoricalCheckpointCount": 12,
   "hsbcHistoricalNewCheckpoints": 6,
   "hsbcHistoricalUncheckpointedAttempts": 0,
   "sources": [
@@ -5071,9 +5048,14 @@
         "Edelweiss"
       ],
       "datedLinks": 0,
-      "errorType": "HTTPError",
-      "pdfLinks": 0,
-      "status": "failed",
+      "pdfLinks": 19,
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Edelweiss Factsheet - November 2026",
+          "url": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__November_2026_13112026161651.pdf"
+        }
+      ],
       "url": "https://www.edelweissmf.com/downloads/factsheets"
     },
     {
