@@ -38,7 +38,7 @@ ALIASES = {
     "sharpe": "sharpe ratio",
 }
 def canonical_label(value):
-    label = " ".join((value or "").casefold().split())
+    label = " ".join((value or "").casefold().split()).rstrip(":").strip()
     label = re.sub(r"\s*[\(\[]\s*(?:%|years?|annualised|annualized)\s*[\)\]]\s*$", "", label)
     return ALIASES.get(label, label)
 
