@@ -2,12 +2,12 @@ name: Publish public fund API
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ['Refresh AMC fund intelligence', 'Refresh public holdings']
+    workflows: ['Refresh AMC fund intelligence', 'Refresh public holdings', 'Daily NAV freshness']
     types: [completed]
     branches: [main]
   push:
     branches: [main]
-    paths: ['data/factsheets/**', 'data/disclosures.json', 'scripts/build_api.py', 'scripts/build_amc_registry.py', 'scripts/test_amc_registry.py', 'scripts/factsheet_sources.py', '.github/workflows/publish-api.yml']
+    paths: ['data/nav/**', 'data/factsheets/**', 'data/disclosures.json', 'scripts/build_api.py', 'scripts/build_amc_registry.py', 'scripts/test_amc_registry.py', 'scripts/factsheet_sources.py', '.github/workflows/publish-api.yml']
 permissions:
   contents: read
   actions: read
@@ -32,6 +32,12 @@ jobs:
           python-version: '3.12'
       - run: python scripts/test_amc_registry.py
       - run: python scripts/build_api.py
+      - name: Include official NAV API
+        run: |
+          if [ -f data/nav/latest.json ]; then
+            mkdir -p _site/api/nav
+            cp data/nav/latest.json data/nav/status.json _site/api/nav/
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
