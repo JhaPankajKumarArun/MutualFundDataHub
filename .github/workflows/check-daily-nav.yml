@@ -1,0 +1,31 @@
+name: Daily NAV freshness
+on:
+  schedule:
+    - cron: '30 18 * * *'
+  push:
+    paths:
+      - scripts/check_daily_nav.mjs
+      - .github/workflows/check-daily-nav.yml
+      - nav-worker/src/index.mjs
+permissions:
+  contents: read
+concurrency:
+  group: daily-nav-freshness
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate retry and freshness logic
+        run: node scripts/check_daily_nav.mjs --test
+      - name: Check official NAV freshness
+        if: github.event_name == 'schedule'
+        env:
+          AMFI_ACCESS_APPROVED: ${{ vars.AMFI_ACCESS_APPROVED }}
+          NAV_HOLIDAYS: ${{ vars.NAV_HOLIDAYS }}
+        run: node scripts/check_daily_nav.mjs
