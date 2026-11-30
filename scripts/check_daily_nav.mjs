@@ -1,6 +1,5 @@
 import {parseNav} from '../nav-worker/src/index.mjs';
 import assert from 'node:assert/strict';
-import {setTimeout as sleep} from 'node:timers/promises';
 export function expectedDate(now, holidays=[]){
  const d=new Date(now.getTime()+19800000);
  d.setUTCDate(d.getUTCDate()-1);
@@ -34,7 +33,7 @@ if(process.argv.includes('--test')){
  if(process.env.AMFI_ACCESS_APPROVED!=='true'){
  console.log('Live retrieval disabled pending authorization'); 
  }else{
- const maxAttempts=process.env.GITHUB_EVENT_NAME==='workflow_dispatch'?1:5;
+ const maxAttempts=1;
  for(let i=1;i<=maxAttempts;i++){
  try{
  const r=await fetch('https://portal.amfiindia.com/spages/NAVAll.txt',{redirect:'error',signal:AbortSignal.timeout(30000),cache:'no-store'});
@@ -45,7 +44,6 @@ if(process.argv.includes('--test')){
  if(status.ready)break;
  }catch(e){console.log('Attempt '+i+' failed: '+e.message);}
  if(i===maxAttempts){process.exitCode=1;break;}
- await sleep(900000);
  }
  }
 }
