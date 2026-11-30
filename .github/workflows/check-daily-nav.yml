@@ -1,5 +1,6 @@
 name: Daily NAV freshness
 on:
+  workflow_dispatch:
   schedule:
     - cron: '30 18 * * *'
   push:
@@ -24,7 +25,7 @@ jobs:
       - name: Validate retry and freshness logic
         run: node scripts/check_daily_nav.mjs --test
       - name: Check official NAV freshness
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           AMFI_ACCESS_APPROVED: ${{ vars.AMFI_ACCESS_APPROVED }}
           NAV_HOLIDAYS: ${{ vars.NAV_HOLIDAYS }}
