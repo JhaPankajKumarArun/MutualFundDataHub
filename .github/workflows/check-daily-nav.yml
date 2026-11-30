@@ -28,5 +28,6 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           AMFI_ACCESS_APPROVED: ${{ vars.AMFI_ACCESS_APPROVED }}
+          NAV_REQUIRED_CODES: ${{ vars.NAV_REQUIRED_CODES }}
           NAV_HOLIDAYS: ${{ vars.NAV_HOLIDAYS }}
         run: node scripts/check_daily_nav.mjs
