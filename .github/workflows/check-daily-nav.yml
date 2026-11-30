@@ -9,12 +9,13 @@ on:
       - .github/workflows/check-daily-nav.yml
       - nav-worker/src/index.mjs
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: daily-nav-freshness
   cancel-in-progress: false
 jobs:
   check:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -31,3 +32,14 @@ jobs:
           NAV_REQUIRED_CODES: ${{ vars.NAV_REQUIRED_CODES }}
           NAV_HOLIDAYS: ${{ vars.NAV_HOLIDAYS }}
         run: node scripts/check_daily_nav.mjs
+      - name: Persist NAV snapshot
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          if [ ! -f data/nav/latest.json ]; then exit 0; fi
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/nav/latest.json data/nav/status.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh official NAV snapshot"
+          git pull --rebase origin main
+          git push origin HEAD:main
