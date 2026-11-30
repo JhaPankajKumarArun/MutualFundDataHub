@@ -27,7 +27,8 @@ if(process.argv.includes('--test')){
  if(process.env.AMFI_ACCESS_APPROVED!=='true'){
  console.log('Live retrieval disabled pending authorization'); 
  }else{
- for(let i=1;i<=5;i++){
+ const maxAttempts=process.env.GITHUB_EVENT_NAME==='workflow_dispatch'?1:5;
+ for(let i=1;i<=maxAttempts;i++){
  try{
  const r=await fetch('https://portal.amfiindia.com/spages/NAVAll.txt',{redirect:'error',signal:AbortSignal.timeout(30000),cache:'no-store'});
  if(!r.ok)throw Error('HTTP '+r.status);
@@ -35,7 +36,7 @@ if(process.argv.includes('--test')){
  console.log(JSON.stringify({attempt:i,target,...status}));
  if(status.ready)break;
  }catch(e){console.log('Attempt '+i+' failed: '+e.message);}
- if(i===5){process.exitCode=1;break;}
+ if(i===maxAttempts){process.exitCode=1;break;}
  await sleep(900000);
  }
  }
