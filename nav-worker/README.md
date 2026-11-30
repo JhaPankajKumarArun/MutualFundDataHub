@@ -1,0 +1,3 @@
+# Private NAV worker
+
+Deploy from this directory with `npx wrangler deploy` after authenticating with `npx wrangler login`. Set a strong private secret with `npx wrangler secret put NAV_TOKEN`. Do not commit the token. Enable AMFI_ACCESS_APPROVED only after verifying permission for this server-side use. GET /nav/latest requires Authorization: Bearer TOKEN. Returns the complete feed, never accepts portfolio details. CORS is not authentication. No public redistribution is enabled by default. In-memory cache lasts five minutes per isolate. Upstream failures return 502 rather than stale data. Test using `curl -H 'Authorization: Bearer TOKEN' https://YOUR-WORKER.workers.dev/nav/latest` after authorization.
