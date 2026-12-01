@@ -1,0 +1,35 @@
+name: Refresh public benchmark TRI
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 13 * * 1-6'
+permissions:
+  contents: write
+concurrency:
+  group: public-benchmark-tri
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && vars.TRI_ACCESS_APPROVED == 'true' && (github.event_name == 'workflow_dispatch' || vars.BENCHMARK_REDISTRIBUTION_ALLOWED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Retrieve and validate official series
+        id: retrieve
+        env:
+          TRI_REDISTRIBUTION_ALLOWED: ${{ vars.BENCHMARK_REDISTRIBUTION_ALLOWED }}
+        run: python3 -u scripts/refresh_benchmark_tri.py
+      - name: Publish validated public data
+        if: success() && vars.BENCHMARK_REDISTRIBUTION_ALLOWED == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/benchmarks/
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh official public benchmark TRI"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
