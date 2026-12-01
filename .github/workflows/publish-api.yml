@@ -2,12 +2,12 @@ name: Publish public fund API
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ['Refresh AMC fund intelligence', 'Refresh public holdings', 'Daily NAV freshness']
+    workflows: ['Refresh AMC fund intelligence', 'Refresh public holdings', 'Daily NAV freshness', 'Refresh latest benchmark TRI', 'Refresh historical benchmark TRI']
     types: [completed]
     branches: [main]
   push:
     branches: [main]
-    paths: ['data/nav/**', 'data/factsheets/**', 'data/disclosures.json', 'scripts/build_api.py', 'scripts/build_amc_registry.py', 'scripts/test_amc_registry.py', 'scripts/factsheet_sources.py', '.github/workflows/publish-api.yml']
+    paths: ['data/benchmarks/**', 'scripts/publish_tri_api.py', 'data/nav/**', 'data/factsheets/**', 'data/disclosures.json', 'scripts/build_api.py', 'scripts/build_amc_registry.py', 'scripts/test_amc_registry.py', 'scripts/factsheet_sources.py', '.github/workflows/publish-api.yml']
 permissions:
   contents: read
   actions: read
@@ -38,6 +38,10 @@ jobs:
             mkdir -p _site/api/nav
             cp data/nav/latest.json data/nav/status.json _site/api/nav/
           fi
+      - name: Include licensed benchmark TRI API
+        env:
+          TRI_REDISTRIBUTION_ALLOWED: ${{ vars.BENCHMARK_REDISTRIBUTION_ALLOWED }}
+        run: python scripts/publish_tri_api.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
