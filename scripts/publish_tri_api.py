@@ -47,5 +47,15 @@ if allowed:
         write(id+".json",dict(obj,schema=1))
         status["historical"].append(id)
 write("status.json",status)
+if allowed and not status["available"] and status["historical"]:
+    names={"nifty50":"NIFTY 50","nifty500":"NIFTY 500","midcap150":"NIFTY MIDCAP 150","smallcap250":"NIFTY SMALLCAP 250"}
+    rows=[]
+    for id in status["historical"]:
+        obj=json.loads((dest/(id+".json")).read_text())
+        day,value=obj["rows"][-1]
+        rows.append({"id":id,"name":names[id],"date":day,"tri":value,"status":"validated"})
+    write("latest.json",{"schema":1,"source":source,"series":"TRI","indices":rows,"available":True,"snapshotSource":"historical_fallback"})
+    status.update(available=True,reason=None,snapshotSource="historical_fallback")
+    write("status.json",status)
 if not status["available"]:
     write("latest.json",{"schema":1,"source":source,"series":"TRI","indices":[],"available":False,"reason":status["reason"]})
