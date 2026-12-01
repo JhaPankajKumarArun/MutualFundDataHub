@@ -1,8 +1,6 @@
-name: Refresh public benchmark TRI
+name: Refresh historical benchmark TRI
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '30 13 * * 1-6'
 permissions:
   contents: write
 concurrency:
