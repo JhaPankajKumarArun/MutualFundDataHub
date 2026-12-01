@@ -2,7 +2,10 @@ name: Daily NAV freshness
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 19 * * *'
+    # 00:30 and 04:30 IST Monday–Saturday (previous UTC day).
+    - cron: '0 19,23 * * 0-5'
+    # 08:30, 12:30, 16:30 and 20:30 IST Monday–Saturday.
+    - cron: '0 3,7,11,15 * * 1-6'
   push:
     paths:
       - scripts/check_daily_nav.mjs
