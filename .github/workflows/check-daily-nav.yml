@@ -3,9 +3,12 @@ on:
   workflow_dispatch:
   schedule:
     # 00:30 and 04:30 IST Monday–Saturday (previous UTC day).
-    - cron: '0 19,23 * * 0-5'
+    - cron: '7 19,23 * * 0-5'
     # 08:30, 12:30, 16:30 and 20:30 IST Monday–Saturday.
-    - cron: '0 3,7,11,15 * * 1-6'
+    - cron: '7 3,7,11,15 * * 1-6'
+    # Recovery checks every hour, Monday–Saturday IST.
+    - cron: '37 19-23 * * 0-5'
+    - cron: '37 0-18 * * 1-6'
   push:
     paths:
       - scripts/check_daily_nav.mjs
@@ -20,7 +23,7 @@ jobs:
   check:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,15 +31,29 @@ jobs:
           node-version: '22'
       - name: Validate retry and freshness logic
         run: node scripts/check_daily_nav.mjs --test
+      - name: Check recovery eligibility
+        id: due
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          node --input-type=module -e 'import fs from "node:fs"; let due=true; if(process.env.EVENT==="schedule" && process.env.CRON.startsWith("37 ")) { try { const t=Date.parse(JSON.parse(fs.readFileSync("data/nav/status.json","utf8")).fetchedAt); due=!Number.isFinite(t)||Date.now()-t>=4*3600000; } catch {} } fs.appendFileSync(process.env.GITHUB_OUTPUT,`due=${due}\n`); console.log(`NAV retrieval due: ${due}`);'
       - name: Check official NAV freshness
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        id: retrieval
+        if: steps.due.outputs.due == 'true' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         env:
           AMFI_ACCESS_APPROVED: ${{ vars.AMFI_ACCESS_APPROVED }}
           NAV_REQUIRED_CODES: ${{ vars.NAV_REQUIRED_CODES }}
           NAV_HOLIDAYS: ${{ vars.NAV_HOLIDAYS }}
         run: node scripts/check_daily_nav.mjs
+      - name: Record execution diagnostics
+        if: always()
+        run: |
+          echo "### NAV refresh" >> "$GITHUB_STEP_SUMMARY"
+          echo "Event: ${{ github.event_name }}; schedule: ${{ github.event.schedule }}; retrieval: ${{ steps.retrieval.outcome }}" >> "$GITHUB_STEP_SUMMARY"
+          date -u >> "$GITHUB_STEP_SUMMARY"
       - name: Persist NAV snapshot
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: steps.due.outputs.due == 'true' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         run: |
           if [ ! -f data/nav/latest.json ]; then exit 0; fi
           git config user.name github-actions[bot]
