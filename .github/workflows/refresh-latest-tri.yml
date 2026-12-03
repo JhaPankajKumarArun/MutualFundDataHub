@@ -2,8 +2,8 @@ name: Refresh latest benchmark TRI
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 19,23 * * 0-5'
-    - cron: '0 3,7,11,15 * * 1-6'
+    - cron: '17 19,23 * * 0-5'
+    - cron: '17 3,7,11,15 * * 1-6'
 permissions:
   contents: write
 concurrency:
