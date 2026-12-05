@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 2183,
+  "acceptedCodes": 2176,
   "amcCount": 56,
   "amcUniverse": [
     {
@@ -305,7 +305,7 @@
     },
     {
       "amfiCodes": 31,
-      "candidateCodes": 11,
+      "candidateCodes": 0,
       "catalogCodes": 11,
       "codesWithMetrics": 11,
       "name": "Samco Mutual Fund"
@@ -319,9 +319,9 @@
     },
     {
       "amfiCodes": 277,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 4,
+      "catalogCodes": 4,
+      "codesWithMetrics": 4,
       "name": "Sundaram Mutual Fund"
     },
     {
@@ -397,8 +397,8 @@
   ],
   "amfiCatalogStatus": "live",
   "amfiCodes": 14492,
-  "candidateCodes": 2183,
-  "catalogCodes": 2225,
+  "candidateCodes": 2176,
+  "catalogCodes": 2229,
   "documents": [
     {
       "adapter": "ppfas",
@@ -1687,20 +1687,20 @@
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 92,
+      "candidateCodes": 88,
       "checkpointSaved": true,
-      "distinctSchemes": 19,
+      "distinctSchemes": 18,
       "fieldCodeCounts": {
         "macaulayDuration": 28,
-        "modifiedDuration": 46,
+        "modifiedDuration": 42,
         "sharpe": 46,
         "stddev": 42
       },
       "historical": true,
-      "persistedMetricCodes": 92,
-      "reportingMonth": "2024-02-29",
+      "persistedMetricCodes": 88,
+      "reportingMonth": "2023-08-31",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/742481ff-0719-4f88-aa48-176e09abc899/the-asset-february-2024.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5c7546a-e48a-4953-a75f-f4234fbecaeb/the-asset-august-2023.pdf"
     },
     {
       "adapter": "hsbc",
@@ -1715,77 +1715,77 @@
       },
       "historical": true,
       "persistedMetricCodes": 88,
-      "reportingMonth": "2024-01-31",
+      "reportingMonth": "2023-07-31",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d0827a8a-de84-40d7-a960-01ba7f7e84d4/the-asset-january-2024.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/86727a42-bcc0-4113-9a85-f747200a32be/the-asset-july-2023.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 88,
+      "candidateCodes": 80,
       "checkpointSaved": true,
-      "distinctSchemes": 18,
+      "distinctSchemes": 16,
       "fieldCodeCounts": {
         "macaulayDuration": 28,
         "modifiedDuration": 42,
-        "sharpe": 46,
-        "stddev": 42
+        "sharpe": 38,
+        "stddev": 34
       },
       "historical": true,
-      "persistedMetricCodes": 88,
-      "reportingMonth": "2023-12-31",
+      "persistedMetricCodes": 80,
+      "reportingMonth": "2023-06-30",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e65bd4c5-4cce-412c-93d5-4b8c8f4f0532/the-asset-december-2023.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8e9fb5c5-4e1e-4e4a-838e-38da2f754635/the-asset-june-2023.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 92,
+      "candidateCodes": 80,
       "checkpointSaved": true,
-      "distinctSchemes": 19,
+      "distinctSchemes": 16,
       "fieldCodeCounts": {
         "macaulayDuration": 28,
         "modifiedDuration": 42,
-        "sharpe": 50,
-        "stddev": 46
+        "sharpe": 38,
+        "stddev": 34
       },
       "historical": true,
-      "persistedMetricCodes": 92,
-      "reportingMonth": "2023-11-30",
+      "persistedMetricCodes": 80,
+      "reportingMonth": "2023-05-31",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/b612b70f-606e-4a30-b45a-b4bbcde8a334/the-asset-november-2023.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/eb038509-8374-4d85-b2f1-d1c2728aa060/the-asset-may-2023.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 92,
+      "candidateCodes": 80,
       "checkpointSaved": true,
-      "distinctSchemes": 19,
+      "distinctSchemes": 16,
       "fieldCodeCounts": {
         "macaulayDuration": 28,
         "modifiedDuration": 42,
-        "sharpe": 50,
-        "stddev": 46
+        "sharpe": 38,
+        "stddev": 34
       },
       "historical": true,
-      "persistedMetricCodes": 92,
-      "reportingMonth": "2023-10-31",
+      "persistedMetricCodes": 80,
+      "reportingMonth": "2023-04-30",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/01d5b584-e712-4f74-9c88-c1b13b65b403/the-asset-october-2023.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/120eff73-6d17-43ce-a4c0-2d90c38d67c8/the-asset-factsheet-apr-2023.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 84,
+      "candidateCodes": 80,
       "checkpointSaved": true,
-      "distinctSchemes": 17,
+      "distinctSchemes": 16,
       "fieldCodeCounts": {
         "macaulayDuration": 28,
         "modifiedDuration": 42,
-        "sharpe": 42,
-        "stddev": 38
+        "sharpe": 38,
+        "stddev": 34
       },
       "historical": true,
-      "persistedMetricCodes": 84,
-      "reportingMonth": "2023-09-30",
+      "persistedMetricCodes": 80,
+      "reportingMonth": "2023-03-31",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/01572943-7032-446e-a781-2cfaf3eb15d8/the-asset-september-2023.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e5e11b7e-f14c-4743-a40a-9f8da16115b6/the-asset-factsheet-mar-2023.pdf"
     },
     {
       "adapter": "generic",
@@ -1934,16 +1934,9 @@
       "url": "https://www.samcomf.com/amc-document-download/Factsheet-November2026_1796301847.pdf"
     },
     {
-      "adapter": "generic",
-      "candidateCodes": 11,
-      "distinctSchemes": 4,
-      "fieldCodeCounts": {
-        "macaulayDuration": 8,
-        "ytm": 11
-      },
+      "errorType": "HTTPError",
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "failed",
       "url": "https://media.samcomf.com/scomamc/amc_documents/Factsheet-November2026_1796301847.pdf"
     },
     {
@@ -4857,7 +4850,7 @@
     }
   ],
   "hsbcHistoricalAttempts": 6,
-  "hsbcHistoricalCheckpointCount": 36,
+  "hsbcHistoricalCheckpointCount": 42,
   "hsbcHistoricalNewCheckpoints": 6,
   "hsbcHistoricalUncheckpointedAttempts": 0,
   "sources": [
@@ -5136,7 +5129,7 @@
         "Helios"
       ],
       "datedLinks": 32,
-      "pdfLinks": 457,
+      "pdfLinks": 458,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -5518,7 +5511,7 @@
         "UTI"
       ],
       "datedLinks": 0,
-      "pdfLinks": 0,
+      "pdfLinks": 1,
       "status": "no_dated_pdf",
       "unrecognizedDateSamples": [],
       "url": "https://www.utimf.com/downloads/fact-sheet"
