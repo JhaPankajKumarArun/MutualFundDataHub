@@ -1687,105 +1687,104 @@
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 88,
+      "candidateCodes": 76,
       "checkpointSaved": true,
-      "distinctSchemes": 18,
+      "distinctSchemes": 15,
       "fieldCodeCounts": {
         "macaulayDuration": 28,
-        "modifiedDuration": 42,
-        "sharpe": 46,
-        "stddev": 42
-      },
-      "historical": true,
-      "persistedMetricCodes": 88,
-      "reportingMonth": "2023-08-31",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5c7546a-e48a-4953-a75f-f4234fbecaeb/the-asset-august-2023.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 88,
-      "checkpointSaved": true,
-      "distinctSchemes": 18,
-      "fieldCodeCounts": {
-        "macaulayDuration": 28,
-        "modifiedDuration": 42,
-        "sharpe": 46,
-        "stddev": 42
-      },
-      "historical": true,
-      "persistedMetricCodes": 88,
-      "reportingMonth": "2023-07-31",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/86727a42-bcc0-4113-9a85-f747200a32be/the-asset-july-2023.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 80,
-      "checkpointSaved": true,
-      "distinctSchemes": 16,
-      "fieldCodeCounts": {
-        "macaulayDuration": 28,
-        "modifiedDuration": 42,
+        "modifiedDuration": 38,
         "sharpe": 38,
         "stddev": 34
       },
       "historical": true,
-      "persistedMetricCodes": 80,
-      "reportingMonth": "2023-06-30",
+      "persistedMetricCodes": 76,
+      "reportingMonth": "2023-02-28",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8e9fb5c5-4e1e-4e4a-838e-38da2f754635/the-asset-june-2023.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/72105e42-e628-44b2-9731-646188052090/the-asset-factsheet-feb-2023.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 80,
+      "candidateCodes": 67,
       "checkpointSaved": true,
-      "distinctSchemes": 16,
+      "distinctSchemes": 14,
       "fieldCodeCounts": {
-        "macaulayDuration": 28,
-        "modifiedDuration": 42,
-        "sharpe": 38,
-        "stddev": 34
+        "macaulayDuration": 15,
+        "modifiedDuration": 25,
+        "sharpe": 42,
+        "stddev": 38
       },
       "historical": true,
-      "persistedMetricCodes": 80,
-      "reportingMonth": "2023-05-31",
+      "persistedMetricCodes": 67,
+      "reportingMonth": "2023-01-31",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/eb038509-8374-4d85-b2f1-d1c2728aa060/the-asset-may-2023.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/bbd096ed-c5fa-42fc-97f9-95a90af4bed1/the-asset-factsheet-jan-2023.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 80,
+      "candidateCodes": 116,
       "checkpointSaved": true,
-      "distinctSchemes": 16,
+      "distinctSchemes": 20,
       "fieldCodeCounts": {
         "macaulayDuration": 28,
-        "modifiedDuration": 42,
+        "midCap": 4,
+        "modifiedDuration": 38,
         "sharpe": 38,
-        "stddev": 34
+        "smallCap": 4,
+        "stddev": 34,
+        "ytm": 70
       },
       "historical": true,
-      "persistedMetricCodes": 80,
-      "reportingMonth": "2023-04-30",
+      "persistedMetricCodes": 112,
+      "reportingMonth": "2022-12-31",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/120eff73-6d17-43ce-a4c0-2d90c38d67c8/the-asset-factsheet-apr-2023.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/2abcc69b-f2db-4ff3-8a36-c808e676fbba/the-asset-factsheet-dec-2022.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 80,
+      "candidateCodes": 116,
       "checkpointSaved": true,
-      "distinctSchemes": 16,
+      "distinctSchemes": 20,
       "fieldCodeCounts": {
-        "macaulayDuration": 28,
-        "modifiedDuration": 42,
         "sharpe": 38,
-        "stddev": 34
+        "smallCap": 4,
+        "stddev": 34,
+        "ytm": 70
       },
       "historical": true,
-      "persistedMetricCodes": 80,
-      "reportingMonth": "2023-03-31",
+      "persistedMetricCodes": 112,
+      "reportingMonth": "2022-11-30",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e5e11b7e-f14c-4743-a40a-9f8da16115b6/the-asset-factsheet-mar-2023.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/609f0404-8643-421f-a289-817be46cff85/the-asset-factsheet-nov-2022.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 12,
+      "checkpointSaved": true,
+      "distinctSchemes": 3,
+      "fieldCodeCounts": {
+        "sharpe": 12,
+        "stddev": 8
+      },
+      "historical": true,
+      "persistedMetricCodes": 12,
+      "reportingMonth": "2022-10-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/34dd5a16-9d47-4c69-b63e-a475edf544b0/the-asset-factsheet-oct-2022.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 12,
+      "checkpointSaved": true,
+      "distinctSchemes": 3,
+      "fieldCodeCounts": {
+        "sharpe": 12,
+        "stddev": 8
+      },
+      "historical": true,
+      "persistedMetricCodes": 12,
+      "reportingMonth": "2022-09-30",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/23f7c6a8-b30c-419f-990f-7e0281ebf6fc/the-asset-factsheet-sep-2022.pdf"
     },
     {
       "adapter": "generic",
@@ -4850,7 +4849,7 @@
     }
   ],
   "hsbcHistoricalAttempts": 6,
-  "hsbcHistoricalCheckpointCount": 42,
+  "hsbcHistoricalCheckpointCount": 48,
   "hsbcHistoricalNewCheckpoints": 6,
   "hsbcHistoricalUncheckpointedAttempts": 0,
   "sources": [
