@@ -144,16 +144,16 @@
     },
     {
       "amfiCodes": 282,
-      "candidateCodes": 220,
+      "candidateCodes": 216,
       "catalogCodes": 220,
       "codesWithMetrics": 220,
       "name": "HSBC Mutual Fund"
     },
     {
       "amfiCodes": 34,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 4,
+      "catalogCodes": 4,
+      "codesWithMetrics": 4,
       "name": "Helios Mutual Fund"
     },
     {
@@ -178,7 +178,7 @@
       "name": "ITI Mutual Fund"
     },
     {
-      "amfiCodes": 254,
+      "amfiCodes": 259,
       "candidateCodes": 0,
       "catalogCodes": 0,
       "codesWithMetrics": 0,
@@ -396,9 +396,9 @@
     }
   ],
   "amfiCatalogStatus": "live",
-  "amfiCodes": 14492,
+  "amfiCodes": 14497,
   "candidateCodes": 2181,
-  "catalogCodes": 2231,
+  "catalogCodes": 2235,
   "documents": [
     {
       "adapter": "ppfas",
@@ -1661,22 +1661,22 @@
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 220,
-      "distinctSchemes": 42,
+      "candidateCodes": 216,
+      "distinctSchemes": 41,
       "fieldCodeCounts": {
-        "aum": 198,
-        "averageAum": 198,
+        "aum": 154,
+        "averageAum": 154,
         "beta": 82,
-        "directBER": 200,
-        "equityTurnoverMultiple": 90,
-        "grossTurnoverMultiple": 98,
-        "inceptionDate": 175,
+        "directBER": 156,
+        "equityTurnoverMultiple": 46,
+        "grossTurnoverMultiple": 54,
+        "inceptionDate": 139,
         "macaulayDuration": 89,
         "modifiedDuration": 89,
-        "publishedPerformance": 123,
-        "regularBER": 216,
-        "schemeType": 216,
-        "sharpe": 78,
+        "publishedPerformance": 83,
+        "regularBER": 172,
+        "schemeType": 172,
+        "sharpe": 38,
         "stddev": 82,
         "ytm": 117
       },
@@ -1684,89 +1684,6 @@
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/f111d9ef-4a93-4e3e-9c50-e7ff6c83b330/the-asset-as-on-october-2026.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 21,
-      "checkpointSaved": true,
-      "distinctSchemes": 4,
-      "fieldCodeCounts": {
-        "macaulayDuration": 9,
-        "modifiedDuration": 9,
-        "sharpe": 12,
-        "stddev": 8
-      },
-      "historical": true,
-      "persistedMetricCodes": 21,
-      "reportingMonth": "2022-08-31",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/6a43b1fd-6554-4b7a-bd53-866c5b0b9953/the-asset-factsheet-aug-2022.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 25,
-      "checkpointSaved": true,
-      "distinctSchemes": 5,
-      "fieldCodeCounts": {
-        "macaulayDuration": 9,
-        "modifiedDuration": 13,
-        "sharpe": 12,
-        "stddev": 8
-      },
-      "historical": true,
-      "persistedMetricCodes": 25,
-      "reportingMonth": "2022-07-31",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/cf32f025-134b-4b4d-a34f-8fddd22ec54e/the-asset-factsheet-july-2022.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 25,
-      "checkpointSaved": true,
-      "distinctSchemes": 5,
-      "fieldCodeCounts": {
-        "macaulayDuration": 9,
-        "modifiedDuration": 13,
-        "sharpe": 12,
-        "stddev": 8
-      },
-      "historical": true,
-      "persistedMetricCodes": 25,
-      "reportingMonth": "2022-06-30",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/04847be4-990e-4767-b523-c36f1a9b6096/the-asset-factsheet-june-2022.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 12,
-      "checkpointSaved": true,
-      "distinctSchemes": 3,
-      "fieldCodeCounts": {
-        "sharpe": 12,
-        "stddev": 8
-      },
-      "historical": true,
-      "persistedMetricCodes": 12,
-      "reportingMonth": "2022-05-31",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/464d3a31-559f-4467-b226-638910817b08/the-asset-factsheet-may-22.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 21,
-      "checkpointSaved": true,
-      "distinctSchemes": 4,
-      "fieldCodeCounts": {
-        "macaulayDuration": 9,
-        "modifiedDuration": 9,
-        "sharpe": 12,
-        "stddev": 8
-      },
-      "historical": true,
-      "persistedMetricCodes": 21,
-      "reportingMonth": "2022-04-30",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/12251e27-e792-488a-8af7-2d1d3bf117fc/the-asset-factsheet-april-2022.pdf"
     },
     {
       "adapter": "hsbc",
@@ -1779,9 +1696,84 @@
       },
       "historical": true,
       "persistedMetricCodes": 8,
-      "reportingMonth": "2022-03-31",
+      "reportingMonth": "2022-02-28",
       "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/990f60d3-b707-4f66-b83a-6d89416b1aca/the-asset-factsheet-march-2022.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a7d050e4-3d63-43ab-8447-aa4a5bf307a5/the-asset-factsheet-february-2022.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 12,
+      "checkpointSaved": true,
+      "distinctSchemes": 3,
+      "fieldCodeCounts": {
+        "sharpe": 12,
+        "stddev": 8
+      },
+      "historical": true,
+      "persistedMetricCodes": 12,
+      "reportingMonth": "2022-01-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/0f6e3574-8120-489d-b7d6-2e7be64d5053/the-asset-jan-2022.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 12,
+      "checkpointSaved": true,
+      "distinctSchemes": 3,
+      "fieldCodeCounts": {
+        "sharpe": 12,
+        "stddev": 8
+      },
+      "historical": true,
+      "persistedMetricCodes": 12,
+      "reportingMonth": "2021-12-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c32d7e40-2024-4b5c-b240-dee994e2a42a/the-asset-factsheet-dec-2021.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 12,
+      "checkpointSaved": true,
+      "distinctSchemes": 3,
+      "fieldCodeCounts": {
+        "sharpe": 12,
+        "stddev": 8
+      },
+      "historical": true,
+      "persistedMetricCodes": 12,
+      "reportingMonth": "2021-11-30",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/9b58d91f-7cf9-4e2c-8252-e4c0c51d6374/the-asset-factsheet-nov-2021.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 12,
+      "checkpointSaved": true,
+      "distinctSchemes": 3,
+      "fieldCodeCounts": {
+        "sharpe": 12,
+        "stddev": 8
+      },
+      "historical": true,
+      "persistedMetricCodes": 12,
+      "reportingMonth": "2021-10-31",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/621406a0-acd2-42b2-9c2a-14adf1db96aa/the-asset-factsheet-oct-2021.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 12,
+      "checkpointSaved": true,
+      "distinctSchemes": 3,
+      "fieldCodeCounts": {
+        "sharpe": 12,
+        "stddev": 8
+      },
+      "historical": true,
+      "persistedMetricCodes": 12,
+      "reportingMonth": "2021-09-30",
+      "status": "extracted",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/864d2d6c-2649-4719-b815-057721165f84/the-asset-factsheet-sep-2021.pdf"
     },
     {
       "adapter": "generic",
@@ -1814,13 +1806,15 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
+      "candidateCodes": 4,
+      "distinctSchemes": 1,
+      "fieldCodeCounts": {
+        "beta": 4
+      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "no_matches",
-      "url": "https://www.heliosmf.in/wp-content/uploads/2026/11/helios-mutual-fund-factsheet-oct-26.pdf"
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://www.heliosmf.in/wp-content/uploads/2026/12/helios-mutual-fund-factsheet-nov26.pdf"
     },
     {
       "adapter": "generic",
@@ -4853,7 +4847,7 @@
     }
   ],
   "hsbcHistoricalAttempts": 6,
-  "hsbcHistoricalCheckpointCount": 54,
+  "hsbcHistoricalCheckpointCount": 60,
   "hsbcHistoricalNewCheckpoints": 6,
   "hsbcHistoricalUncheckpointedAttempts": 0,
   "sources": [
@@ -5033,7 +5027,7 @@
         "HSBC"
       ],
       "datedLinks": 79,
-      "pdfLinks": 8509,
+      "pdfLinks": 8605,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources?Doc=fund-factsheets"
@@ -5131,8 +5125,8 @@
       "configuredAMCs": [
         "Helios"
       ],
-      "datedLinks": 32,
-      "pdfLinks": 458,
+      "datedLinks": 33,
+      "pdfLinks": 460,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -5378,7 +5372,7 @@
         "Samco"
       ],
       "datedLinks": 88,
-      "pdfLinks": 1254,
+      "pdfLinks": 1251,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -5524,7 +5518,7 @@
         "Zerodha"
       ],
       "datedLinks": 36,
-      "pdfLinks": 115,
+      "pdfLinks": 138,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.zerodhafundhouse.com/resources/fund-documents/"
