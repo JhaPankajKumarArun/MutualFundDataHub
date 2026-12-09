@@ -1,5 +1,29 @@
 {
   "hsbcHistoricalDocuments": {
+    "2021-03-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf": {
+      "codes": 17,
+      "reportingMonth": "2021-03-31"
+    },
+    "2021-04-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf": {
+      "codes": 17,
+      "reportingMonth": "2021-04-30"
+    },
+    "2021-05-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf": {
+      "codes": 17,
+      "reportingMonth": "2021-05-31"
+    },
+    "2021-06-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf": {
+      "codes": 8,
+      "reportingMonth": "2021-06-30"
+    },
+    "2021-07-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf": {
+      "codes": 8,
+      "reportingMonth": "2021-07-31"
+    },
+    "2021-08-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf": {
+      "codes": 12,
+      "reportingMonth": "2021-08-31"
+    },
     "2021-09-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/864d2d6c-2649-4719-b815-057721165f84/the-asset-factsheet-sep-2021.pdf": {
       "codes": 12,
       "reportingMonth": "2021-09-30"
@@ -24465,6 +24489,264 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AE8",
+            "INF336L01AD0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.3
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.13
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AE8",
+            "INF336L01AD0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.21
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.9
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AE8",
+            "INF336L01AD0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.35
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.08
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
+        "2021-06-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AE8",
+            "INF336L01AD0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.02
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf",
+          "verifiedAsOf": "2021-06-30"
+        },
+        "2021-07-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AE8",
+            "INF336L01AD0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.91
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf",
+          "verifiedAsOf": "2021-07-31"
+        },
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AE8",
+            "INF336L01AD0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.01
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -27431,6 +27713,258 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AF5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.3
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.13
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AF5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.21
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.9
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AF5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.35
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.08
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
+        "2021-06-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AF5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.02
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf",
+          "verifiedAsOf": "2021-06-30"
+        },
+        "2021-07-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AF5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.91
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf",
+          "verifiedAsOf": "2021-07-31"
+        },
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AF5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.01
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -63657,6 +64191,106 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01164"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01164"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01164"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 19,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 19,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 37.68
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2026-08-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -64099,6 +64733,109 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01172",
+            "INF336L01180"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01172",
+            "INF336L01180"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01172",
+            "INF336L01180"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 19,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 19,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 37.68
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2026-08-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -107352,6 +108089,106 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BY4"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BY4"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BY4"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 19,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 19,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 37.68
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2026-08-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -107794,6 +108631,109 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BW8",
+            "INF336L01BX6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BW8",
+            "INF336L01BX6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BW8",
+            "INF336L01BX6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 19,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 19,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 37.68
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2026-08-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -111353,6 +112293,264 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DF9",
+            "INF336L01DG7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.3
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.13
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DF9",
+            "INF336L01DG7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.21
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.9
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DF9",
+            "INF336L01DG7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.35
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.08
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
+        "2021-06-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DF9",
+            "INF336L01DG7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.02
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf",
+          "verifiedAsOf": "2021-06-30"
+        },
+        "2021-07-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DF9",
+            "INF336L01DG7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.91
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf",
+          "verifiedAsOf": "2021-07-31"
+        },
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DF9",
+            "INF336L01DG7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.01
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -114319,6 +115517,258 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DH5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.3
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.13
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DH5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.21
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.9
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DH5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.35
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.08
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
+        "2021-06-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DH5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.02
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf",
+          "verifiedAsOf": "2021-06-30"
+        },
+        "2021-07-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DH5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.91
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf",
+          "verifiedAsOf": "2021-07-31"
+        },
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DH5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 12,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.01
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -130369,6 +131819,45 @@
           "name": "NIFTY 500 TRI",
           "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01027"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 161562.09
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "name": "NIFTY 500 TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -130378,34 +131867,34 @@
         "aum": [
           {
             "page": 2,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ],
         "inceptionDate": [
           {
             "page": 2,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ]
       },
       "metricSources": {
         "aum": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ],
         "inceptionDate": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ]
       },
       "metrics": {
         "aum": {
           "unit": "Cr",
-          "value": 146784.53
+          "value": 161562.09
         },
         "inceptionDate": "2013-05-24"
       },
       "name": "NIFTY 500 TRI",
-      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+      "verifiedAsOf": "2026-11-30"
     },
     "122640": {
       "benchmarkStatus": "validated",
@@ -130449,6 +131938,45 @@
           "name": "NIFTY 500 TRI",
           "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01019"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 161562.09
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "name": "NIFTY 500 TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -130458,34 +131986,34 @@
         "aum": [
           {
             "page": 2,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ],
         "inceptionDate": [
           {
             "page": 2,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ]
       },
       "metricSources": {
         "aum": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ],
         "inceptionDate": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ]
       },
       "metrics": {
         "aum": {
           "unit": "Cr",
-          "value": 146784.53
+          "value": 161562.09
         },
         "inceptionDate": "2013-05-24"
       },
       "name": "NIFTY 500 TRI",
-      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+      "verifiedAsOf": "2026-11-30"
     },
     "124233": {
       "benchmarkStatus": "missing",
@@ -137039,6 +138567,96 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2021-06-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HD5",
+            "INF336L01HE3"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf",
+          "verifiedAsOf": "2021-06-30"
+        },
+        "2021-07-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HD5",
+            "INF336L01HE3"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf",
+          "verifiedAsOf": "2021-07-31"
+        },
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HD5",
+            "INF336L01HE3"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -138953,6 +140571,93 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2021-06-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HF0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf",
+          "verifiedAsOf": "2021-06-30"
+        },
+        "2021-07-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HF0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf",
+          "verifiedAsOf": "2021-07-31"
+        },
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HF0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -140805,6 +142510,96 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2021-06-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HG8",
+            "INF336L01HH6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf",
+          "verifiedAsOf": "2021-06-30"
+        },
+        "2021-07-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HG8",
+            "INF336L01HH6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf",
+          "verifiedAsOf": "2021-07-31"
+        },
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HG8",
+            "INF336L01HH6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -142719,6 +144514,93 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2021-06-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HC7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5f24978d-3e7e-47e5-aff2-c7e2b3316ce5/the-asset-factsheet-june-2021.pdf",
+          "verifiedAsOf": "2021-06-30"
+        },
+        "2021-07-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HC7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/50b067eb-2d35-41ef-9481-e20d82a8a205/the-asset-factsheet-july-2021.pdf",
+          "verifiedAsOf": "2021-07-31"
+        },
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01HC7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 18,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -242906,6 +244788,49 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF179KC1AP3",
+            "INF179KC1AQ1"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 16,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 16,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.45
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [
@@ -244470,6 +246395,48 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF179KC1AO6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 16,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 16,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.45
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [
@@ -245995,6 +247962,48 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF179KC1AR9"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 16,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 16,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.45
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [
@@ -247520,6 +249529,49 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2021-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF179KC1AS7",
+            "INF179KC1AT5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 16,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 16,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 23.45
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/3e819046-0177-41bf-88c6-a99e40af0aa6/the-asset-factsheet-august-2021.pdf",
+          "verifiedAsOf": "2021-08-31"
+        },
         "2021-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [
@@ -283340,6 +285392,132 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AH0"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.72
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.58
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AH0"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.55
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.42
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AH0"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.47
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.35
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2022-04-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -285498,6 +287676,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AF4",
+            "INF917K01AG2"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.72
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.58
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AF4",
+            "INF917K01AG2"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.55
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.42
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AF4",
+            "INF917K01AG2"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.47
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.35
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2022-04-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -287707,6 +290014,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AI8",
+            "INF917K01AJ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.72
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.58
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AI8",
+            "INF917K01AJ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.55
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.42
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AI8",
+            "INF917K01AJ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.47
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.35
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2022-04-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -289916,6 +292352,132 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AK4"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.72
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.58
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AK4"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.55
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.42
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AK4"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.47
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.35
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2022-04-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -292074,6 +294636,132 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HN3"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.72
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.58
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HN3"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.55
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.42
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HN3"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.47
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.35
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2022-04-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -294232,6 +296920,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HR4",
+            "INF917K01HQ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.72
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.58
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HR4",
+            "INF917K01HQ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.55
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.42
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HR4",
+            "INF917K01HQ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.47
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.35
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2022-04-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -296441,6 +299258,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HP8",
+            "INF917K01HO1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.72
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.58
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HP8",
+            "INF917K01HO1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.55
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.42
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HP8",
+            "INF917K01HO1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.47
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.35
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2022-04-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -298650,6 +301596,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01VZ8",
+            "INF917K01VY1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.72
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.58
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01VZ8",
+            "INF917K01VY1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.55
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.42
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01VZ8",
+            "INF917K01VY1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.47
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.35
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2022-04-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -300859,6 +303934,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01WB7",
+            "INF917K01WA9"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.72
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.58
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf",
+          "verifiedAsOf": "2021-03-31"
+        },
+        "2021-04-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01WB7",
+            "INF917K01WA9"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 29,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.55
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.42
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/8dc6538a-658c-43d3-a14c-7f07b65f96e9/the-asset-factsheet-april-2021.pdf",
+          "verifiedAsOf": "2021-04-30"
+        },
+        "2021-05-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01WB7",
+            "INF917K01WA9"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 30,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.47
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.35
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e847ff5d-7e58-42f9-829e-53f41e220858/the-asset-factsheet-may-2021.pdf",
+          "verifiedAsOf": "2021-05-31"
+        },
         "2022-04-30": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -484144,6 +487348,35 @@
           "name": "Nifty 50 Arbitrage TRI",
           "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01225"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 21,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2762.64
+            }
+          },
+          "name": "Nifty 50 Arbitrage TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -484153,24 +487386,24 @@
         "aum": [
           {
             "page": 21,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ]
       },
       "metricSources": {
         "aum": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ]
       },
       "metrics": {
         "aum": {
           "unit": "Cr",
-          "value": 2720.36
+          "value": 2762.64
         }
       },
       "name": "Nifty 50 Arbitrage TRI",
-      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+      "verifiedAsOf": "2026-11-30"
     },
     "152110": {
       "benchmarkStatus": "validated",
@@ -484204,6 +487437,35 @@
           "name": "Nifty 50 Arbitrage TRI",
           "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01217"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 21,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2762.64
+            }
+          },
+          "name": "Nifty 50 Arbitrage TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -484213,24 +487475,24 @@
         "aum": [
           {
             "page": 21,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ]
       },
       "metricSources": {
         "aum": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ]
       },
       "metrics": {
         "aum": {
           "unit": "Cr",
-          "value": 2720.36
+          "value": 2762.64
         }
       },
       "name": "Nifty 50 Arbitrage TRI",
-      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+      "verifiedAsOf": "2026-11-30"
     },
     "152111": {
       "benchmarkStatus": "missing",
@@ -531184,6 +534446,45 @@
           "name": "NIFTY 500 TRI",
           "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01308"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 161562.09
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "name": "NIFTY 500 TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -531193,34 +534494,34 @@
         "aum": [
           {
             "page": 2,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ],
         "inceptionDate": [
           {
             "page": 2,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ]
       },
       "metricSources": {
         "aum": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ],
         "inceptionDate": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ]
       },
       "metrics": {
         "aum": {
           "unit": "Cr",
-          "value": 146784.53
+          "value": 161562.09
         },
         "inceptionDate": "2013-05-24"
       },
       "name": "NIFTY 500 TRI",
-      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+      "verifiedAsOf": "2026-11-30"
     },
     "153965": {
       "benchmarkStatus": "validated",
@@ -531264,6 +534565,45 @@
           "name": "NIFTY 500 TRI",
           "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01324"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 161562.09
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "name": "NIFTY 500 TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -531273,34 +534613,34 @@
         "aum": [
           {
             "page": 2,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ],
         "inceptionDate": [
           {
             "page": 2,
-            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+            "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
           }
         ]
       },
       "metricSources": {
         "aum": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ],
         "inceptionDate": [
-          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026"
+          "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
         ]
       },
       "metrics": {
         "aum": {
           "unit": "Cr",
-          "value": 146784.53
+          "value": 161562.09
         },
         "inceptionDate": "2013-05-24"
       },
       "name": "NIFTY 500 TRI",
-      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-October-2026.pdf?20112026",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+      "verifiedAsOf": "2026-11-30"
     },
     "153987": {
       "benchmarkStatus": "missing",
