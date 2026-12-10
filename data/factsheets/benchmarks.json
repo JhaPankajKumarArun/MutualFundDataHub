@@ -1,5 +1,17 @@
 {
   "hsbcHistoricalDocuments": {
+    "2020-12-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf": {
+      "codes": 13,
+      "reportingMonth": "2020-12-31"
+    },
+    "2021-01-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf": {
+      "codes": 17,
+      "reportingMonth": "2021-01-31"
+    },
+    "2021-02-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf": {
+      "codes": 17,
+      "reportingMonth": "2021-02-28"
+    },
     "2021-03-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d5ee9e3b-9b44-4a51-a842-026f0518c5b6/the-asset-factsheet-march-2021.pdf": {
       "codes": 17,
       "reportingMonth": "2021-03-31"
@@ -24489,6 +24501,79 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AE8",
+            "INF336L01AD0"
+          ],
+          "metricPages": {
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "stddev": {
+              "unit": "%",
+              "value": 24.2
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AE8",
+            "INF336L01AD0"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.24
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.28
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -27713,6 +27798,77 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AF5"
+          ],
+          "metricPages": {
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "stddev": {
+              "unit": "%",
+              "value": 24.2
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01AF5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.24
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.28
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -64191,6 +64347,93 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01164"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01164"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01164"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -64733,6 +64976,96 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01172",
+            "INF336L01180"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01172",
+            "INF336L01180"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01172",
+            "INF336L01180"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -108089,6 +108422,93 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BY4"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BY4"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BY4"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -108631,6 +109051,96 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BW8",
+            "INF336L01BX6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BW8",
+            "INF336L01BX6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01BW8",
+            "INF336L01BX6"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 17,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 3.0
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -112293,6 +112803,79 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DF9",
+            "INF336L01DG7"
+          ],
+          "metricPages": {
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "stddev": {
+              "unit": "%",
+              "value": 24.2
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DF9",
+            "INF336L01DG7"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.24
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.28
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -115517,6 +116100,77 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DH5"
+          ],
+          "metricPages": {
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "stddev": {
+              "unit": "%",
+              "value": 24.2
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF336L01DH5"
+          ],
+          "metricPages": {
+            "sharpe": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 10,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "sharpe": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "stddev": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "sharpe": {
+              "unit": "",
+              "value": 0.24
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 24.28
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -285392,6 +286046,132 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AH0"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 3.35
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 3.21
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AH0"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.98
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.85
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AH0"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.88
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.74
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -287676,6 +288456,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AF4",
+            "INF917K01AG2"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 3.35
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 3.21
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AF4",
+            "INF917K01AG2"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.98
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.85
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AF4",
+            "INF917K01AG2"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.88
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.74
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -290014,6 +290923,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AI8",
+            "INF917K01AJ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 3.35
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 3.21
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AI8",
+            "INF917K01AJ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.98
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.85
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AI8",
+            "INF917K01AJ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.88
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.74
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -292352,6 +293390,132 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AK4"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 3.35
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 3.21
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AK4"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.98
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.85
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01AK4"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.88
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.74
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -294636,6 +295800,132 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HN3"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 3.35
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 3.21
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HN3"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.98
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.85
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HN3"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.88
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.74
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -296920,6 +298210,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HR4",
+            "INF917K01HQ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 3.35
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 3.21
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HR4",
+            "INF917K01HQ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.98
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.85
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HR4",
+            "INF917K01HQ6"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.88
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.74
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -299258,6 +300677,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HP8",
+            "INF917K01HO1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 3.35
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 3.21
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HP8",
+            "INF917K01HO1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.98
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.85
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01HP8",
+            "INF917K01HO1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.88
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.74
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -301596,6 +303144,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01VZ8",
+            "INF917K01VY1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 3.35
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 3.21
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01VZ8",
+            "INF917K01VY1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.98
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.85
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01VZ8",
+            "INF917K01VY1"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.88
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.74
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -303934,6 +305611,135 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2020-12-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01WB7",
+            "INF917K01WA9"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 3.35
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 3.21
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf",
+          "verifiedAsOf": "2020-12-31"
+        },
+        "2021-01-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01WB7",
+            "INF917K01WA9"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.98
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.85
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf",
+          "verifiedAsOf": "2021-01-31"
+        },
+        "2021-02-28": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF917K01WB7",
+            "INF917K01WA9"
+          ],
+          "metricPages": {
+            "macaulayDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ],
+            "modifiedDuration": [
+              {
+                "page": 28,
+                "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "macaulayDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ],
+            "modifiedDuration": [
+              "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
+            ]
+          },
+          "metrics": {
+            "macaulayDuration": {
+              "unit": "Years",
+              "value": 2.88
+            },
+            "modifiedDuration": {
+              "unit": "Years",
+              "value": 2.74
+            }
+          },
+          "name": null,
+          "source": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf",
+          "verifiedAsOf": "2021-02-28"
+        },
         "2021-03-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -489142,6 +490948,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01018"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 3,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -489151,13 +490986,13 @@
         "beta": [
           {
             "page": 3,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -489167,8 +491002,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152157": {
       "benchmarkStatus": "missing",
@@ -489202,6 +491037,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01026"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 5,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -489211,13 +491075,13 @@
         "beta": [
           {
             "page": 5,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -489227,8 +491091,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152185": {
       "benchmarkStatus": "missing",
@@ -491024,6 +492888,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01034"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 7,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.95
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -491033,13 +492926,13 @@
         "beta": [
           {
             "page": 7,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -491049,8 +492942,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152351": {
       "benchmarkStatus": "validated",
@@ -492144,6 +494037,48 @@
           "name": null,
           "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0S5R01042"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 9,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 9,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ],
+            "stddev": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.83
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "name": null,
+          "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -492153,24 +494088,37 @@
         "beta": [
           {
             "page": 9,
-            "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ],
+        "stddev": [
+          {
+            "page": 9,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ],
+        "stddev": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 0.87
+          "value": 0.83
+        },
+        "stddev": {
+          "unit": "%",
+          "value": 5.67
         }
       },
       "name": null,
-      "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152359": {
       "benchmarkStatus": "missing",
@@ -492205,6 +494153,49 @@
           "name": null,
           "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0S5R01059",
+            "INF0S5R01067"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 9,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 9,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ],
+            "stddev": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.83
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "name": null,
+          "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -492215,24 +494206,37 @@
         "beta": [
           {
             "page": 9,
-            "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ],
+        "stddev": [
+          {
+            "page": 9,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ],
+        "stddev": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 0.87
+          "value": 0.83
+        },
+        "stddev": {
+          "unit": "%",
+          "value": 5.67
         }
       },
       "name": null,
-      "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152361": {
       "benchmarkStatus": "missing",
@@ -492266,6 +494270,48 @@
           "name": null,
           "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0S5R01034"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 9,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 9,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ],
+            "stddev": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.83
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "name": null,
+          "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -492275,24 +494321,37 @@
         "beta": [
           {
             "page": 9,
-            "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ],
+        "stddev": [
+          {
+            "page": 9,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ],
+        "stddev": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 0.87
+          "value": 0.83
+        },
+        "stddev": {
+          "unit": "%",
+          "value": 5.67
         }
       },
       "name": null,
-      "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152363": {
       "benchmarkStatus": "missing",
@@ -492327,6 +494386,49 @@
           "name": null,
           "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0S5R01018",
+            "INF0S5R01026"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 9,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 9,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ],
+            "stddev": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.83
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "name": null,
+          "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -492337,24 +494439,37 @@
         "beta": [
           {
             "page": 9,
-            "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ],
+        "stddev": [
+          {
+            "page": 9,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf"
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ],
+        "stddev": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 0.87
+          "value": 0.83
+        },
+        "stddev": {
+          "unit": "%",
+          "value": 5.67
         }
       },
       "name": null,
-      "source": "https://www.oldbridgemf.com/uploads/Old_Bridge_MF_Oct_26_Factsheet_0f9bcd44aa.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152378": {
       "benchmarkStatus": "validated",
@@ -499210,6 +501325,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01042"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 9,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.99
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -499219,13 +501363,13 @@
         "beta": [
           {
             "page": 9,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -499235,8 +501379,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152537": {
       "benchmarkStatus": "validated",
@@ -502446,6 +504590,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01067"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 11,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -502455,13 +504628,13 @@
         "beta": [
           {
             "page": 11,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -502471,8 +504644,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152668": {
       "benchmarkStatus": "missing",
@@ -502506,6 +504679,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01059"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 13,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -502514,14 +504716,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 14,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 13,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -502531,8 +504733,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "152692": {
       "benchmarkStatus": "validated",
@@ -511815,6 +514017,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01083"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 16,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.1
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -511823,14 +514054,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 17,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 16,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -511840,8 +514071,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153021": {
       "benchmarkStatus": "missing",
@@ -521440,6 +523671,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01091"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 18,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.98
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -521448,14 +523708,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 19,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 18,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -521465,8 +523725,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153416": {
       "benchmarkStatus": "missing",
@@ -522522,6 +524782,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01075"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 20,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.99
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -522530,14 +524819,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 21,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 20,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -522547,8 +524836,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153469": {
       "benchmarkStatus": "missing",
@@ -528442,6 +530731,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01109"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 22,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.03
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -528450,14 +530768,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 23,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 22,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -528467,8 +530785,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153690": {
       "benchmarkStatus": "missing",
@@ -531134,6 +533452,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01117"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 26,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.93
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -531142,25 +533489,25 @@
       "metricPages": {
         "beta": [
           {
-            "page": 27,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 26,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 0.92
+          "value": 0.93
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153787": {
       "benchmarkStatus": "missing",
@@ -532038,6 +534385,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01133"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 24,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.99
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -532046,25 +534422,25 @@
       "metricPages": {
         "beta": [
           {
-            "page": 25,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 24,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 1.0
+          "value": 0.99
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153831": {
       "benchmarkStatus": "missing",
@@ -532422,6 +534798,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01141"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 28,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -532430,14 +534835,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 29,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 28,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -532447,8 +534852,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153841": {
       "benchmarkStatus": "missing",
@@ -533056,6 +535461,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01166"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 30,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -533064,14 +535498,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 31,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 30,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -533081,8 +535515,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153906": {
       "benchmarkStatus": "missing",
@@ -533116,6 +535550,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01158"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 32,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -533124,14 +535587,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 33,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 32,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -533141,8 +535604,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153913": {
       "benchmarkStatus": "missing",
@@ -534028,6 +536491,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01174"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 34,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -534036,14 +536528,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 35,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 34,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -534053,8 +536545,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "153948": {
       "benchmarkStatus": "missing",
@@ -534640,6 +537132,354 @@
       },
       "name": "NIFTY 500 TRI",
       "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026",
+      "verifiedAsOf": "2026-11-30"
+    },
+    "153977": {
+      "benchmarkStatus": "missing",
+      "conflictingMetrics": [],
+      "history": {
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0S5R01091"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 7,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 7,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ],
+            "stddev": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.95
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 0.38
+            }
+          },
+          "name": null,
+          "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+          "verifiedAsOf": "2026-11-30"
+        }
+      },
+      "isins": [
+        "INF0S5R01091"
+      ],
+      "metricPages": {
+        "beta": [
+          {
+            "page": 7,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ],
+        "stddev": [
+          {
+            "page": 7,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ]
+      },
+      "metricSources": {
+        "beta": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ],
+        "stddev": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ]
+      },
+      "metrics": {
+        "beta": {
+          "unit": "",
+          "value": 0.95
+        },
+        "stddev": {
+          "unit": "%",
+          "value": 0.38
+        }
+      },
+      "name": null,
+      "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+      "verifiedAsOf": "2026-11-30"
+    },
+    "153979": {
+      "benchmarkStatus": "missing",
+      "conflictingMetrics": [],
+      "history": {
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0S5R01125"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 7,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 7,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ],
+            "stddev": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.95
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 0.38
+            }
+          },
+          "name": null,
+          "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+          "verifiedAsOf": "2026-11-30"
+        }
+      },
+      "isins": [
+        "INF0S5R01125"
+      ],
+      "metricPages": {
+        "beta": [
+          {
+            "page": 7,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ],
+        "stddev": [
+          {
+            "page": 7,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ]
+      },
+      "metricSources": {
+        "beta": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ],
+        "stddev": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ]
+      },
+      "metrics": {
+        "beta": {
+          "unit": "",
+          "value": 0.95
+        },
+        "stddev": {
+          "unit": "%",
+          "value": 0.38
+        }
+      },
+      "name": null,
+      "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+      "verifiedAsOf": "2026-11-30"
+    },
+    "153980": {
+      "benchmarkStatus": "missing",
+      "conflictingMetrics": [],
+      "history": {
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0S5R01109",
+            "INF0S5R01117"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 7,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 7,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ],
+            "stddev": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.95
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 0.38
+            }
+          },
+          "name": null,
+          "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+          "verifiedAsOf": "2026-11-30"
+        }
+      },
+      "isins": [
+        "INF0S5R01109",
+        "INF0S5R01117"
+      ],
+      "metricPages": {
+        "beta": [
+          {
+            "page": 7,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ],
+        "stddev": [
+          {
+            "page": 7,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ]
+      },
+      "metricSources": {
+        "beta": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ],
+        "stddev": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ]
+      },
+      "metrics": {
+        "beta": {
+          "unit": "",
+          "value": 0.95
+        },
+        "stddev": {
+          "unit": "%",
+          "value": 0.38
+        }
+      },
+      "name": null,
+      "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+      "verifiedAsOf": "2026-11-30"
+    },
+    "153981": {
+      "benchmarkStatus": "missing",
+      "conflictingMetrics": [],
+      "history": {
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0S5R01075",
+            "INF0S5R01083"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 7,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ],
+            "stddev": [
+              {
+                "page": 7,
+                "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ],
+            "stddev": [
+              "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.95
+            },
+            "stddev": {
+              "unit": "%",
+              "value": 0.38
+            }
+          },
+          "name": null,
+          "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
+          "verifiedAsOf": "2026-11-30"
+        }
+      },
+      "isins": [
+        "INF0S5R01075",
+        "INF0S5R01083"
+      ],
+      "metricPages": {
+        "beta": [
+          {
+            "page": 7,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ],
+        "stddev": [
+          {
+            "page": 7,
+            "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+          }
+        ]
+      },
+      "metricSources": {
+        "beta": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ],
+        "stddev": [
+          "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
+        ]
+      },
+      "metrics": {
+        "beta": {
+          "unit": "",
+          "value": 0.95
+        },
+        "stddev": {
+          "unit": "%",
+          "value": 0.38
+        }
+      },
+      "name": null,
+      "source": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf",
       "verifiedAsOf": "2026-11-30"
     },
     "153987": {
@@ -536272,6 +539112,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01182"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 36,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.85
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -536280,25 +539149,25 @@
       "metricPages": {
         "beta": [
           {
-            "page": 37,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 36,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 0.87
+          "value": 0.85
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "154137": {
       "benchmarkStatus": "missing",
@@ -540869,6 +543738,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01190"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 38,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -540877,14 +543775,14 @@
       "metricPages": {
         "beta": [
           {
-            "page": 39,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 38,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -540894,8 +543792,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "154307": {
       "benchmarkStatus": "missing",
@@ -540989,6 +543887,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01208"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 41,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -540998,13 +543925,13 @@
         "beta": [
           {
             "page": 41,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
@@ -541014,8 +543941,8 @@
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "154336": {
       "benchmarkStatus": "missing",
@@ -543177,6 +546104,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01224"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 43,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.15
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -543186,24 +546142,24 @@
         "beta": [
           {
             "page": 43,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 1.18
+          "value": 1.15
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "154437": {
       "benchmarkStatus": "missing",
@@ -543237,6 +546193,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01216"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 46,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.12
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -543245,25 +546230,25 @@
       "metricPages": {
         "beta": [
           {
-            "page": 45,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 46,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 1.15
+          "value": 1.12
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "154550": {
       "benchmarkStatus": "missing",
@@ -544305,6 +547290,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01232"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 48,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.54
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -544313,25 +547327,25 @@
       "metricPages": {
         "beta": [
           {
-            "page": 47,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 48,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 0.49
+          "value": 0.54
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "154620": {
       "benchmarkStatus": "missing",
@@ -546871,6 +549885,35 @@
           "name": null,
           "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
           "verifiedAsOf": "2026-10-31"
+        },
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01240"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 50,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.98
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
         }
       },
       "isins": [
@@ -546879,25 +549922,25 @@
       "metricPages": {
         "beta": [
           {
-            "page": 49,
-            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+            "page": 50,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
           }
         ]
       },
       "metricSources": {
         "beta": [
-          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf"
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
         ]
       },
       "metrics": {
         "beta": {
           "unit": "",
-          "value": 1.01
+          "value": 0.98
         }
       },
       "name": null,
-      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Oct 26.pdf",
-      "verifiedAsOf": "2026-10-31"
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "154701": {
       "benchmarkStatus": "missing",
@@ -547018,6 +550061,66 @@
       "name": null,
       "source": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-mwsxmrd2-541a52.pdf",
       "verifiedAsOf": "2026-10-31"
+    },
+    "154764": {
+      "benchmarkStatus": "missing",
+      "conflictingMetrics": [],
+      "history": {
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01257"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 52,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 0.99
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
+        }
+      },
+      "isins": [
+        "INF0R8F01257"
+      ],
+      "metricPages": {
+        "beta": [
+          {
+            "page": 52,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+          }
+        ]
+      },
+      "metricSources": {
+        "beta": [
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+        ]
+      },
+      "metrics": {
+        "beta": {
+          "unit": "",
+          "value": 0.99
+        }
+      },
+      "name": null,
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+      "verifiedAsOf": "2026-11-30"
     },
     "154789": {
       "benchmarkStatus": "missing",
@@ -547275,6 +550378,66 @@
       },
       "name": null,
       "source": "https://media.samcomf.com/scomamc/amc_documents/Factsheet-November2026_1796301847.pdf",
+      "verifiedAsOf": "2026-11-30"
+    },
+    "154813": {
+      "benchmarkStatus": "missing",
+      "conflictingMetrics": [],
+      "history": {
+        "2026-11-30": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF0R8F01265"
+          ],
+          "metricPages": {
+            "beta": [
+              {
+                "page": 55,
+                "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "beta": [
+              "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+            ]
+          },
+          "metrics": {
+            "beta": {
+              "unit": "",
+              "value": 1.0
+            }
+          },
+          "name": null,
+          "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
+          "verifiedAsOf": "2026-11-30"
+        }
+      },
+      "isins": [
+        "INF0R8F01265"
+      ],
+      "metricPages": {
+        "beta": [
+          {
+            "page": 55,
+            "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+          }
+        ]
+      },
+      "metricSources": {
+        "beta": [
+          "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+        ]
+      },
+      "metrics": {
+        "beta": {
+          "unit": "",
+          "value": 1.0
+        }
+      },
+      "name": null,
+      "source": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf",
       "verifiedAsOf": "2026-11-30"
     }
   }
