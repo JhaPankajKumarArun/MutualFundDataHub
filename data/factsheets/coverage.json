@@ -108,7 +108,7 @@
       "name": "Choice Mutual Fund"
     },
     {
-      "amfiCodes": 363,
+      "amfiCodes": 367,
       "candidateCodes": 0,
       "catalogCodes": 0,
       "codesWithMetrics": 0,
@@ -199,7 +199,7 @@
       "name": "Jio BlackRock Mutual Fund"
     },
     {
-      "amfiCodes": 956,
+      "amfiCodes": 960,
       "candidateCodes": 0,
       "catalogCodes": 0,
       "codesWithMetrics": 0,
@@ -227,7 +227,7 @@
       "name": "Mahindra Manulife Mutual Fund"
     },
     {
-      "amfiCodes": 284,
+      "amfiCodes": 286,
       "candidateCodes": 0,
       "catalogCodes": 0,
       "codesWithMetrics": 0,
@@ -396,7 +396,7 @@
     }
   ],
   "amfiCatalogStatus": "live",
-  "amfiCodes": 14527,
+  "amfiCodes": 14537,
   "candidateCodes": 2095,
   "catalogCodes": 2241,
   "documents": [
@@ -1687,56 +1687,6 @@
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 17,
-      "checkpointSaved": true,
-      "distinctSchemes": 3,
-      "fieldCodeCounts": {
-        "macaulayDuration": 9,
-        "modifiedDuration": 9,
-        "sharpe": 8,
-        "stddev": 4
-      },
-      "historical": true,
-      "persistedMetricCodes": 17,
-      "reportingMonth": "2021-02-28",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/5c545ac1-5ef6-4f6d-a1eb-a38ed5b92909/the-asset-factsheet-february-2021.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 17,
-      "checkpointSaved": true,
-      "distinctSchemes": 3,
-      "fieldCodeCounts": {
-        "macaulayDuration": 9,
-        "modifiedDuration": 9,
-        "sharpe": 4,
-        "stddev": 4
-      },
-      "historical": true,
-      "persistedMetricCodes": 17,
-      "reportingMonth": "2021-01-31",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/c6ef598d-f354-49bd-8305-987e90469284/the-asset-factsheet-january-2021.pdf"
-    },
-    {
-      "adapter": "hsbc",
-      "candidateCodes": 13,
-      "checkpointSaved": true,
-      "distinctSchemes": 2,
-      "fieldCodeCounts": {
-        "macaulayDuration": 9,
-        "modifiedDuration": 9,
-        "sharpe": 4
-      },
-      "historical": true,
-      "persistedMetricCodes": 13,
-      "reportingMonth": "2020-12-31",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/a2dd0b49-015f-47ae-9c0f-935c5814644b/the-asset-factsheet-december-2020.pdf"
-    },
-    {
-      "adapter": "hsbc",
       "candidateCodes": 0,
       "distinctSchemes": 0,
       "fieldCodeCounts": {},
@@ -1764,6 +1714,36 @@
       "reportingMonth": "2020-09-30",
       "status": "no_matches",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/d59893f1-d26f-4416-a465-ada4c08c40df/the-asset-factsheet-september-2020.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "historical": true,
+      "reportingMonth": "2020-08-31",
+      "status": "no_matches",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/6f7af646-6e72-41a0-853a-984c077fab10/the-asset-factsheet-aug-2020.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "historical": true,
+      "reportingMonth": "2020-07-31",
+      "status": "no_matches",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/9c0d349c-42f3-48a6-999b-9f66e21a409c/the-asset-factsheet-july-2020.pdf"
+    },
+    {
+      "adapter": "hsbc",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "historical": true,
+      "reportingMonth": "2020-06-30",
+      "status": "no_matches",
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/300133d8-a241-4327-be1c-4fc13742d7fd/the-asset-factsheet-june-2020.pdf"
     },
     {
       "adapter": "generic",
@@ -4821,8 +4801,8 @@
   ],
   "hsbcHistoricalAttempts": 6,
   "hsbcHistoricalCheckpointCount": 69,
-  "hsbcHistoricalNewCheckpoints": 3,
-  "hsbcHistoricalUncheckpointedAttempts": 3,
+  "hsbcHistoricalNewCheckpoints": 0,
+  "hsbcHistoricalUncheckpointedAttempts": 6,
   "sources": [
     {
       "configuredAMCs": [
@@ -5099,7 +5079,7 @@
         "Helios"
       ],
       "datedLinks": 33,
-      "pdfLinks": 461,
+      "pdfLinks": 463,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -5481,7 +5461,7 @@
         "UTI"
       ],
       "datedLinks": 0,
-      "pdfLinks": 1,
+      "pdfLinks": 8,
       "status": "no_dated_pdf",
       "unrecognizedDateSamples": [],
       "url": "https://www.utimf.com/downloads/fact-sheet"
