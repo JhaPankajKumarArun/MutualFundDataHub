@@ -255,6 +255,24 @@ def main():
         except Exception as e:
             source.update(status="failed",errorType=type(e).__name__)
             print("Source failed:",url,str(e),flush=True)
+    # The official digital factsheet labels AUM as average and MONTHENDAUM as month end.
+    from factsheet_feeds import SUNDARAM_FEED, sundaram_records
+    if SOURCES.get("Sundaram"):
+        feed = {"url": SUNDARAM_FEED, "status": "loading", "format": "json"}
+        report["sources"].append(feed)
+        try:
+            matched = set()
+            for name, asof, fields in sundaram_records(load(SUNDARAM_FEED).json(), dt.date.today()):
+                fields = validate_fields(fields, asof)
+                if not fields:
+                    continue
+                for code, isins in names.get(scheme_name(name), []):
+                    found.setdefault(code, []).append({"name": None, "isins": isins,
+                        "source": SUNDARAM_FEED, "verifiedAsOf": asof, "metrics": fields})
+                    matched.add(code)
+            feed.update(status="extracted" if matched else "no_matches", candidateCodes=len(matched))
+        except (requests.RequestException, ValueError, TypeError) as exc:
+            feed.update(status="failed", errorType=type(exc).__name__)
     accepted=0
     for code,rows in found.items():
         old=prior["schemes"].get(code,{})

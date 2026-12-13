@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 6587,
+  "acceptedCodes": 6703,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -82123,34 +82123,6 @@
     "Sundaram Mutual Fund": [
       {
         "amfiCodes": [
-          "149697",
-          "149698",
-          "149699",
-          "149700"
-        ],
-        "fieldCoverage": {
-          "149697": [
-            "sharpe",
-            "stddev"
-          ],
-          "149698": [
-            "sharpe",
-            "stddev"
-          ],
-          "149699": [
-            "sharpe",
-            "stddev"
-          ],
-          "149700": [
-            "sharpe",
-            "stddev"
-          ]
-        },
-        "missingCodes": [],
-        "normalizedName": "sundaram"
-      },
-      {
-        "amfiCodes": [
           "149599",
           "149600",
           "149601",
@@ -82273,21 +82245,32 @@
           "152678"
         ],
         "fieldCoverage": {
-          "152673": [],
-          "152674": [],
-          "152675": [],
-          "152676": [],
-          "152677": [],
-          "152678": []
+          "152673": [
+            "aum",
+            "averageAum"
+          ],
+          "152674": [
+            "aum",
+            "averageAum"
+          ],
+          "152675": [
+            "aum",
+            "averageAum"
+          ],
+          "152676": [
+            "aum",
+            "averageAum"
+          ],
+          "152677": [
+            "aum",
+            "averageAum"
+          ],
+          "152678": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "152673",
-          "152674",
-          "152675",
-          "152676",
-          "152677",
-          "152678"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram business cycle fund"
       },
       {
@@ -82362,32 +82345,81 @@
           "119631"
         ],
         "fieldCoverage": {
-          "100785": [],
-          "100786": [],
-          "100787": [],
-          "100788": [],
-          "100789": [],
-          "119621": [],
-          "119622": [],
-          "119624": [],
-          "119628": [],
-          "119630": [],
-          "119631": []
+          "100785": [
+            "aum",
+            "averageAum"
+          ],
+          "100786": [
+            "aum",
+            "averageAum"
+          ],
+          "100787": [
+            "aum",
+            "averageAum"
+          ],
+          "100788": [
+            "aum",
+            "averageAum"
+          ],
+          "100789": [
+            "aum",
+            "averageAum"
+          ],
+          "119621": [
+            "aum",
+            "averageAum"
+          ],
+          "119622": [
+            "aum",
+            "averageAum"
+          ],
+          "119624": [
+            "aum",
+            "averageAum"
+          ],
+          "119628": [
+            "aum",
+            "averageAum"
+          ],
+          "119630": [
+            "aum",
+            "averageAum"
+          ],
+          "119631": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "100785",
-          "100786",
-          "100787",
-          "100788",
-          "100789",
-          "119621",
-          "119622",
-          "119624",
-          "119628",
-          "119630",
-          "119631"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram corporate bond fund"
+      },
+      {
+        "amfiCodes": [
+          "149697",
+          "149698",
+          "149699",
+          "149700"
+        ],
+        "fieldCoverage": {
+          "149697": [
+            "sharpe",
+            "stddev"
+          ],
+          "149698": [
+            "sharpe",
+            "stddev"
+          ],
+          "149699": [
+            "sharpe",
+            "stddev"
+          ],
+          "149700": [
+            "sharpe",
+            "stddev"
+          ]
+        },
+        "missingCodes": [],
+        "normalizedName": "sundaram dividend yield fund formerly known as principal dividend yield fund"
       },
       {
         "amfiCodes": [
@@ -82418,17 +82450,24 @@
           "149572"
         ],
         "fieldCoverage": {
-          "149569": [],
-          "149570": [],
-          "149571": [],
-          "149572": []
+          "149569": [
+            "aum",
+            "averageAum"
+          ],
+          "149570": [
+            "aum",
+            "averageAum"
+          ],
+          "149571": [
+            "aum",
+            "averageAum"
+          ],
+          "149572": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "149569",
-          "149570",
-          "149571",
-          "149572"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram elss tax saver fund"
       },
       {
@@ -82468,21 +82507,32 @@
           "119597"
         ],
         "fieldCoverage": {
-          "109058": [],
-          "109059": [],
-          "109060": [],
-          "109061": [],
-          "119596": [],
-          "119597": []
+          "109058": [
+            "aum",
+            "averageAum"
+          ],
+          "109059": [
+            "aum",
+            "averageAum"
+          ],
+          "109060": [
+            "aum",
+            "averageAum"
+          ],
+          "109061": [
+            "aum",
+            "averageAum"
+          ],
+          "119596": [
+            "aum",
+            "averageAum"
+          ],
+          "119597": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "109058",
-          "109059",
-          "109060",
-          "109061",
-          "119596",
-          "119597"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram financial services opportunities fund"
       },
       {
@@ -82562,17 +82612,24 @@
           "154127"
         ],
         "fieldCoverage": {
-          "154123": [],
-          "154124": [],
-          "154125": [],
-          "154127": []
+          "154123": [
+            "aum",
+            "averageAum"
+          ],
+          "154124": [
+            "aum",
+            "averageAum"
+          ],
+          "154125": [
+            "aum",
+            "averageAum"
+          ],
+          "154127": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "154123",
-          "154124",
-          "154125",
-          "154127"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram income plus arbitrage active fof"
       },
       {
@@ -82910,17 +82967,24 @@
           "119582"
         ],
         "fieldCoverage": {
-          "101538": [],
-          "101539": [],
-          "119581": [],
-          "119582": []
+          "101538": [
+            "aum",
+            "averageAum"
+          ],
+          "101539": [
+            "aum",
+            "averageAum"
+          ],
+          "119581": [
+            "aum",
+            "averageAum"
+          ],
+          "119582": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "101538",
-          "101539",
-          "119581",
-          "119582"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram mid cap fund"
       },
       {
@@ -82943,41 +83007,72 @@
           "145057"
         ],
         "fieldCoverage": {
-          "145042": [],
-          "145043": [],
-          "145044": [],
-          "145045": [],
-          "145046": [],
-          "145047": [],
-          "145048": [],
-          "145049": [],
-          "145050": [],
-          "145051": [],
-          "145052": [],
-          "145053": [],
-          "145054": [],
-          "145055": [],
-          "145056": [],
-          "145057": []
+          "145042": [
+            "aum",
+            "averageAum"
+          ],
+          "145043": [
+            "aum",
+            "averageAum"
+          ],
+          "145044": [
+            "aum",
+            "averageAum"
+          ],
+          "145045": [
+            "aum",
+            "averageAum"
+          ],
+          "145046": [
+            "aum",
+            "averageAum"
+          ],
+          "145047": [
+            "aum",
+            "averageAum"
+          ],
+          "145048": [
+            "aum",
+            "averageAum"
+          ],
+          "145049": [
+            "aum",
+            "averageAum"
+          ],
+          "145050": [
+            "aum",
+            "averageAum"
+          ],
+          "145051": [
+            "aum",
+            "averageAum"
+          ],
+          "145052": [
+            "aum",
+            "averageAum"
+          ],
+          "145053": [
+            "aum",
+            "averageAum"
+          ],
+          "145054": [
+            "aum",
+            "averageAum"
+          ],
+          "145055": [
+            "aum",
+            "averageAum"
+          ],
+          "145056": [
+            "aum",
+            "averageAum"
+          ],
+          "145057": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "145042",
-          "145043",
-          "145044",
-          "145045",
-          "145046",
-          "145047",
-          "145048",
-          "145049",
-          "145050",
-          "145051",
-          "145052",
-          "145053",
-          "145054",
-          "145055",
-          "145056",
-          "145057"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram money market fund"
       },
       {
@@ -82990,21 +83085,32 @@
           "152316"
         ],
         "fieldCoverage": {
-          "152311": [],
-          "152312": [],
-          "152313": [],
-          "152314": [],
-          "152315": [],
-          "152316": []
+          "152311": [
+            "aum",
+            "averageAum"
+          ],
+          "152312": [
+            "aum",
+            "averageAum"
+          ],
+          "152313": [
+            "aum",
+            "averageAum"
+          ],
+          "152314": [
+            "aum",
+            "averageAum"
+          ],
+          "152315": [
+            "aum",
+            "averageAum"
+          ],
+          "152316": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "152311",
-          "152312",
-          "152313",
-          "152314",
-          "152315",
-          "152316"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram multi asset allocation fund"
       },
       {
@@ -83038,21 +83144,32 @@
           "153671"
         ],
         "fieldCoverage": {
-          "153666": [],
-          "153667": [],
-          "153668": [],
-          "153669": [],
-          "153670": [],
-          "153671": []
+          "153666": [
+            "aum",
+            "averageAum"
+          ],
+          "153667": [
+            "aum",
+            "averageAum"
+          ],
+          "153668": [
+            "aum",
+            "averageAum"
+          ],
+          "153669": [
+            "aum",
+            "averageAum"
+          ],
+          "153670": [
+            "aum",
+            "averageAum"
+          ],
+          "153671": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "153666",
-          "153667",
-          "153668",
-          "153669",
-          "153670",
-          "153671"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram multi factor fund"
       },
       {
@@ -83092,33 +83209,56 @@
           "146964"
         ],
         "fieldCoverage": {
-          "146953": [],
-          "146954": [],
-          "146955": [],
-          "146956": [],
-          "146957": [],
-          "146958": [],
-          "146959": [],
-          "146960": [],
-          "146961": [],
-          "146962": [],
-          "146963": [],
-          "146964": []
+          "146953": [
+            "aum",
+            "averageAum"
+          ],
+          "146954": [
+            "aum",
+            "averageAum"
+          ],
+          "146955": [
+            "aum",
+            "averageAum"
+          ],
+          "146956": [
+            "aum",
+            "averageAum"
+          ],
+          "146957": [
+            "aum",
+            "averageAum"
+          ],
+          "146958": [
+            "aum",
+            "averageAum"
+          ],
+          "146959": [
+            "aum",
+            "averageAum"
+          ],
+          "146960": [
+            "aum",
+            "averageAum"
+          ],
+          "146961": [
+            "aum",
+            "averageAum"
+          ],
+          "146962": [
+            "aum",
+            "averageAum"
+          ],
+          "146963": [
+            "aum",
+            "averageAum"
+          ],
+          "146964": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "146953",
-          "146954",
-          "146955",
-          "146956",
-          "146957",
-          "146958",
-          "146959",
-          "146960",
-          "146961",
-          "146962",
-          "146963",
-          "146964"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram overnight fund"
       },
       {
@@ -83131,21 +83271,32 @@
           "144839"
         ],
         "fieldCoverage": {
-          "144834": [],
-          "144835": [],
-          "144836": [],
-          "144837": [],
-          "144838": [],
-          "144839": []
+          "144834": [
+            "aum",
+            "averageAum"
+          ],
+          "144835": [
+            "aum",
+            "averageAum"
+          ],
+          "144836": [
+            "aum",
+            "averageAum"
+          ],
+          "144837": [
+            "aum",
+            "averageAum"
+          ],
+          "144838": [
+            "aum",
+            "averageAum"
+          ],
+          "144839": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "144834",
-          "144835",
-          "144836",
-          "144837",
-          "144838",
-          "144839"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram services fund"
       },
       {
@@ -83167,39 +83318,68 @@
           "149736"
         ],
         "fieldCoverage": {
-          "149585": [],
-          "149586": [],
-          "149587": [],
-          "149588": [],
-          "149726": [],
-          "149727": [],
-          "149728": [],
-          "149729": [],
-          "149730": [],
-          "149731": [],
-          "149732": [],
-          "149733": [],
-          "149734": [],
-          "149735": [],
-          "149736": []
+          "149585": [
+            "aum",
+            "averageAum"
+          ],
+          "149586": [
+            "aum",
+            "averageAum"
+          ],
+          "149587": [
+            "aum",
+            "averageAum"
+          ],
+          "149588": [
+            "aum",
+            "averageAum"
+          ],
+          "149726": [
+            "aum",
+            "averageAum"
+          ],
+          "149727": [
+            "aum",
+            "averageAum"
+          ],
+          "149728": [
+            "aum",
+            "averageAum"
+          ],
+          "149729": [
+            "aum",
+            "averageAum"
+          ],
+          "149730": [
+            "aum",
+            "averageAum"
+          ],
+          "149731": [
+            "aum",
+            "averageAum"
+          ],
+          "149732": [
+            "aum",
+            "averageAum"
+          ],
+          "149733": [
+            "aum",
+            "averageAum"
+          ],
+          "149734": [
+            "aum",
+            "averageAum"
+          ],
+          "149735": [
+            "aum",
+            "averageAum"
+          ],
+          "149736": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "149585",
-          "149586",
-          "149587",
-          "149588",
-          "149726",
-          "149727",
-          "149728",
-          "149729",
-          "149730",
-          "149731",
-          "149732",
-          "149733",
-          "149734",
-          "149735",
-          "149736"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram short term fund formerly known as sundaram short duration fund"
       },
       {
@@ -83210,17 +83390,24 @@
           "119589"
         ],
         "fieldCoverage": {
-          "100794": [],
-          "100795": [],
-          "119588": [],
-          "119589": []
+          "100794": [
+            "aum",
+            "averageAum"
+          ],
+          "100795": [
+            "aum",
+            "averageAum"
+          ],
+          "119588": [
+            "aum",
+            "averageAum"
+          ],
+          "119589": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "100794",
-          "100795",
-          "119588",
-          "119589"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram small cap fund"
       },
       {
@@ -83239,33 +83426,56 @@
           "149724"
         ],
         "fieldCoverage": {
-          "149535": [],
-          "149536": [],
-          "149537": [],
-          "149538": [],
-          "149539": [],
-          "149540": [],
-          "149719": [],
-          "149720": [],
-          "149721": [],
-          "149722": [],
-          "149723": [],
-          "149724": []
+          "149535": [
+            "aum",
+            "averageAum"
+          ],
+          "149536": [
+            "aum",
+            "averageAum"
+          ],
+          "149537": [
+            "aum",
+            "averageAum"
+          ],
+          "149538": [
+            "aum",
+            "averageAum"
+          ],
+          "149539": [
+            "aum",
+            "averageAum"
+          ],
+          "149540": [
+            "aum",
+            "averageAum"
+          ],
+          "149719": [
+            "aum",
+            "averageAum"
+          ],
+          "149720": [
+            "aum",
+            "averageAum"
+          ],
+          "149721": [
+            "aum",
+            "averageAum"
+          ],
+          "149722": [
+            "aum",
+            "averageAum"
+          ],
+          "149723": [
+            "aum",
+            "averageAum"
+          ],
+          "149724": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "149535",
-          "149536",
-          "149537",
-          "149538",
-          "149539",
-          "149540",
-          "149719",
-          "149720",
-          "149721",
-          "149722",
-          "149723",
-          "149724"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram ultra short term fund formerly known as sundaram ultra short duration fund"
       },
       {
@@ -83324,17 +83534,24 @@
           "119549"
         ],
         "fieldCoverage": {
-          "100614": [],
-          "101853": [],
-          "119548": [],
-          "119549": []
+          "100614": [
+            "aum",
+            "averageAum"
+          ],
+          "101853": [
+            "aum",
+            "averageAum"
+          ],
+          "119548": [
+            "aum",
+            "averageAum"
+          ],
+          "119549": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "100614",
-          "101853",
-          "119548",
-          "119549"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram value fund"
       }
     ],
@@ -98276,14 +98493,14 @@
     },
     {
       "amfiCodes": 277,
-      "candidateCodes": 0,
-      "catalogCodes": 4,
-      "codesWithMetrics": 4,
+      "candidateCodes": 116,
+      "catalogCodes": 120,
+      "codesWithMetrics": 120,
       "currentCodes": 0,
-      "latestReportingDate": "2023-08-31",
-      "missingCodes": 273,
+      "latestReportingDate": "2026-10-31",
+      "missingCodes": 157,
       "name": "Sundaram Mutual Fund",
-      "staleCodes": 4
+      "staleCodes": 120
     },
     {
       "amfiCodes": 407,
@@ -98410,8 +98627,8 @@
     "https://www.taurusmutualfund.com/factsheet",
     "https://www.trustmf.com/downloads?activeTab=factsheets"
   ],
-  "candidateCodes": 6587,
-  "catalogCodes": 6921,
+  "candidateCodes": 6703,
+  "catalogCodes": 7037,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
     "ASK MUTUAL FUND": "https://www.askmutualfund.com/#/downloads",
@@ -105338,7 +105555,7 @@
   "hsbcHistoricalCheckpointCount": 72,
   "hsbcHistoricalNewCheckpoints": 0,
   "hsbcHistoricalUncheckpointedAttempts": 6,
-  "runMode": "Combined validated catalog and targeted refresh of two stale AMCs using official downloads. Source diagnostics span multiple runs.",
+  "runMode": "Combined validated catalog and targeted refresh of Sundaram digital factsheets using official downloads. Source diagnostics span multiple runs.",
   "sources": [
     {
       "configuredAMCs": [
@@ -106412,17 +106629,6 @@
       "url": "https://www.shriramamc.in/factsheet"
     },
     {
-      "configuredAMCs": [
-        "Sundaram"
-      ],
-      "datedLinks": 0,
-      "directoryAMCs": [],
-      "pdfLinks": 1,
-      "status": "no_dated_pdf",
-      "unrecognizedDateSamples": [],
-      "url": "https://www.sundarammutual.com/Downloads"
-    },
-    {
       "configuredAMCs": [],
       "datedLinks": 0,
       "directoryAMCs": [
@@ -107109,6 +107315,23 @@
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.bajajamc.com/downloads?factsheet"
+    },
+    {
+      "configuredAMCs": [
+        "Sundaram"
+      ],
+      "datedLinks": 0,
+      "directoryAMCs": [],
+      "errorType": "RequestException",
+      "pdfLinks": 0,
+      "status": "failed",
+      "url": "https://www.sundarammutual.com/Downloads"
+    },
+    {
+      "candidateCodes": 116,
+      "format": "json",
+      "status": "extracted",
+      "url": "https://www.sundarammutual.com/Upload/JSON/Fund_Card_data.json"
     }
   ],
   "unclassifiedAmfiCodes": 22
