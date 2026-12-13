@@ -11,6 +11,23 @@ def build(source=Path("data/factsheets"), target=Path("_site/api/v1")):
     target.mkdir(parents=True,exist_ok=True)
     funds=target/"funds"
     funds.mkdir(exist_ok=True)
+    expense_file = source/"expenses.json"
+    expenses = json.loads(expense_file.read_text())["schemes"] if expense_file.exists() else {}
+    expense_index = []
+    expected_codes = set(catalog["schemes"]) | set(expenses)
+    for old in funds.glob("*.json"):
+        if old.stem.isdigit() and old.stem not in expected_codes:
+            old.unlink()
+    for code, record in expenses.items():
+        if not code.isascii() or not code.isdigit() or not record["history"]:
+            raise ValueError("Invalid expense record")
+        date = max(record["history"])
+        expense_index.append({"amfiCode":code,"amc":record["amc"],"asOf":date})
+        if code not in catalog["schemes"]:
+            payload = {"schema":1,"amfiCode":code,"amc":record["amc"],"isins":record["isins"],
+                       "expenseHistory":record["history"],"snapshots":{},"latestReportingDate":None,"latest":None}
+            (funds/(code+".json")).write_text(json.dumps(payload,allow_nan=False)+"\n")
+    (target/"expenses-index.json").write_text(json.dumps({"schema":1,"funds":expense_index})+"\n")
     index=[]
     for code, fund in sorted(catalog["schemes"].items()):
         if not code.isascii() or not code.isdigit():
@@ -18,12 +35,24 @@ def build(source=Path("data/factsheets"), target=Path("_site/api/v1")):
         date=fund["latestReportingDate"]
         latest=fund["snapshots"][date]
         payload={"schema":1,"amfiCode":code,**fund,"latest":latest}
+        expense = expenses.get(code)
+        if expense and expense["amc"] == fund["amc"] and set(expense["isins"]).intersection(fund["isins"]):
+            payload["expenseHistory"] = expense["history"]
         (funds/(code+".json")).write_text(json.dumps(payload,ensure_ascii=False,allow_nan=False)+"\n")
         index.append({"amfiCode":code,"amc":fund["amc"],"latestReportingDate":date,"metricCount":len(latest.get("metrics",{}))})
     (target/"index.json").write_text(json.dumps({"schema":1,"funds":index})+"\n")
     for name in ("coverage.json","fund-intelligence.json","benchmarks.json"):
         shutil.copyfile(source/name,target/name)
-    (target/"amcs.json").write_text(json.dumps(build_amc_registry(json.loads((source/"coverage.json").read_text())),indent=2)+"\n")
+    coverage = json.loads((source/"coverage.json").read_text())
+    registry = build_amc_registry(coverage)
+    for row in registry["amcs"]:
+        fact_codes = {c for c,f in catalog["schemes"].items() if f["amc"] == row["name"]}
+        expense_codes = {c for c,f in expenses.items() if f["amc"] == row["name"]}
+        row["expenseCodes"] = len(expense_codes)
+        row["availableCodes"] = len(fact_codes | expense_codes)
+    registry["availableCodes"] = len(expected_codes)
+    registry["amcsWithExpenses"] = len({v["amc"] for v in expenses.values()})
+    (target/"amcs.json").write_text(json.dumps(registry,indent=2)+"\n")
     holdings_source=source.parent/"disclosures.json"
     holdings=target/"holdings"
     holdings.mkdir(exist_ok=True)

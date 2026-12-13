@@ -7,10 +7,14 @@ def norm(s):
 def extract(page, names):
     lines=[norm(x) for x in page.splitlines() if x.strip()]
     # Only accept a unique exact scheme heading and an explicit primary benchmark label.
-    matches={n for n in names if n in lines}
+    matches={line for line in lines if line in names}
     if not matches:
         # Layout extraction can place a heading beside another column.
-        matches={n for n in names if any(line.startswith(n+" ") for line in lines[:12])}
+        matches=set()
+        for line in lines[:12]:
+            for boundary in re.finditer(" ",line):
+                prefix=line[:boundary.start()]
+                if prefix in names:matches.add(prefix)
         matches={n for n in matches if not any(m.startswith(n+" ") for m in matches)}
     if len(matches)!=1:return None
     hits=re.findall(r"(?im)^\s*(?:AMFI\s+)?(?:Tier\s*I\s+)?Benchmark(?:\s+Index)?\s*[:\-]?\s*(Nifty\s+(?:50|500|Next\s+50|Midcap\s+150|Smallcap\s+250)\s*(?:\(\s*TRI\s*\)|TRI|Total Returns Index))\s*$",page)
@@ -40,6 +44,10 @@ class GenericAdapter:
         if not match:return []
         if not match[1] and not re.search(r"(?im)^\s*Fund Details\b",page):return []
         fields={**metrics(page),**holdings_metrics(page),**allocation_metrics(page)}
+        if re.search(r"(?im)^\s*Fund Details\b",page):
+            fields.update(expense_metrics(page))
+            performance=labelled_performance(page)
+            if performance:fields["publishedPerformance"]=performance
         return [(match[0],match[1],fields)] if match[1] or fields else []
 
 class HSBCAdapter(GenericAdapter):
@@ -168,7 +176,124 @@ class ICICIAdapter(GenericAdapter):
         if performance:fields["publishedPerformance"]=performance
         return [(next(iter(matches)),None,fields)] if fields else []
 
+class MonthlyAssetsAdapter(GenericAdapter):
+    amount = r"(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?"
+
+    def __init__(self, name):
+        self.name = name
+
+    def rows(self, page, names):
+        heading = page.strip().split("\n", 1)[0].strip()
+        if self.name == "kotak":
+            if re.fullmatch(r"Fund Facts \| [A-Za-z]+ 20\d\d", heading, re.I):
+                heading += " " + page.strip().partition("\n")[2].strip().partition("\n")[0]
+            title = re.fullmatch(r"Fund Facts \| ([A-Za-z]+) (20\d\d)\s+(KOTAK .+)", heading, re.I)
+            if not title:
+                return super().rows(page, names)
+            name = norm(title[3])
+            # Exclude the neighbouring performance table in pdftotext -layout.
+            column = "\n".join(line[:69].strip(" \x03") for line in page.splitlines() if line[:69].strip())
+            date = rf"(?:{title[1]}|{title[1][:3]}) \d{{1,2}}, {title[2]} \(Rs\. in Cr\.\)"
+            pattern = rf"^Monthly (AUM|AAUM) as on\n{self.amount}\n{date}$"
+        else:
+            name = norm(re.split(r"\s+\(erstwhile\b", heading, flags=re.I)[0])
+            # The portfolio column can occupy intervening lines.
+            offsets = {m.start() for line in page.splitlines()
+                       for m in re.finditer(r"\b(?:TOTAL|MONTHLY AVERAGE) AUM\b", line, re.I)}
+            if len(offsets) != 1:
+                return super().rows(page, names)
+            start = offsets.pop()
+            cells = (line[start:start+30].strip() for line in page.splitlines())
+            column = "\n".join(cell for cell in cells if cell)
+            pattern = rf"^(TOTAL AUM|MONTHLY AVERAGE AUM)\n{self.amount} Cr\.$"
+        if name not in names or not name.startswith(self.name + " "):
+            return super().rows(page, names)
+        fields = {}
+        hits = re.findall(pattern, column, re.M | re.I)
+        for label, whole, fraction in hits:
+            key = "aum" if label.upper() in ("AUM", "TOTAL AUM") else "averageAum"
+            if key in fields:
+                return []
+            fields[key] = {"value":float(whole.replace(",", "") + fraction), "unit":"Cr"}
+        if not fields:
+            return super().rows(page, names)
+        rows = super().rows(page, names)
+        if rows and rows[0][0] == name:
+            rows[0][2].update(fields)
+            return rows
+        return [(name, None, fields)]
+
+class LabelledAssetsAdapter(GenericAdapter):
+    """Only accept explicit crore amounts under an exact AMC scheme heading."""
+    amount = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
+    labels = {
+        "aditya birla sun life": r"(AA?UM) as on [A-Za-z]+ \d{1,2}, 20\d\d[ \t]+₹",
+        "groww": r"(AA?UM)\s+`",
+        "abakkus": r"(AA?UM)\s+\(latest month end\)\s*:\s*`",
+        "capitalmind": r"(AA?UM)\s+\(month-end\)\s*₹",
+        "angel one": r"(Month End AUM|Monthly Average AUM):\s*Rs\.",
+        "unifi": r"(AA?UM)\s+\([A-Za-z]+ (?:\d{1,2}, )?20\d\d\)\s*₹",
+        "canara robeco": r"(AA?UM)\s*:\s*\(latest month[^\n]*\n[ \t]*`",
+    }
+
+    def __init__(self, prefix):
+        self.name = prefix
+
+    def rows(self, page, names):
+        heading = re.split(r"\s{2,}", page.strip().partition("\n")[0])[0]
+        name = norm(heading)
+        if name not in names or not name.startswith(self.name + " "):
+            return super().rows(page, names)
+        if self.name == "bajaj finserv":
+            if not re.search(r"\*AUM \(IN ` CRORE\)", page, re.I):
+                return super().rows(page, names)
+            column = page
+            pattern = r"^[ \t]*(Month end AUM|AAUM)[ \t]+" + self.amount + r"(?=\s|$)"
+        elif self.name == "invesco india":
+            cells = (line[:56].strip(" \x03") for line in page.splitlines())
+            column = "\n".join(cell for cell in cells if cell)
+            pattern = (r"^Monthly (AA?UM) as on\n" + self.amount +
+                       r"\n[A-Za-z]+ \d{1,2}, 20\d\d \(Rs\. in Cr\.\)$")
+        else:
+            column = page
+            pattern = (r"^[ \t]*" + self.labels[self.name] + r"[ \t]*" +
+                       self.amount + r"[ \t]+(?:Crores?|Crs?)\.?(?=\s|$)")
+        values = {}
+        for label, value in re.findall(pattern, column, re.I | re.M):
+            key = "aum" if label.lower() in ("aum", "month end aum") else "averageAum"
+            values.setdefault(key, set()).add(float(value.replace(",", "")))
+        fields = {key: {"value":next(iter(v)), "unit":"Cr"} for key,v in values.items() if len(v)==1}
+        if not fields:
+            return super().rows(page, names)
+        # Only read plan values immediately following a Base Expense Ratio header.
+        lines = [line.strip() for line in page.splitlines() if line.strip()]
+        ratios = {}
+        for i,line in enumerate(lines):
+            if not re.match(r"^Base Expense Ratio\b", line, re.I):
+                continue
+            for row in lines[i+1:i+3]:
+                hit = re.match(r"^(Direct|Regular) Plan\s*:?\s*(\d+(?:\.\d+)?)%(?=\s|$)", row, re.I)
+                if hit:
+                    ratios.setdefault(hit[1].lower()+"BER",set()).add(float(hit[2]))
+        fields.update({key:{"value":next(iter(v)), "unit":"%"} for key,v in ratios.items() if len(v)==1})
+        rows = super().rows(page, names)
+        if rows and rows[0][0] == name:
+            rows[0][2].update(fields)
+            return rows
+        return [(name,None,fields)]
+
 ADAPTERS={
+    "mutualfund.adityabirlacapital.com":LabelledAssetsAdapter("aditya birla sun life"),
+    "media.bajajamc.com":LabelledAssetsAdapter("bajaj finserv"),
+    "assets-netstorage.growwmf.in":LabelledAssetsAdapter("groww"),
+    "www.abakkusmf.com":LabelledAssetsAdapter("abakkus"),
+    "capitalmindmf.com":LabelledAssetsAdapter("capitalmind"),
+    "cms.angelonemf.com":LabelledAssetsAdapter("angel one"),
+    "unifimf.com":LabelledAssetsAdapter("unifi"),
+    "www.canararobeco.com":LabelledAssetsAdapter("canara robeco"),
+    "www.invescomutualfund.com":LabelledAssetsAdapter("invesco india"),
+    "vatseelabs-s3.kotakmf.com":MonthlyAssetsAdapter("kotak"),
+    "www.dspim.com":MonthlyAssetsAdapter("dsp"),
     "www.icicipruamc.com":ICICIAdapter(),
     "files.hdfcfund.com":HDFCAdapter(),
     "www.hdfcfund.com":HDFCAdapter(),

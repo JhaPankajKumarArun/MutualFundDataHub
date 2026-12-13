@@ -15,7 +15,7 @@ import requests
 from bs4 import BeautifulSoup
 
 ROOT = Path("data/factsheets/benchmarks.json")
-from factsheet_sources import DIRECTORY, SOURCES, FALLBACKS, is_pdf, dated_pdf, discovery_candidates
+from factsheet_sources import DIRECTORY, SOURCES, FALLBACKS, is_pdf, dated_pdf, discovery_candidates, directory_sources, embedded_pdfs, reporting_month, kotak_publications
 HEADERS = {"User-Agent":"PortfolioManagement public factsheet reader/1.0"}
 def load(url):
     if urlparse(url).scheme != "https": raise ValueError("HTTPS required")
@@ -34,8 +34,28 @@ def norm(s):
 def scheme_name(s):
     return re.sub(r"\s+(?:direct|regular|growth|idcw|dividend)\b.*$","",norm(s))
 def links(url):
-    soup=BeautifulSoup(load(url).text,"html.parser")
-    return [(urljoin(url,a["href"]),a.get_text(" ",strip=True)) for a in soup.select("a[href]")]
+    html = load(url).text
+    soup = BeautifulSoup(html, "html.parser")
+    anchors = [(urljoin(url, a["href"]), a.get_text(" ", strip=True)) for a in soup.select("a[href]")]
+    if urlparse(url).hostname == "www.kotakmf.com":
+        anchors += list(kotak_publications(anchors))
+    known = {u for u, _ in anchors}
+    return anchors + [(u, "") for u in embedded_pdfs(html) if u not in known]
+
+
+def coverage_gaps(universe, schemes, today):
+    previous = today.replace(day=1) - dt.timedelta(days=1)
+    for row in universe:
+        dates = [schemes[c]["verifiedAsOf"] for c in row.pop("_codes") if c in schemes]
+        row["latestReportingDate"] = max(dates, default=None)
+        row["currentCodes"] = sum(d >= previous.isoformat() for d in dates)
+        row["missingCodes"] = row["amfiCodes"] - row["catalogCodes"]
+        row["staleCodes"] = row["catalogCodes"] - row["currentCodes"]
+    return {"targetMonth": previous.isoformat(),
+            "missingAMCs": [r["name"] for r in universe if not r["catalogCodes"]],
+            "staleAMCs": [r["name"] for r in universe if r["catalogCodes"] and not r["currentCodes"]]}
+
+
 def main():
     cache=ROOT.with_name("amfi-nav-catalog.txt")
     try:
@@ -80,14 +100,22 @@ def main():
     pending_checkpoints={}
     initial_checkpoint_count=len(checkpoints)
     pages=set(SOURCES.values()) | set(FALLBACKS)
+    directory = {}
     try:
-        for u,t in links(DIRECTORY):
-            if "factsheet" in (u+" "+t).lower() and urlparse(u).hostname!=urlparse(DIRECTORY).hostname and urlparse(u).scheme=="https":pages.add(u)
+        html = load(DIRECTORY).text
+        directory = directory_sources(html)
+        pages.update(directory.values())
+        for anchor in BeautifulSoup(html, "html.parser").select("a[href]"):
+            u = urljoin(DIRECTORY, anchor["href"])
+            if "factsheet" in (u+" "+anchor.get_text()).lower() and urlparse(u).hostname!=urlparse(DIRECTORY).hostname and urlparse(u).scheme=="https":
+                pages.add(u)
     except requests.RequestException as e:print("Directory unavailable:",e)
+    processed = set()
     found={}
-    report={"sources":[],"documents":[],"acceptedCodes":0,"amfiCatalogStatus":nav_status}
+    report={"directorySources":directory,"sources":[],"documents":[],"acceptedCodes":0,"amfiCatalogStatus":nav_status}
     for url in sorted(pages):
         source={"url":url,"status":"pending","pdfLinks":0,"datedLinks":0,"configuredAMCs":[name for name,source_url in SOURCES.items() if source_url==url]}
+        source["directoryAMCs"] = [name for name, address in directory.items() if address == url]
         report['sources'].append(source)
         try:
             pdfs=[(url,"")] if is_pdf(url) else [(u,t) for u,t in links(url) if is_pdf(u)]
@@ -100,6 +128,7 @@ def main():
             for date,u in sorted(set(dated),reverse=True):
                 historical=date!=newest
                 if date>dt.date.today():continue
+                if (date,u) in processed:continue
                 if historical:
                     if historical_attempts_by_source.get(url,0)>=1:continue
                     document_key=date.isoformat()+"|"+u
@@ -118,7 +147,11 @@ def main():
                         f=Path(tmp)/"factsheet.pdf";f.write_bytes(response.content)
                         content=subprocess.check_output(["pdftotext","-layout",str(f),"-"],timeout=90).decode("utf-8",errors="replace")
                     import calendar
-                    asof=date.replace(day=calendar.monthrange(date.year,date.month)[1]).isoformat()
+                    period = reporting_month(u,date,content)
+                    if period is None:
+                        doc["status"]="unverified_period"
+                        continue
+                    asof=period.replace(day=calendar.monthrange(period.year,period.month)[1]).isoformat()
                     if asof>dt.date.today().isoformat():continue
                     print("PDF:",u,"pages:",len(content.split("\f")),"characters:",len(content),flush=True)
                     # Bounded layout evidence for all accessible AMC documents.
@@ -160,6 +193,7 @@ def main():
                                 codes.add(code)
                                 for key in fields:field_codes.setdefault(key,set()).add(code)
                                 found.setdefault(code,[]).append({"name":value,"isins":isins,"source":u,"verifiedAsOf":asof,"metrics":fields,"metricPages":{k:[{"source":u,"page":page_number}] for k in fields}})
+                    processed.add((date,u))
                     doc.update(status="extracted" if codes else "no_matches",adapter=adapter.name,reportingMonth=asof,distinctSchemes=len(matched_names),candidateCodes=len(codes),fieldCodeCounts={k:len(v) for k,v in field_codes.items()})
                     if historical and codes and coverage:
                         pending_checkpoints[document_key]=(doc,set(codes))
@@ -192,11 +226,15 @@ def main():
             prior["schemes"][code]={**history[latest],"history":history}
             accepted+=1
     print("Extracted candidates:",len(found),"catalog total:",len(prior["schemes"]))
-    report["amcUniverse"]=[{"name":name,"amfiCodes":len(codes),
+    report["amcUniverse"]=[{"name":name,"_codes":codes,"amfiCodes":len(codes),
         "catalogCodes":len(codes & set(prior["schemes"])),
         "candidateCodes":len(codes & set(found)),
         "codesWithMetrics":sum(bool(prior["schemes"].get(code,{}).get("metrics")) for code in codes)}
         for name,codes in sorted(amcs.items())]
+    report["gaps"]=coverage_gaps(report["amcUniverse"],prior["schemes"],dt.date.today())
+    for key in ("missingAMCs","staleAMCs"):
+        if report["gaps"][key]:
+            print("::warning::"+key+" "+", ".join(report["gaps"][key]))
     # Reconcile HDFC against the actual NAV catalog, not a guessed scheme count.
     hdfc_codes=set().union(*(codes for name,codes in amcs.items() if name.casefold().startswith("hdfc ")))
     report["amcSchemeInventory"]={}

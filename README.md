@@ -1,2 +1,17 @@
 # MutualFundDataHub
 Mutual fund data hub
+
+## Monthly fund data
+
+The daily refresh checks AMFI's directory and the configured AMC websites for new factsheets. It keeps earlier snapshots and reports missing AMCs and stale reporting periods in GitHub Actions. Dates indicate the underlying reporting period. PDF extraction requires Poppler and the packages in requirements.txt.
+
+AMFI expense disclosures are collected separately for the preceding month end. A throttled run retains existing disclosures and gives missing AMCs priority on the next run. Some introductory direct TER records came from the public AMFI snapshots in PortfolioManagement commit 808667e. Those records carry the original observation date and source. The production refresh has no dependency on the portfolio repository.
+
+### Published files
+
+* `api/v1/funds/{amfiCode}.json` returns one fund. Check the AMFI code and ISIN before using the data. A record with only expenses has a null latestReportingDate and latest, and empty snapshots. Read expenseHistory separately by observation date.
+* `api/v1/index.json` lists factsheets. `api/v1/expenses-index.json` lists expense disclosures. `api/v1/amcs.json` reports the union of available codes for each AMC.
+* `api/v1/coverage.json` shows discovery failures, missing and stale AMCs, and scheme-level coverage. A single scheme may have multiple AMFI codes. The AMFI universe includes inactive codes.
+* `api/v1/fund-intelligence.json` retains the full factsheet catalog for earlier clients.
+
+Run `python -m unittest discover -s scripts` and `python -m unittest discover -s tests` before building with `python scripts/build_api.py`. For an online refresh run `python scripts/refresh_amc_factsheets.py` and `python scripts/amfi_expenses.py` first.

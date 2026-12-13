@@ -6,6 +6,17 @@ from urllib.parse import urlparse, unquote
 
 DIRECTORY="https://www.amfiindia.com/online-center/download-factsheets"
 SOURCES={
+    "Abakkus":"https://www.abakkusmf.com/factsheet.html",
+    "AlphaGrep":"https://www.alphagrepmf.ai/disclosures",
+    "Angel One":"https://www.angelonemf.com/downloads",
+    "ASK":"https://www.askmutualfund.com/#/downloads",
+    "Capitalmind":"https://capitalmindmf.com/factsheet.html",
+    "Choice":"https://choicemf.com/disclosures/factsheets",
+    "Unifi":"https://unifimf.com/factsheet/",
+    "The Wealth Company":"https://www.wealthcompanyamc.in/literature-forms/scheme-documents/factsheets/",
+    "Carnelian":"https://carnelianmf.com/",
+    "Monarch":"https://monarchamc.in/",
+    "Lakshya":"https://www.lakshyafunds.com/",
     "Aditya Birla Sun Life":"https://mutualfund.adityabirlacapital.com/forms-and-downloads/factsheets",
     "Bajaj Finserv":"https://www.bajajamc.com/downloads?factsheet",
     "Bank of India":"https://www.boimf.in/investor-corner",
@@ -66,7 +77,7 @@ def is_pdf(url):
     return urlparse(url).scheme=="https" and urlparse(url).path.lower().endswith(".pdf")
 def dated_pdf(url,title,today):
     if not is_pdf(url):return None
-    text=re.sub(r"(?<=[a-z])(?=[A-Z])|(?<=[A-Za-z])(?=20\d{2}\b)"," ",title+" "+unquote(urlparse(url).path.rsplit("/",1)[-1]))
+    text=re.sub(r"(?<=[a-z])(?=[A-Z])|(?<=[A-Za-z])(?=20\d{2}(?!\d))|(?<=20\d{2})(?=Factsheet)"," ",title+" "+unquote(urlparse(url).path.rsplit("/",1)[-1]))
     text=re.sub(r"[_-]+"," ",text)
     if not re.search(r"factsheet|fact sheet|the asset as on|\bnippon fs\b",text,re.I) and not re.search(r"/fact[ _-]?sheets?/",unquote(urlparse(url).path),re.I) and not (urlparse(url).hostname=="www.icicipruamc.com" and re.search(r"/Historic Factsheets/",unquote(urlparse(url).path),re.I) and re.search(r"\b(?:prudent|passive simplified)\b",text,re.I)):return None
     dates=set()
@@ -87,6 +98,9 @@ def dated_pdf(url,title,today):
         except ValueError:return None
     if len(dates)!=1:return None
     d=dates.pop()
+    # ABSL's issue dated this month reports the previous month. Confirm in the PDF.
+    if urlparse(url).hostname == "mutualfund.adityabirlacapital.com" and d == today.replace(day=1):
+        return d,url
     return (d,url) if d.replace(day=calendar.monthrange(d.year,d.month)[1])<=today else None
 
 
@@ -103,3 +117,69 @@ def discovery_candidates(pdfs,today):
         elif not matches and re.search(r"fact[\s_-]*sheet",url+" "+" ".join(titles),re.I):
             unknown.append({"url":url,"title":sorted(titles)[0][:200]})
     return sorted(dated),unknown[:12]
+
+
+def directory_sources(html):
+    """AMFI's Next.js page embeds the directory before rendering its links."""
+    import json
+    text = html.replace(r'\"', '"')
+    sources = {}
+    for row in re.split(r'"mf_name"\s*:\s*"', text)[1:]:
+        name = row.partition('"')[0].strip()
+        match = re.search(r'"amc_monthly_mf_factsheets"\s*:\s*("[^"]*")', row)
+        if not match:
+            continue
+        try:
+            url = json.loads(match[1]).strip().rstrip("#")
+            if urlparse(url).scheme == "https" and urlparse(url).hostname:
+                sources[name] = url
+        except ValueError:
+            continue
+    return sources
+
+
+def embedded_pdfs(html):
+    """Read quoted HTTPS PDF URLs in serialized page data without running scripts."""
+    import html as entities
+    text = entities.unescape(html).replace(r'\/', '/').replace(r'\u0026', '&')
+    return sorted(set(re.findall(r"""https://[^"'<>\\\s]+?\.pdf(?:\?[^"'<>\\\s]*)?(?=["'<>\\\s]|$)""", text, re.I)))
+
+
+def reporting_month(url, publication, text):
+    """Some AMCs name the file after the issue month, one month after the data."""
+    host = urlparse(url).hostname
+    if host == "media.bajajamc.com":
+        pattern = r"Data as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+) (20\d\d)"
+    elif host in ("x-docket.360.one", "mutualfund.adityabirlacapital.com"):
+        pattern = r"AUM as on ([A-Za-z]+) (\d{1,2}), (20\d\d)"
+    else:
+        return publication
+    dates = []
+    for a,b,y in re.findall(pattern, text, re.I):
+        day,month = (a,b) if a.isdigit() else (b,a)
+        try:
+            dates.append(dt.datetime.strptime(f"{day} {month} {y}", "%d %B %Y").date())
+        except ValueError:
+            continue
+    if not dates:
+        return None
+    from collections import Counter
+    latest,count = Counter(d.replace(day=1) for d in dates).most_common(1)[0]
+    if count * 2 <= len(dates):
+        return None
+    previous = (publication - dt.timedelta(days=1)).replace(day=1)
+    return latest if latest in (previous,publication) else None
+
+
+def kotak_publications(anchors):
+    """Use only months advertised by Kotak's official flipbook links."""
+    for url,_ in anchors:
+        match = re.fullmatch(r"https://www\.kotakmf\.com/documents/factsheet([a-z]+)(20\d{2})/?", url, re.I)
+        if not match:
+            continue
+        month = match[1].title()
+        if month not in calendar.month_name:
+            continue
+        year = match[2]
+        yield (f"https://vatseelabs-s3.kotakmf.com/FAD/Factsheet/Factsheet-for-{month}-{year}/"
+               f"KotakMFFactsheet{month}{year}.pdf", "")

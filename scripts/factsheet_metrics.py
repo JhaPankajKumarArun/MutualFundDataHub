@@ -5,7 +5,7 @@ def metrics(page):
     """Match explicit labels and units in isolated or multi-column rows."""
     result={}
     for key,(label,unit) in FIELDS.items():
-        prefix=r"(?:^[ \t]*|[ \t]{2,})(?:\d+[.)]?[ \t]+)?(?:"+label+r")"
+        prefix=r"(?:^[ \t]*|(?<![ \t])[ \t]{2,})(?:\d+[.)]?[ \t]+)?(?:"+label+r")"
         num=r"(-?\d+(?:\.\d+)?)"
         end=r"(?=[ \t]*$|[ \t]{2,}\S)"
         suffix=r"[ \t]*:?[ \t]*"+num+r"[ \t]*"+re.escape(unit)
