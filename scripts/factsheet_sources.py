@@ -93,6 +93,14 @@ def dated_pdf(url,title,today):
     if not is_pdf(url):return None
     host = urlparse(url).hostname
     path = unquote(urlparse(url).path)
+    if host == "www.sundarammutual.com":
+        hit = re.fullmatch(r"/uploaddir/consolidated_factsheet/Consolidated_Factsheet_(\d{2})_(20\d{2})_\d+_\d+\.pdf", path, re.I)
+        if hit:
+            month, year = map(int, hit.groups())
+            if not 1 <= month <= 12:
+                return None
+            issue = dt.date(year, month, 1)
+            return (issue, url) if issue <= today else None
     if host == "www.mahindramanulife.com":
         hit = re.fullmatch(r"/digital-factsheet/([A-Za-z]+)-(20\d\d)/PDF/[^/]+\.pdf",path,re.I)
         if not hit:
@@ -206,6 +214,10 @@ def reporting_month(url, publication, text):
         return publication if "MONTHLY FACTSHEET "+expected in " ".join(text[:500].upper().split()) else None
     if host in ("www.miraeassetmf.co.in","carnelianmf.com"):
         pattern = r"(?:Monthly Factsheet|Data) as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+),? (20\d\d)"
+    elif host == "www.sundarammutual.com":
+        if not urlparse(url).path.lower().startswith("/uploaddir/consolidated_factsheet/"):
+            return publication
+        pattern = r"AUM for month ([A-Za-z]+) (\d{1,2}), (20\d\d)"
     elif host == "www.boimf.in":
         pattern = r"All data as on ([A-Za-z]+) (\d{1,2}), (20\d\d)"
     elif host == "media.bajajamc.com":
@@ -222,7 +234,7 @@ def reporting_month(url, publication, text):
     for a,b,y in re.findall(pattern, text, re.I):
         day,month = (a,b) if a.isdigit() else (b,a)
         try:
-            dates.append(dt.datetime.strptime(f"{day} {month} {y}", "%d %B %Y").date())
+            dates.append(dt.datetime.strptime(f"{day} {month[:3]} {y}", "%d %b %Y").date())
         except ValueError:
             continue
     if not dates:

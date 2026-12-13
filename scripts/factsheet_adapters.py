@@ -227,6 +227,7 @@ class LabelledAssetsAdapter(GenericAdapter):
     """Only accept explicit crore amounts under an exact AMC scheme heading."""
     amount = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
     labels = {
+        "sundaram": r"(AA?UM) \(Cr\)[ \t]+[\uf156₹`]",
         "jm": r"(AA?UM) as on [A-Za-z]+ \d{1,2}, 20\d\d[ \t]+Rs\.",
         "bandhan": r"(AA?UM) as on [A-Za-z]+ \d{1,2},[^\n]*\n[ \t]*₹",
         "navi": r"(AA?UM)[ \t]+₹",
@@ -450,6 +451,7 @@ ADAPTERS={
     "d3ce1o48hc5oli.cloudfront.net":UTIAdapter(),
     "mutualfund.adityabirlacapital.com":LabelledAssetsAdapter("aditya birla sun life"),
     "x-docket.360.one":LabelledAssetsAdapter("360 one"),
+    "www.sundarammutual.com":LabelledAssetsAdapter("sundaram"),
     "www.boimf.in":LabelledAssetsAdapter("bank of india"),
     "media.bajajamc.com":LabelledAssetsAdapter("bajaj finserv"),
     "assets-netstorage.growwmf.in":LabelledAssetsAdapter("groww"),

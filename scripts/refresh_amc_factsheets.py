@@ -36,6 +36,24 @@ def scheme_name(s):
     s = re.sub(r"^mahindramanulife\b", "Mahindra Manulife", s, flags=re.I)
     return re.sub(r"\s+(?:direct|regular|growth|idcw|dividend(?! yield\b))\b.*$","",norm(s))
 def links(url):
+    if url == SOURCES.get("Sundaram"):
+        html = load(url).text
+        route = re.search(r'/ajax/Modules_Forms_Download_Downloads,App_Web_[a-z0-9]+\.ashx', html, re.I)
+        if not route:
+            return []
+        issue = dt.date.today().replace(day=1)
+        previous = issue - dt.timedelta(days=1)
+        for month in (issue, previous):
+            response = requests.post(urljoin(url, route[0]) + "?_method=DownloadArchive&_session=no",
+                                     data=f"cat=1\r\nmnth={month:%m/%Y}",
+                                     headers={"Content-Type": "text/plain;charset=UTF-8"}, timeout=20)
+            if not response.ok:
+                continue
+            document = response.text.strip().strip("'\"")
+            if re.fullmatch(r"https://www\.sundarammutual\.com/uploaddir/consolidated_factsheet/[a-z0-9_]+\.pdf",
+                            document, re.I):
+                return [(document, f"Factsheet {month:%B %Y}")]
+        return []
     if url == SOURCES.get("Mirae Asset"):
         response = requests.post("https://www.miraeassetmf.co.in/AjaxService/GetDownloadsData",
             json={"request":{"modulename":"Factsheet","pgno":1,"pgsize":10}}, timeout=(12,35))
@@ -239,6 +257,8 @@ def main():
                             coverage.update(fields.keys())
                             matched_pages+=1
                             for code,isins in names[n]:
+                                if adapter.name == "sundaram" and asof in prior["schemes"].get(code, {}).get("history", {}):
+                                    continue
                                 codes.add(code)
                                 for key in fields:field_codes.setdefault(key,set()).add(code)
                                 found.setdefault(code,[]).append({"name":value,"isins":isins,"source":u,"verifiedAsOf":asof,"metrics":fields,"metricPages":{k:[{"source":u,"page":page_number}] for k in fields}})
@@ -267,6 +287,10 @@ def main():
                 if not fields:
                     continue
                 for code, isins in names.get(scheme_name(name), []):
+                    archived = prior["schemes"].get(code, {}).get("history", {}).get(asof, {})
+                    if "/consolidated_factsheet/" in archived.get("source", "") or any(
+                            row["verifiedAsOf"] == asof for row in found.get(code, [])):
+                        continue
                     found.setdefault(code, []).append({"name": None, "isins": isins,
                         "source": SUNDARAM_FEED, "verifiedAsOf": asof, "metrics": fields})
                     matched.add(code)

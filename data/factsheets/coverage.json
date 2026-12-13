@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 6606,
+  "acceptedCodes": 6618,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -82081,27 +82081,33 @@
         "fieldCoverage": {
           "152673": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152674": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152675": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152676": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152677": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152678": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -82181,47 +82187,58 @@
         "fieldCoverage": {
           "100785": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "100786": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "100787": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "100788": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "100789": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119621": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119622": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119624": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119628": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119630": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119631": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -82286,19 +82303,23 @@
         "fieldCoverage": {
           "149569": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "149570": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "149571": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "149572": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -82343,27 +82364,33 @@
         "fieldCoverage": {
           "109058": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "109059": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "109060": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "109061": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119596": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119597": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -82425,17 +82452,28 @@
           "119602"
         ],
         "fieldCoverage": {
-          "106369": [],
-          "106370": [],
-          "119601": [],
-          "119602": []
+          "106369": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ],
+          "106370": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ],
+          "119601": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ],
+          "119602": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ]
         },
-        "missingCodes": [
-          "106369",
-          "106370",
-          "119601",
-          "119602"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram global brand theme equity active fof"
       },
       {
@@ -82448,19 +82486,23 @@
         "fieldCoverage": {
           "154123": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "154124": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "154125": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "154127": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -82702,17 +82744,28 @@
           "142154"
         ],
         "fieldCoverage": {
-          "142151": [],
-          "142152": [],
-          "142153": [],
-          "142154": []
+          "142151": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ],
+          "142152": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ],
+          "142153": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ],
+          "142154": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ]
         },
-        "missingCodes": [
-          "142151",
-          "142152",
-          "142153",
-          "142154"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram long term tax advantage fund series iii"
       },
       {
@@ -82723,17 +82776,28 @@
           "143080"
         ],
         "fieldCoverage": {
-          "143077": [],
-          "143078": [],
-          "143079": [],
-          "143080": []
+          "143077": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ],
+          "143078": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ],
+          "143079": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ],
+          "143080": [
+            "aum",
+            "averageAum",
+            "equityTurnover"
+          ]
         },
-        "missingCodes": [
-          "143077",
-          "143078",
-          "143079",
-          "143080"
-        ],
+        "missingCodes": [],
         "normalizedName": "sundaram long term tax advantage fund series iv"
       },
       {
@@ -82803,19 +82867,23 @@
         "fieldCoverage": {
           "101538": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "101539": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119581": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119582": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -82843,67 +82911,83 @@
         "fieldCoverage": {
           "145042": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145043": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145044": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145045": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145046": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145047": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145048": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145049": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145050": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145051": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145052": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145053": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145054": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145055": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145056": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "145057": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -82921,27 +83005,33 @@
         "fieldCoverage": {
           "152311": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152312": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152313": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152314": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152315": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "152316": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -82980,27 +83070,33 @@
         "fieldCoverage": {
           "153666": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "153667": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "153668": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "153669": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "153670": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "153671": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -83045,51 +83141,63 @@
         "fieldCoverage": {
           "146953": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146954": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146955": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146956": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146957": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146958": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146959": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146960": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146961": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146962": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146963": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "146964": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -83107,27 +83215,33 @@
         "fieldCoverage": {
           "144834": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "144835": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "144836": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "144837": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "144838": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "144839": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -83226,19 +83340,23 @@
         "fieldCoverage": {
           "100794": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "100795": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119588": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119589": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -83370,19 +83488,23 @@
         "fieldCoverage": {
           "100614": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "101853": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119548": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ],
           "119549": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "equityTurnover"
           ]
         },
         "missingCodes": [],
@@ -98327,14 +98449,14 @@
     },
     {
       "amfiCodes": 277,
-      "candidateCodes": 116,
-      "catalogCodes": 120,
-      "codesWithMetrics": 120,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
-      "missingCodes": 157,
+      "candidateCodes": 128,
+      "catalogCodes": 132,
+      "codesWithMetrics": 132,
+      "currentCodes": 101,
+      "latestReportingDate": "2026-11-30",
+      "missingCodes": 145,
       "name": "Sundaram Mutual Fund",
-      "staleCodes": 120
+      "staleCodes": 31
     },
     {
       "amfiCodes": 407,
@@ -98461,8 +98583,8 @@
     "https://www.taurusmutualfund.com/factsheet",
     "https://www.trustmf.com/downloads?activeTab=factsheets"
   ],
-  "candidateCodes": 6606,
-  "catalogCodes": 7066,
+  "candidateCodes": 6618,
+  "catalogCodes": 7078,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
     "ASK MUTUAL FUND": "https://www.askmutualfund.com/#/downloads",
@@ -102340,6 +102462,20 @@
       "reportingMonth": "2022-05-31",
       "status": "extracted",
       "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+    },
+    {
+      "adapter": "sundaram",
+      "candidateCodes": 101,
+      "distinctSchemes": 16,
+      "fieldCodeCounts": {
+        "aum": 101,
+        "averageAum": 101,
+        "equityTurnover": 101
+      },
+      "historical": false,
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://www.sundarammutual.com/uploaddir/consolidated_factsheet/Consolidated_Factsheet_12_2026_101226_120613.pdf"
     }
   ],
   "gaps": {
@@ -102371,7 +102507,6 @@
       "PGIM India Mutual Fund",
       "Quantum Mutual Fund",
       "SBI Mutual Fund",
-      "Sundaram Mutual Fund",
       "Tata Mutual Fund",
       "Trust Mutual Fund"
     ],
@@ -105391,7 +105526,7 @@
   "hsbcHistoricalCheckpointCount": 72,
   "hsbcHistoricalNewCheckpoints": 0,
   "hsbcHistoricalUncheckpointedAttempts": 6,
-  "runMode": "Combined validated catalog and targeted refresh of DSP official digital factsheets using official downloads. Source diagnostics span multiple runs.",
+  "runMode": "Combined validated catalog and targeted refresh of Sundaram consolidated factsheet using official downloads. Source diagnostics span multiple runs.",
   "sources": [
     {
       "configuredAMCs": [
@@ -107120,23 +107255,6 @@
       "url": "https://www.bajajamc.com/downloads?factsheet"
     },
     {
-      "configuredAMCs": [
-        "Sundaram"
-      ],
-      "datedLinks": 0,
-      "directoryAMCs": [],
-      "errorType": "RequestException",
-      "pdfLinks": 0,
-      "status": "failed",
-      "url": "https://www.sundarammutual.com/Downloads"
-    },
-    {
-      "candidateCodes": 116,
-      "format": "json",
-      "status": "extracted",
-      "url": "https://www.sundarammutual.com/Upload/JSON/Fund_Card_data.json"
-    },
-    {
       "configuredAMCs": [],
       "datedLinks": 1,
       "directoryAMCs": [],
@@ -107172,6 +107290,23 @@
       "format": "digital factsheet",
       "status": "extracted",
       "url": "https://www.dspim.com/fc-api?type=landing-page"
+    },
+    {
+      "configuredAMCs": [
+        "Sundaram"
+      ],
+      "datedLinks": 1,
+      "directoryAMCs": [],
+      "pdfLinks": 2,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.sundarammutual.com/Downloads"
+    },
+    {
+      "candidateCodes": 116,
+      "format": "json",
+      "status": "extracted",
+      "url": "https://www.sundarammutual.com/Upload/JSON/Fund_Card_data.json"
     }
   ],
   "unclassifiedAmfiCodes": 22
