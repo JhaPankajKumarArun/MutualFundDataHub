@@ -15,7 +15,7 @@ import requests
 from bs4 import BeautifulSoup
 
 ROOT = Path("data/factsheets/benchmarks.json")
-from factsheet_sources import DIRECTORY, SOURCES, FALLBACKS, is_pdf, dated_pdf, discovery_candidates, directory_sources, embedded_pdfs, reporting_month, kotak_publications
+from factsheet_sources import DIRECTORY, SOURCES, FALLBACKS, is_pdf, dated_pdf, discovery_candidates, directory_sources, embedded_pdfs, reporting_month, kotak_publications, uti_feed_urls, uti_documents
 HEADERS = {"User-Agent":"PortfolioManagement public factsheet reader/1.0"}
 def load(url):
     if urlparse(url).scheme != "https": raise ValueError("HTTPS required")
@@ -32,7 +32,7 @@ def load(url):
 def norm(s):
     return re.sub(r"[^a-z0-9]+"," ",s.lower()).strip()
 def scheme_name(s):
-    return re.sub(r"\s+(?:direct|regular|growth|idcw|dividend)\b.*$","",norm(s))
+    return re.sub(r"\s+(?:direct|regular|growth|idcw|dividend(?! yield\b))\b.*$","",norm(s))
 def links(url):
     html = load(url).text
     soup = BeautifulSoup(html, "html.parser")
@@ -100,6 +100,11 @@ def main():
     pending_checkpoints={}
     initial_checkpoint_count=len(checkpoints)
     pages=set(SOURCES.values()) | set(FALLBACKS)
+    for feed in uti_feed_urls(dt.date.today()):
+        try:
+            pages.update(uti_documents(load(feed).json()))
+        except (requests.RequestException, ValueError, AttributeError, TypeError) as exc:
+            print("::warning::UTI Fund Watch feed unavailable", feed, type(exc).__name__)
     directory = {}
     try:
         html = load(DIRECTORY).text

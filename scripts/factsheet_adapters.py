@@ -282,7 +282,45 @@ class LabelledAssetsAdapter(GenericAdapter):
             return rows
         return [(name,None,fields)]
 
+class UTIAdapter(GenericAdapter):
+    name = "uti"
+
+    def rows(self, page, names):
+        lines = [line.strip() for line in page.splitlines() if line.strip()]
+        if not lines:
+            return []
+        offset = int(lines[0] == "Category" and len(lines)>1)
+        heading = re.sub(r"^UTI\s+", "UTI ", lines[offset])
+        heading = re.split(r"\s{2,}|\s+\(erstwhile\b", heading, flags=re.I)[0]
+        if offset:
+            heading = re.sub(r" (?:Sectoral|Thematic|Income Plus Arbitrage|Other Schemes -|Exchange Traded|Fund of Fund)$", "", heading)
+        name = norm(heading)
+        if name not in names:
+            name = re.sub(r"\bnifty(?=200\b)", "nifty ", name)
+        if not name.startswith("uti ") or name not in names:
+            return []
+        if not re.search(r"Fund AUM/Folio as on", page, re.I):
+            return []
+        fields = {}
+        for key,label in (("aum","Closing AUM"), ("averageAum","Fund Size Monthly Average")):
+            hits = re.findall(r"^[ \t]*"+label+r"[ \t]*:[ \t]*[`₹][ \t]*(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?[ \t]+Crore\b",page,re.I|re.M)
+            if len(hits)==1:
+                whole,frac=hits[0]
+                fields[key]={"value":float(whole.replace(",","")+frac),"unit":"Cr"}
+        if not fields:
+            return []
+        column = [line[:55].strip() for line in page.splitlines() if line[:55].strip()]
+        headers = [i for i,line in enumerate(column) if line.startswith("Month-end Total Expense Ratio (%)")]
+        if len(headers)==1:
+            for line in column[headers[0]+1:headers[0]+3]:
+                hit = re.fullmatch(r"(Regular|Direct)\s*:\s*(\d+(?:\.\d+)?)",line)
+                if hit and 0 < float(hit[2]) <= 10:
+                    fields[hit[1].lower()+"TER"]={"value":float(hit[2]),"unit":"%"}
+        return [(name,None,fields)]
+
+
 ADAPTERS={
+    "d3ce1o48hc5oli.cloudfront.net":UTIAdapter(),
     "mutualfund.adityabirlacapital.com":LabelledAssetsAdapter("aditya birla sun life"),
     "media.bajajamc.com":LabelledAssetsAdapter("bajaj finserv"),
     "assets-netstorage.growwmf.in":LabelledAssetsAdapter("groww"),

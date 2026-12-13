@@ -127,3 +127,28 @@ class SourceTests(unittest.TestCase):
         links=[("https://www.kotakmf.com/documents/factsheetnovember2026",""),
                ("https://other.example/documents/factsheetnovember2026","")]
         self.assertEqual(list(kotak_publications(links)),[(FALLBACKS[0],"")])
+
+    def test_uti_fund_watch(self):
+        from factsheet_sources import uti_feed_urls, uti_documents, reporting_month
+        from refresh_amc_factsheets import scheme_name
+        url="https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-12/uti_fund_watch_active_december_2026.pdf?VersionId=x"
+        self.assertIn("year=2026&month=December",list(uti_feed_urls(date(2027,1,2)))[1])
+        self.assertEqual(list(uti_documents({"rows":[{"doc":url},{"doc":url.replace("2026-12","2026-11")}]})),[url])
+        month = dated_pdf(url,"",date(2026,12,13))[0]
+        page = """Category
+UTI DIVIDEND YIELD FUND Thematic
+Fund AUM/Folio as on 30th November, 2026
+Fund Size Monthly Average : ` 12,442.10 Crore
+Closing AUM : ` 12,891.62 Crore
+Month-end Total Expense Ratio (%)*
+Regular : 1.85
+Direct : 1.00"""
+        self.assertEqual(reporting_month(url,month,page),date(2026,11,1))
+        self.assertIsNone(reporting_month(url,month,page.replace("November","October")))
+        name=scheme_name("UTI - Dividend Yield Fund")
+        self.assertEqual(name,"uti dividend yield fund")
+        fields=adapter_for(url).rows(page,{name})[0][2]
+        self.assertEqual(fields["aum"]["value"],12891.62)
+        self.assertEqual(fields["averageAum"]["value"],12442.10)
+        self.assertEqual(fields["directTER"]["value"],1.0)
+        self.assertFalse(adapter_for(url).rows(page,{"uti"}))

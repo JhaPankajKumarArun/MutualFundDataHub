@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 3942,
+  "acceptedCodes": 4311,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -79586,10 +79586,6 @@
     "UTI Mutual Fund": [
       {
         "amfiCodes": [
-          "103025",
-          "103026",
-          "120749",
-          "120750",
           "148104",
           "148105",
           "148106",
@@ -79600,10 +79596,6 @@
           "148115"
         ],
         "fieldCoverage": {
-          "103025": [],
-          "103026": [],
-          "120749": [],
-          "120750": [],
           "148104": [],
           "148105": [],
           "148106": [],
@@ -79614,10 +79606,6 @@
           "148115": []
         },
         "missingCodes": [
-          "103025",
-          "103026",
-          "120749",
-          "120750",
           "148104",
           "148105",
           "148106",
@@ -79643,29 +79631,68 @@
           "150424"
         ],
         "fieldCoverage": {
-          "150409": [],
-          "150410": [],
-          "150411": [],
-          "150412": [],
-          "150415": [],
-          "150416": [],
-          "150419": [],
-          "150420": [],
-          "150423": [],
-          "150424": []
+          "150409": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150410": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150411": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150412": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150415": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150416": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150419": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150420": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150423": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150424": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "150409",
-          "150410",
-          "150411",
-          "150412",
-          "150415",
-          "150416",
-          "150419",
-          "150420",
-          "150423",
-          "150424"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti 10 year constant maturity gilt fund"
       },
       {
@@ -79676,17 +79703,32 @@
           "120674"
         ],
         "fieldCoverage": {
-          "100684": [],
-          "100685": [],
-          "120673": [],
-          "120674": []
+          "100684": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100685": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120673": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120674": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100684",
-          "100685",
-          "120673",
-          "120674"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti aggressive hybrid fund"
       },
       {
@@ -79721,17 +79763,32 @@
           "120796"
         ],
         "fieldCoverage": {
-          "104074": [],
-          "104075": [],
-          "120795": [],
-          "120796": []
+          "104074": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "104075": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120795": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120796": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "104074",
-          "104075",
-          "120795",
-          "120796"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti arbitrage fund"
       },
       {
@@ -79742,17 +79799,32 @@
           "151885"
         ],
         "fieldCoverage": {
-          "151882": [],
-          "151883": [],
-          "151884": [],
-          "151885": []
+          "151882": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151883": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151884": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151885": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "151882",
-          "151883",
-          "151884",
-          "151885"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti balanced advantage fund"
       },
       {
@@ -79763,17 +79835,32 @@
           "154631"
         ],
         "fieldCoverage": {
-          "154628": [],
-          "154629": [],
-          "154630": [],
-          "154631": []
+          "154628": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154629": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154630": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154631": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "154628",
-          "154629",
-          "154630",
-          "154631"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti balanced hybrid fund"
       },
       {
@@ -79813,33 +79900,80 @@
           "141375"
         ],
         "fieldCoverage": {
-          "126939": [],
-          "126940": [],
-          "126941": [],
-          "126942": [],
-          "133971": [],
-          "133972": [],
-          "134026": [],
-          "136110": [],
-          "139407": [],
-          "140116": [],
-          "140135": [],
-          "141375": []
+          "126939": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "126940": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "126941": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "126942": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133971": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133972": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "134026": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "136110": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "139407": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "140116": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "140135": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "141375": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "126939",
-          "126940",
-          "126941",
-          "126942",
-          "133971",
-          "133972",
-          "134026",
-          "136110",
-          "139407",
-          "140116",
-          "140135",
-          "141375"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti banking psu debt fund"
       },
       {
@@ -79887,13 +80021,20 @@
           "151764"
         ],
         "fieldCoverage": {
-          "151763": [],
-          "151764": []
+          "151763": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151764": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "151763",
-          "151764"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti bse housing index fund"
       },
       {
@@ -79901,11 +80042,12 @@
           "154698"
         ],
         "fieldCoverage": {
-          "154698": []
+          "154698": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "154698"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti bse india sector leaders exchange traded fund"
       },
       {
@@ -79914,13 +80056,20 @@
           "154700"
         ],
         "fieldCoverage": {
-          "154699": [],
-          "154700": []
+          "154699": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154700": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "154699",
-          "154700"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti bse india sector leaders index fund"
       },
       {
@@ -79929,13 +80078,20 @@
           "149881"
         ],
         "fieldCoverage": {
-          "149880": [],
-          "149881": []
+          "149880": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "149881": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "149880",
-          "149881"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti bse low volatility index fund"
       },
       {
@@ -79943,11 +80099,12 @@
           "135321"
         ],
         "fieldCoverage": {
-          "135321": []
+          "135321": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "135321"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti bse sensex etf"
       },
       {
@@ -79956,13 +80113,20 @@
           "149803"
         ],
         "fieldCoverage": {
-          "149802": [],
-          "149803": []
+          "149802": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "149803": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "149802",
-          "149803"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti bse sensex index fund"
       },
       {
@@ -80132,17 +80296,32 @@
           "120725"
         ],
         "fieldCoverage": {
-          "102266": [],
-          "102267": [],
-          "120724": [],
-          "120725": []
+          "102266": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102267": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120724": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120725": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "102266",
-          "102267",
-          "120724",
-          "120725"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti children s equity fund"
       },
       {
@@ -80172,25 +80351,56 @@
           "120790"
         ],
         "fieldCoverage": {
-          "102533": [],
-          "102534": [],
-          "102535": [],
-          "102536": [],
-          "120778": [],
-          "120779": [],
-          "120789": [],
-          "120790": []
+          "102533": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102534": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102535": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102536": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120778": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120779": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120789": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120790": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "102533",
-          "102534",
-          "102535",
-          "102536",
-          "120778",
-          "120779",
-          "120789",
-          "120790"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti conservative hybrid fund"
       },
       {
@@ -80207,29 +80417,68 @@
           "144346"
         ],
         "fieldCoverage": {
-          "144337": [],
-          "144338": [],
-          "144339": [],
-          "144340": [],
-          "144341": [],
-          "144342": [],
-          "144343": [],
-          "144344": [],
-          "144345": [],
-          "144346": []
+          "144337": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144338": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144339": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144340": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144341": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144342": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144343": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144344": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144345": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144346": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "144337",
-          "144338",
-          "144339",
-          "144340",
-          "144341",
-          "144342",
-          "144343",
-          "144344",
-          "144345",
-          "144346"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti corporate bond fund"
       },
       {
@@ -80248,33 +80497,80 @@
           "136302"
         ],
         "fieldCoverage": {
-          "117981": [],
-          "117982": [],
-          "120764": [],
-          "120765": [],
-          "131418": [],
-          "131419": [],
-          "133344": [],
-          "135051": [],
-          "135290": [],
-          "135418": [],
-          "135419": [],
-          "136302": []
+          "117981": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "117982": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120764": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120765": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131418": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131419": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133344": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135051": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135290": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135418": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135419": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "136302": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "117981",
-          "117982",
-          "120764",
-          "120765",
-          "131418",
-          "131419",
-          "133344",
-          "135051",
-          "135290",
-          "135418",
-          "135419",
-          "136302"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti credit risk fund"
       },
       {
@@ -80463,13 +80759,20 @@
           "151185"
         ],
         "fieldCoverage": {
-          "151184": [],
-          "151185": []
+          "151184": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151185": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "151184",
-          "151185"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti crisil sdl maturity april 2033 index fund"
       },
       {
@@ -80478,14 +80781,57 @@
           "151239"
         ],
         "fieldCoverage": {
-          "151238": [],
-          "151239": []
+          "151238": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151239": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "151238",
-          "151239"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti crisil sdl maturity june 2027 index fund"
+      },
+      {
+        "amfiCodes": [
+          "103025",
+          "103026",
+          "120749",
+          "120750"
+        ],
+        "fieldCoverage": {
+          "103025": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "103026": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120749": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120750": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
+        },
+        "missingCodes": [],
+        "normalizedName": "uti dividend yield fund"
       },
       {
         "amfiCodes": [
@@ -80771,29 +81117,48 @@
           "139181"
         ],
         "fieldCoverage": {
-          "113077": [],
-          "113078": [],
-          "120762": [],
-          "120763": [],
-          "133180": [],
-          "133852": [],
-          "134788": [],
-          "135336": [],
-          "135536": [],
-          "139181": []
+          "113077": [
+            "aum",
+            "averageAum"
+          ],
+          "113078": [
+            "aum",
+            "averageAum"
+          ],
+          "120762": [
+            "aum",
+            "averageAum"
+          ],
+          "120763": [
+            "aum",
+            "averageAum"
+          ],
+          "133180": [
+            "aum",
+            "averageAum"
+          ],
+          "133852": [
+            "aum",
+            "averageAum"
+          ],
+          "134788": [
+            "aum",
+            "averageAum"
+          ],
+          "135336": [
+            "aum",
+            "averageAum"
+          ],
+          "135536": [
+            "aum",
+            "averageAum"
+          ],
+          "139181": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "113077",
-          "113078",
-          "120762",
-          "120763",
-          "133180",
-          "133852",
-          "134788",
-          "135336",
-          "135536",
-          "139181"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti dynamic term fund"
       },
       {
@@ -80804,17 +81169,32 @@
           "120715"
         ],
         "fieldCoverage": {
-          "100820": [],
-          "100821": [],
-          "120714": [],
-          "120715": []
+          "100820": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100821": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120714": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120715": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100820",
-          "100821",
-          "120714",
-          "120715"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti elss tax saver fund"
       },
       {
@@ -80829,25 +81209,56 @@
           "144491"
         ],
         "fieldCoverage": {
-          "144484": [],
-          "144485": [],
-          "144486": [],
-          "144487": [],
-          "144488": [],
-          "144489": [],
-          "144490": [],
-          "144491": []
+          "144484": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144485": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144486": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144487": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144488": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144489": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144490": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144491": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "144484",
-          "144485",
-          "144486",
-          "144487",
-          "144488",
-          "144489",
-          "144490",
-          "144491"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti equity savings fund"
       },
       {
@@ -81056,17 +81467,32 @@
           "154869"
         ],
         "fieldCoverage": {
-          "154866": [],
-          "154867": [],
-          "154868": [],
-          "154869": []
+          "154866": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154867": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154868": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154869": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "154866",
-          "154867",
-          "154868",
-          "154869"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti financial services debt fund"
       },
       {
@@ -82589,17 +83015,32 @@
           "120663"
         ],
         "fieldCoverage": {
-          "100668": [],
-          "100669": [],
-          "120662": [],
-          "120663": []
+          "100668": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100669": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120662": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120663": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100668",
-          "100669",
-          "120662",
-          "120663"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti flexi cap fund"
       },
       {
@@ -82616,29 +83057,68 @@
           "145296"
         ],
         "fieldCoverage": {
-          "145287": [],
-          "145288": [],
-          "145289": [],
-          "145290": [],
-          "145291": [],
-          "145292": [],
-          "145293": [],
-          "145294": [],
-          "145295": [],
-          "145296": []
+          "145287": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "145288": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "145289": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "145290": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "145291": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "145292": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "145293": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "145294": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "145295": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "145296": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "145287",
-          "145288",
-          "145289",
-          "145290",
-          "145291",
-          "145292",
-          "145293",
-          "145294",
-          "145295",
-          "145296"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti floating interest rates fund"
       },
       {
@@ -82649,17 +83129,32 @@
           "149093"
         ],
         "fieldCoverage": {
-          "149090": [],
-          "149091": [],
-          "149092": [],
-          "149093": []
+          "149090": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "149091": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "149092": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "149093": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "149090",
-          "149091",
-          "149092",
-          "149093"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti focused fund 30 stocks"
       },
       {
@@ -84164,23 +84659,50 @@
           "120792"
         ],
         "fieldCoverage": {
-          "102509": [],
-          "102510": [],
-          "102511": [],
-          "102512": [],
-          "102514": [],
-          "120791": [],
-          "120792": []
+          "102509": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102510": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102511": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102512": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102514": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120791": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120792": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "102509",
-          "102510",
-          "102511",
-          "102512",
-          "102514",
-          "120791",
-          "120792"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti gilt fund"
       },
       {
@@ -84189,13 +84711,20 @@
           "150715"
         ],
         "fieldCoverage": {
-          "150714": [],
-          "150715": []
+          "150714": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150715": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "150714",
-          "150715"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti gold etf fund of fund"
       },
       {
@@ -84218,17 +84747,32 @@
           "120783"
         ],
         "fieldCoverage": {
-          "100806": [],
-          "100807": [],
-          "120782": [],
-          "120783": []
+          "100806": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100807": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120782": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120783": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100806",
-          "100807",
-          "120782",
-          "120783"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti healthcare fund"
       },
       {
@@ -84237,13 +84781,20 @@
           "153442"
         ],
         "fieldCoverage": {
-          "153441": [],
-          "153442": []
+          "153441": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "153442": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "153441",
-          "153442"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti income plus arbitrage active fund of fund"
       },
       {
@@ -84254,17 +84805,32 @@
           "120781"
         ],
         "fieldCoverage": {
-          "106425": [],
-          "106426": [],
-          "120780": [],
-          "120781": []
+          "106425": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "106426": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120780": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120781": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "106425",
-          "106426",
-          "120780",
-          "120781"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti india consumer fund"
       },
       {
@@ -84275,17 +84841,32 @@
           "120729"
         ],
         "fieldCoverage": {
-          "102395": [],
-          "102396": [],
-          "120728": [],
-          "120729": []
+          "102395": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102396": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120728": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120729": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "102395",
-          "102396",
-          "120728",
-          "120729"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti infrastructure fund"
       },
       {
@@ -84296,17 +84877,32 @@
           "152089"
         ],
         "fieldCoverage": {
-          "152086": [],
-          "152087": [],
-          "152088": [],
-          "152089": []
+          "152086": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "152087": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "152088": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "152089": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "152086",
-          "152087",
-          "152088",
-          "152089"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti innovation fund"
       },
       {
@@ -84317,17 +84913,32 @@
           "120657"
         ],
         "fieldCoverage": {
-          "100650": [],
-          "100651": [],
-          "120656": [],
-          "120657": []
+          "100650": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100651": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120656": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120657": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100650",
-          "100651",
-          "120656",
-          "120657"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti large cap fund"
       },
       {
@@ -84338,17 +84949,32 @@
           "120665"
         ],
         "fieldCoverage": {
-          "100663": [],
-          "100664": [],
-          "120664": [],
-          "120665": []
+          "100663": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100664": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120664": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120665": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100663",
-          "100664",
-          "120664",
-          "120665"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti large mid cap fund"
       },
       {
@@ -84376,51 +85002,134 @@
           "144475"
         ],
         "fieldCoverage": {
-          "102007": [],
-          "102008": [],
-          "102009": [],
-          "102010": [],
-          "102011": [],
-          "102012": [],
-          "102013": [],
-          "120304": [],
-          "120558": [],
-          "120777": [],
-          "120794": [],
-          "133973": [],
-          "134427": [],
-          "135721": [],
-          "139838": [],
-          "140024": [],
-          "140504": [],
-          "140517": [],
-          "140913": [],
-          "141768": [],
-          "144475": []
+          "102007": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102008": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102009": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102010": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102011": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102012": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102013": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120304": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120558": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120777": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120794": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133973": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "134427": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135721": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "139838": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "140024": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "140504": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "140517": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "140913": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "141768": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "144475": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "102007",
-          "102008",
-          "102009",
-          "102010",
-          "102011",
-          "102012",
-          "102013",
-          "120304",
-          "120558",
-          "120777",
-          "120794",
-          "133973",
-          "134427",
-          "135721",
-          "139838",
-          "140024",
-          "140504",
-          "140517",
-          "140913",
-          "141768",
-          "144475"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti liquid fund"
       },
       {
@@ -84542,29 +85251,68 @@
           "151532"
         ],
         "fieldCoverage": {
-          "151523": [],
-          "151524": [],
-          "151525": [],
-          "151526": [],
-          "151527": [],
-          "151528": [],
-          "151529": [],
-          "151530": [],
-          "151531": [],
-          "151532": []
+          "151523": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151524": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151525": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151526": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151527": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151528": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151529": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151530": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151531": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151532": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "151523",
-          "151524",
-          "151525",
-          "151526",
-          "151527",
-          "151528",
-          "151529",
-          "151530",
-          "151531",
-          "151532"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti long term fund"
       },
       {
@@ -84773,29 +85521,68 @@
           "139339"
         ],
         "fieldCoverage": {
-          "100741": [],
-          "100742": [],
-          "120689": [],
-          "120690": [],
-          "133280": [],
-          "133869": [],
-          "133872": [],
-          "134998": [],
-          "135581": [],
-          "139339": []
+          "100741": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100742": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120689": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120690": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133280": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133869": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133872": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "134998": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135581": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "139339": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100741",
-          "100742",
-          "120689",
-          "120690",
-          "133280",
-          "133869",
-          "133872",
-          "134998",
-          "135581",
-          "139339"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti medium to long term fund"
       },
       {
@@ -84806,17 +85593,32 @@
           "120727"
         ],
         "fieldCoverage": {
-          "102393": [],
-          "102394": [],
-          "120726": [],
-          "120727": []
+          "102393": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102394": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120726": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120727": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "102393",
-          "102394",
-          "120726",
-          "120727"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti mid cap fund"
       },
       {
@@ -84827,17 +85629,32 @@
           "120682"
         ],
         "fieldCoverage": {
-          "100739": [],
-          "100740": [],
-          "120681": [],
-          "120682": []
+          "100739": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100740": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120681": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120682": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100739",
-          "100740",
-          "120681",
-          "120682"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti mnc fund"
       },
       {
@@ -84865,51 +85682,134 @@
           "143125"
         ],
         "fieldCoverage": {
-          "100723": [],
-          "100724": [],
-          "100725": [],
-          "112076": [],
-          "112077": [],
-          "112635": [],
-          "120299": [],
-          "120772": [],
-          "120793": [],
-          "133387": [],
-          "133484": [],
-          "134763": [],
-          "134972": [],
-          "134973": [],
-          "135371": [],
-          "135606": [],
-          "139236": [],
-          "139646": [],
-          "140023": [],
-          "142249": [],
-          "143125": []
+          "100723": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100724": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100725": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "112076": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "112077": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "112635": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120299": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120772": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120793": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133387": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133484": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "134763": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "134972": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "134973": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135371": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135606": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "139236": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "139646": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "140023": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "142249": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "143125": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100723",
-          "100724",
-          "100725",
-          "112076",
-          "112077",
-          "112635",
-          "120299",
-          "120772",
-          "120793",
-          "133387",
-          "133484",
-          "134763",
-          "134972",
-          "134973",
-          "135371",
-          "135606",
-          "139236",
-          "139646",
-          "140023",
-          "142249",
-          "143125"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti money market fund"
       },
       {
@@ -84920,17 +85820,32 @@
           "120761"
         ],
         "fieldCoverage": {
-          "111599": [],
-          "111602": [],
-          "120760": [],
-          "120761": []
+          "111599": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "111602": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120760": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120761": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "111599",
-          "111602",
-          "120760",
-          "120761"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti multi asset allocation fund"
       },
       {
@@ -84939,13 +85854,20 @@
           "153516"
         ],
         "fieldCoverage": {
-          "153515": [],
-          "153516": []
+          "153515": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "153516": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "153515",
-          "153516"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti multi cap fund"
       },
       {
@@ -84953,11 +85875,12 @@
           "152369"
         ],
         "fieldCoverage": {
-          "152369": []
+          "152369": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "152369"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty 10 yr benchmark g sec etf"
       },
       {
@@ -84978,13 +85901,20 @@
           "148704"
         ],
         "fieldCoverage": {
-          "148703": [],
-          "148704": []
+          "148703": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "148704": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "148703",
-          "148704"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty 200 momentum 30 index fund"
       },
       {
@@ -84993,13 +85923,20 @@
           "152859"
         ],
         "fieldCoverage": {
-          "152858": [],
-          "152859": []
+          "152858": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "152859": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "152858",
-          "152859"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty 200 quality 30 index fund"
       },
       {
@@ -85007,11 +85944,12 @@
           "152368"
         ],
         "fieldCoverage": {
-          "152368": []
+          "152368": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "152368"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty 5 yr benchmark g sec etf"
       },
       {
@@ -85019,11 +85957,12 @@
           "135320"
         ],
         "fieldCoverage": {
-          "135320": []
+          "135320": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "135320"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty 50 etf"
       },
       {
@@ -85034,17 +85973,32 @@
           "120717"
         ],
         "fieldCoverage": {
-          "100822": [],
-          "100823": [],
-          "120716": [],
-          "120717": []
+          "100822": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100823": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120716": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120717": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100822",
-          "100823",
-          "120716",
-          "120717"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty 50 index fund"
       },
       {
@@ -85052,11 +86006,12 @@
           "154602"
         ],
         "fieldCoverage": {
-          "154602": []
+          "154602": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "154602"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty 500 exchange traded fund"
       },
       {
@@ -85065,13 +86020,20 @@
           "154604"
         ],
         "fieldCoverage": {
-          "154603": [],
-          "154604": []
+          "154603": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154604": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "154603",
-          "154604"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty 500 index fund"
       },
       {
@@ -85080,13 +86042,20 @@
           "151739"
         ],
         "fieldCoverage": {
-          "151738": [],
-          "151739": []
+          "151738": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151739": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "151738",
-          "151739"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty 500 value 50 index fund"
       },
       {
@@ -85095,13 +86064,20 @@
           "153087"
         ],
         "fieldCoverage": {
-          "153086": [],
-          "153087": []
+          "153086": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "153087": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "153086",
-          "153087"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty alpha low volatility 30 index fund"
       },
       {
@@ -85109,11 +86085,12 @@
           "148173"
         ],
         "fieldCoverage": {
-          "148173": []
+          "148173": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "148173"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty bank etf"
       },
       {
@@ -85122,13 +86099,20 @@
           "153271"
         ],
         "fieldCoverage": {
-          "153270": [],
-          "153271": []
+          "153270": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "153271": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "153270",
-          "153271"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty india manufacturing index fund"
       },
       {
@@ -85137,13 +86121,20 @@
           "154856"
         ],
         "fieldCoverage": {
-          "154855": [],
-          "154856": []
+          "154855": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154856": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "154855",
-          "154856"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty india new age consumption index fund"
       },
       {
@@ -85151,11 +86142,12 @@
           "152355"
         ],
         "fieldCoverage": {
-          "152355": []
+          "152355": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "152355"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty it etf"
       },
       {
@@ -85176,13 +86168,20 @@
           "153089"
         ],
         "fieldCoverage": {
-          "153088": [],
-          "153089": []
+          "153088": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "153089": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "153088",
-          "153089"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty midcap 150 index fund"
       },
       {
@@ -85191,13 +86190,20 @@
           "150313"
         ],
         "fieldCoverage": {
-          "150312": [],
-          "150313": []
+          "150312": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "150313": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "150312",
-          "150313"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty midcap 150 quality 50 index fund"
       },
       {
@@ -85233,13 +86239,20 @@
           "143341"
         ],
         "fieldCoverage": {
-          "143340": [],
-          "143341": []
+          "143340": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "143341": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "143340",
-          "143341"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty next 50 index fund"
       },
       {
@@ -85248,13 +86261,20 @@
           "152865"
         ],
         "fieldCoverage": {
-          "152864": [],
-          "152865": []
+          "152864": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "152865": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "152864",
-          "152865"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty private bank index fund"
       },
       {
@@ -85278,13 +86298,20 @@
           "151488"
         ],
         "fieldCoverage": {
-          "151487": [],
-          "151488": []
+          "151487": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151488": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "151487",
-          "151488"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty sdl plus aaa psu bond apr 2028 75 25 index fund"
       },
       {
@@ -85293,13 +86320,20 @@
           "151762"
         ],
         "fieldCoverage": {
-          "151761": [],
-          "151762": []
+          "151761": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151762": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "151761",
-          "151762"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty50 equal weight index fund"
       },
       {
@@ -85308,13 +86342,20 @@
           "154198"
         ],
         "fieldCoverage": {
-          "154197": [],
-          "154198": []
+          "154197": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "154198": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "154197",
-          "154198"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti nifty500 shariah index fund"
       },
       {
@@ -85327,21 +86368,44 @@
           "124266"
         ],
         "fieldCoverage": {
-          "100813": [],
-          "100814": [],
-          "120785": [],
-          "120786": [],
-          "124265": [],
-          "124266": []
+          "100813": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "100814": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120785": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120786": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "124265": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "124266": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100813",
-          "100814",
-          "120785",
-          "120786",
-          "124265",
-          "124266"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti overnight fund"
       },
       {
@@ -85350,13 +86414,20 @@
           "153205"
         ],
         "fieldCoverage": {
-          "153204": [],
-          "153205": []
+          "153204": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "153205": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "153204",
-          "153205"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti quant fund"
       },
       {
@@ -85428,13 +86499,20 @@
           "120766"
         ],
         "fieldCoverage": {
-          "100682": [],
-          "120766": []
+          "100682": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120766": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100682",
-          "120766"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti retirement fund"
       },
       {
@@ -85455,37 +86533,92 @@
           "135497"
         ],
         "fieldCoverage": {
-          "106383": [],
-          "106384": [],
-          "106624": [],
-          "106980": [],
-          "120718": [],
-          "120719": [],
-          "124962": [],
-          "125045": [],
-          "131424": [],
-          "131425": [],
-          "131547": [],
-          "131548": [],
-          "134517": [],
-          "135497": []
+          "106383": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "106384": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "106624": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "106980": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120718": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120719": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "124962": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "125045": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131424": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131425": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131547": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131548": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "134517": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135497": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "106383",
-          "106384",
-          "106624",
-          "106980",
-          "120718",
-          "120719",
-          "124962",
-          "125045",
-          "131424",
-          "131425",
-          "131547",
-          "131548",
-          "134517",
-          "135497"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti short term fund"
       },
       {
@@ -85494,13 +86627,20 @@
           "151732"
         ],
         "fieldCoverage": {
-          "151731": [],
-          "151732": []
+          "151731": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "151732": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "151731",
-          "151732"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti silver etf fund of fund"
       },
       {
@@ -85523,17 +86663,32 @@
           "148619"
         ],
         "fieldCoverage": {
-          "148616": [],
-          "148617": [],
-          "148618": [],
-          "148619": []
+          "148616": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "148617": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "148618": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "148619": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "148616",
-          "148617",
-          "148618",
-          "148619"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti small cap fund"
       },
       {
@@ -85544,17 +86699,32 @@
           "120731"
         ],
         "fieldCoverage": {
-          "102397": [],
-          "102398": [],
-          "120730": [],
-          "120731": []
+          "102397": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102398": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120730": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120731": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "102397",
-          "102398",
-          "120730",
-          "120731"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti transportation and logistics fund"
       },
       {
@@ -85581,49 +86751,128 @@
           "147128"
         ],
         "fieldCoverage": {
-          "102531": [],
-          "102532": [],
-          "109501": [],
-          "112082": [],
-          "112083": [],
-          "120744": [],
-          "120745": [],
-          "120746": [],
-          "121891": [],
-          "121892": [],
-          "131444": [],
-          "131445": [],
-          "131511": [],
-          "131512": [],
-          "133059": [],
-          "133873": [],
-          "134484": [],
-          "134799": [],
-          "139568": [],
-          "147128": []
+          "102531": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102532": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "109501": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "112082": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "112083": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120744": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120745": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120746": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "121891": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "121892": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131444": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131445": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131511": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "131512": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133059": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133873": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "134484": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "134799": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "139568": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "147128": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "102531",
-          "102532",
-          "109501",
-          "112082",
-          "112083",
-          "120744",
-          "120745",
-          "120746",
-          "121891",
-          "121892",
-          "131444",
-          "131445",
-          "131511",
-          "131512",
-          "133059",
-          "133873",
-          "134484",
-          "134799",
-          "139568",
-          "147128"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti ultra short term fund"
       },
       {
@@ -85656,61 +86905,164 @@
           "141958"
         ],
         "fieldCoverage": {
-          "102538": [],
-          "102539": [],
-          "102540": [],
-          "102541": [],
-          "102544": [],
-          "102545": [],
-          "105578": [],
-          "105605": [],
-          "105627": [],
-          "105658": [],
-          "105659": [],
-          "105670": [],
-          "115483": [],
-          "120734": [],
-          "120735": [],
-          "120736": [],
-          "120737": [],
-          "120738": [],
-          "120739": [],
-          "133127": [],
-          "133130": [],
-          "133469": [],
-          "133733": [],
-          "135191": [],
-          "136345": [],
-          "141958": []
+          "102538": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102539": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102540": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102541": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102544": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "102545": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "105578": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "105605": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "105627": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "105658": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "105659": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "105670": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "115483": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120734": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120735": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120736": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120737": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120738": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120739": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133127": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133130": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133469": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "133733": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "135191": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "136345": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "141958": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "102538",
-          "102539",
-          "102540",
-          "102541",
-          "102544",
-          "102545",
-          "105578",
-          "105605",
-          "105627",
-          "105658",
-          "105659",
-          "105670",
-          "115483",
-          "120734",
-          "120735",
-          "120736",
-          "120737",
-          "120738",
-          "120739",
-          "133127",
-          "133130",
-          "133469",
-          "133733",
-          "135191",
-          "136345",
-          "141958"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti ultra short to short term fund"
       },
       {
@@ -85719,13 +87071,20 @@
           "120784"
         ],
         "fieldCoverage": {
-          "100646": [],
-          "120784": []
+          "100646": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120784": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "100646",
-          "120784"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti unit linked insurance plan"
       },
       {
@@ -85736,17 +87095,32 @@
           "120752"
         ],
         "fieldCoverage": {
-          "103097": [],
-          "103098": [],
-          "120751": [],
-          "120752": []
+          "103097": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "103098": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120751": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ],
+          "120752": [
+            "aum",
+            "averageAum",
+            "directTER",
+            "regularTER"
+          ]
         },
-        "missingCodes": [
-          "103097",
-          "103098",
-          "120751",
-          "120752"
-        ],
+        "missingCodes": [],
         "normalizedName": "uti value fund"
       }
     ],
@@ -88790,12 +90164,12 @@
     },
     {
       "amfiCodes": 1374,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
-      "currentCodes": 0,
-      "latestReportingDate": null,
-      "missingCodes": 1374,
+      "candidateCodes": 369,
+      "catalogCodes": 369,
+      "codesWithMetrics": 369,
+      "currentCodes": 369,
+      "latestReportingDate": "2026-11-30",
+      "missingCodes": 1005,
       "name": "UTI Mutual Fund",
       "staleCodes": 0
     },
@@ -88857,8 +90231,8 @@
   ],
   "amfiCatalogStatus": "cached",
   "amfiCodes": 14537,
-  "candidateCodes": 3942,
-  "catalogCodes": 4275,
+  "candidateCodes": 4311,
+  "catalogCodes": 4644,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
     "ASK MUTUAL FUND": "https://www.askmutualfund.com/#/downloads",
@@ -91958,6 +93332,66 @@
       "reportingMonth": "2026-11-30",
       "status": "extracted",
       "url": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
+    },
+    {
+      "adapter": "uti",
+      "candidateCodes": 309,
+      "distinctSchemes": 43,
+      "fieldCodeCounts": {
+        "aum": 309,
+        "averageAum": 309,
+        "directTER": 309,
+        "regularTER": 309
+      },
+      "historical": false,
+      "reportingMonth": "2026-10-31",
+      "status": "extracted",
+      "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-11/uti_fund_watch_active_november_2026_revised.pdf?VersionId=K_98xA.i3Utqi1Deunut47wWyibSSigv"
+    },
+    {
+      "adapter": "uti",
+      "candidateCodes": 54,
+      "distinctSchemes": 30,
+      "fieldCodeCounts": {
+        "aum": 54,
+        "averageAum": 54,
+        "directTER": 46,
+        "regularTER": 46
+      },
+      "historical": false,
+      "reportingMonth": "2026-10-31",
+      "status": "extracted",
+      "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-11/uti_fund_watch_passive_november_2026_revised.pdf?VersionId=XoYhRj6OSz7ehCzYucyjzNdcCacYPS0."
+    },
+    {
+      "adapter": "uti",
+      "candidateCodes": 313,
+      "distinctSchemes": 44,
+      "fieldCodeCounts": {
+        "aum": 313,
+        "averageAum": 313,
+        "directTER": 303,
+        "regularTER": 303
+      },
+      "historical": false,
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-12/uti_fund_watch_active_december_2026.pdf?VersionId=vJQNrNyJwzcwZfeYU4FOcpqCZxElgvGR"
+    },
+    {
+      "adapter": "uti",
+      "candidateCodes": 56,
+      "distinctSchemes": 31,
+      "fieldCodeCounts": {
+        "aum": 56,
+        "averageAum": 56,
+        "directTER": 48,
+        "regularTER": 48
+      },
+      "historical": false,
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-12/uti_fund_watch_passive_december_2026_revised.pdf?VersionId=ah7FHxR6wu_71iLeQNj9suydi_9GPI7w"
     }
   ],
   "gaps": {
@@ -91983,7 +93417,6 @@
       "Taurus Mutual Fund",
       "The Wealth Company Mutual Fund",
       "Trust Mutual Fund",
-      "UTI Mutual Fund",
       "Union Mutual Fund",
       "WhiteOak Capital Mutual Fund"
     ],
@@ -96294,6 +97727,42 @@
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.zerodhafundhouse.com/resources/fund-documents/"
+    },
+    {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "directoryAMCs": [],
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-11/uti_fund_watch_active_november_2026_revised.pdf?VersionId=K_98xA.i3Utqi1Deunut47wWyibSSigv"
+    },
+    {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "directoryAMCs": [],
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-11/uti_fund_watch_passive_november_2026_revised.pdf?VersionId=XoYhRj6OSz7ehCzYucyjzNdcCacYPS0."
+    },
+    {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "directoryAMCs": [],
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-12/uti_fund_watch_active_december_2026.pdf?VersionId=vJQNrNyJwzcwZfeYU4FOcpqCZxElgvGR"
+    },
+    {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "directoryAMCs": [],
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-12/uti_fund_watch_passive_december_2026_revised.pdf?VersionId=ah7FHxR6wu_71iLeQNj9suydi_9GPI7w"
     }
   ],
   "unclassifiedAmfiCodes": 22

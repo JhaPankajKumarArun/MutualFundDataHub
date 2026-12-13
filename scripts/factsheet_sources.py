@@ -77,6 +77,9 @@ def is_pdf(url):
     return urlparse(url).scheme=="https" and urlparse(url).path.lower().endswith(".pdf")
 def dated_pdf(url,title,today):
     if not is_pdf(url):return None
+    if urlparse(url).hostname == UTI_HOST:
+        period = uti_period(url)
+        return (period,url) if period and period < today.replace(day=1) else None
     text=re.sub(r"(?<=[a-z])(?=[A-Z])|(?<=[A-Za-z])(?=20\d{2}(?!\d))|(?<=20\d{2})(?=Factsheet)"," ",title+" "+unquote(urlparse(url).path.rsplit("/",1)[-1]))
     text=re.sub(r"[_-]+"," ",text)
     if not re.search(r"factsheet|fact sheet|the asset as on|\bnippon fs\b",text,re.I) and not re.search(r"/fact[ _-]?sheets?/",unquote(urlparse(url).path),re.I) and not (urlparse(url).hostname=="www.icicipruamc.com" and re.search(r"/Historic Factsheets/",unquote(urlparse(url).path),re.I) and re.search(r"\b(?:prudent|passive simplified)\b",text,re.I)):return None
@@ -148,6 +151,9 @@ def embedded_pdfs(html):
 def reporting_month(url, publication, text):
     """Some AMCs name the file after the issue month, one month after the data."""
     host = urlparse(url).hostname
+    if host == UTI_HOST:
+        dates = set(re.findall(r"Fund AUM/Folio as on \d{1,2}(?:st|nd|rd|th)? ([A-Za-z]+), (20\d\d)", text))
+        return publication if dates == {(publication.strftime("%B"), str(publication.year))} else None
     if host == "media.bajajamc.com":
         pattern = r"Data as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+) (20\d\d)"
     elif host in ("x-docket.360.one", "mutualfund.adityabirlacapital.com"):
@@ -183,3 +189,36 @@ def kotak_publications(anchors):
         year = match[2]
         yield (f"https://vatseelabs-s3.kotakmf.com/FAD/Factsheet/Factsheet-for-{month}-{year}/"
                f"KotakMFFactsheet{month}{year}.pdf", "")
+
+
+UTI_HOST = "d3ce1o48hc5oli.cloudfront.net"
+
+
+def uti_feed_urls(today):
+    issue = today.replace(day=1)
+    for _ in range(2):
+        yield f"https://www.utimf.com/api/get-fact-sheet?year={issue.year}&month={issue:%B}"
+        issue = (issue - dt.timedelta(days=1)).replace(day=1)
+
+
+def uti_period(url):
+    """Fund Watch is published in the month after the reporting period."""
+    if urlparse(url).hostname != UTI_HOST or not is_pdf(url):
+        return None
+    match = re.fullmatch(r"/s3fs-public/(20\d\d-\d\d)/uti_fund_watch_(?:active|passive)_([a-z]+_20\d\d)(?:_revised)?\.pdf", urlparse(url).path, re.I)
+    if not match:
+        return None
+    try:
+        issue = dt.datetime.strptime(match[2], "%B_%Y").date()
+    except ValueError:
+        return None
+    if issue.strftime("%Y-%m") != match[1]:
+        return None
+    return (issue - dt.timedelta(days=1)).replace(day=1)
+
+
+def uti_documents(payload):
+    for row in payload.get("rows", []):
+        url = row.get("doc")
+        if isinstance(url, str) and uti_period(url):
+            yield url
