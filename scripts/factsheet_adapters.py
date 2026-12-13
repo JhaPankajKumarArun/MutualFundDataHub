@@ -259,6 +259,8 @@ class LabelledAssetsAdapter(GenericAdapter):
         if self.name == "axis" and lines[0].upper() == "FACTSHEET" and len(lines)>1:
             lines = lines[1:]
         heading = re.split(r"\s{2,}", lines[0])[0]
+        if self.name == "360 one":
+            heading = heading.split(" Fund Facts |")[0]
         name = norm(heading)
         if name not in names or not name.startswith(self.name + " "):
             return super().rows(page, names)
@@ -268,14 +270,23 @@ class LabelledAssetsAdapter(GenericAdapter):
         elif self.name == "iti":
             column = page
             pattern = r"^[ \t]*(AA?UM) \(in ` Cr\)[ \t]+" + self.amount + r"(?=\s|$)"
+        elif self.name == "bajaj finserv" and "AUM as on" in page:
+            column = "\n".join(line[:52].strip() for line in page.splitlines() if line[:52].strip())
+            pattern = (r"^(AA?UM) as on [A-Za-z]+ \d{1,2},\n₹ *" + self.amount +
+                       r" Cr\n20\d{2}$")
         elif self.name == "bajaj finserv":
             if not re.search(r"\*AUM \(IN ` CRORE\)", page, re.I):
                 return super().rows(page, names)
             column = page
             pattern = r"^[ \t]*(Month end AUM|AAUM)[ \t]+" + self.amount + r"(?=\s|$)"
-        elif self.name == "invesco india":
-            cells = (line[:56].strip(" \x03") for line in page.splitlines())
+        elif self.name in ("invesco india", "360 one"):
+            width = 62 if self.name == "360 one" else 56
+            cells = (line[:width].strip(" \x03") for line in page.splitlines())
             column = "\n".join(cell for cell in cells if cell)
+            if self.name == "360 one":
+                # Some columns put the date above the average instead of below it.
+                column = re.sub(r"^(Monthly AAUM as on)\n([A-Za-z]+ \d{1,2}, 20\d\d \(Rs\. in Cr\.\))\n([\d,.]+)$",
+                                r"\1\n\3\n\2", column, flags=re.M)
             pattern = (r"^Monthly (AA?UM) as on\n" + self.amount +
                        r"\n[A-Za-z]+ \d{1,2}, 20\d\d \(Rs\. in Cr\.\)$")
         else:
@@ -372,7 +383,7 @@ class CarnelianAdapter(GenericAdapter):
         if heading not in names or not heading.startswith("carnelian "):
             return []
         # AUM units are missing on some pages. Only read the named TER table.
-        column = [line[:53].strip() for line in page.splitlines() if line[:53].strip()]
+        column = [line[:52].strip() for line in page.splitlines() if line[:52].strip()]
         if column.count("Expense Ratio") != 1:
             return []
         i = column.index("Expense Ratio")
@@ -425,6 +436,7 @@ ADAPTERS={
     "downloads.njmutualfund.com":LabelledAssetsAdapter("nj"),
     "d3ce1o48hc5oli.cloudfront.net":UTIAdapter(),
     "mutualfund.adityabirlacapital.com":LabelledAssetsAdapter("aditya birla sun life"),
+    "x-docket.360.one":LabelledAssetsAdapter("360 one"),
     "media.bajajamc.com":LabelledAssetsAdapter("bajaj finserv"),
     "assets-netstorage.growwmf.in":LabelledAssetsAdapter("groww"),
     "www.abakkusmf.com":LabelledAssetsAdapter("abakkus"),

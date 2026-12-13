@@ -81,3 +81,26 @@ Direct Growth NAV  Regular Growth NAV  Month-end AUM (₹ crore)  Monthly averag
             get.return_value.content=b'<a href="../PDF/Fund.pdf">Report</a><a href="https://example.org/f.pdf">Other</a>'
             self.assertEqual(mahindra_documents(directory,rows),{directory+"PDF/Fund.pdf"})
             get.assert_called_once_with(rows[0]["Link"],timeout=20)
+
+    def test_issue_month_and_assets(self):
+        today = date(2026, 12, 13)
+        url = "https://media.bajajamc.com/Bajaj-Finserv-Factsheet_Dec-2026.pdf"
+        issue, _ = dated_pdf(url, "", today)
+        self.assertEqual(reporting_month(url, issue, "Data as on 30th November 2026"), date(2026,11,1))
+        self.assertIsNone(reporting_month(url, issue, "Data as on 30th June 2026"))
+        page = "Bajaj Finserv Money Market Fund\nAUM as on November 30,\n₹ 4,111.08 Cr\n2026"
+        rows = adapter_for(url).rows(page, {"bajaj finserv money market fund"})
+        self.assertEqual(rows[0][2]["aum"]["value"], 4111.08)
+
+    def test_360_fund_document_and_reordered_average(self):
+        url = "https://x-docket.360.one/360_ONE_MF_November_2026_e620069c69.pdf"
+        today = date(2026,12,13)
+        month = date(2026,11,1)
+        self.assertEqual(dated_pdf(url, "", today), (month,url))
+        self.assertIsNone(dated_pdf(url.replace("_MF_", "_FORM_"), "", today))
+        page = ("360 ONE ELSS Fund Fund Facts | November 2026\nMonthly AUM as on\n73.55\n"
+                "November 30, 2026 (Rs. in Cr.)\nMonthly AAUM as on\nNovember 30, 2026 (Rs. in Cr.)\n71.19")
+        self.assertEqual(reporting_month(url,month,page),month)
+        fields = adapter_for(url).rows(page,{"360 one elss fund"})[0][2]
+        self.assertEqual(fields["aum"]["value"],73.55)
+        self.assertEqual(fields["averageAum"]["value"],71.19)

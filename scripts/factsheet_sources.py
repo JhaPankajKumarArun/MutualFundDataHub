@@ -123,6 +123,9 @@ def dated_pdf(url,title,today):
             except ValueError:
                 return None
             return (day.replace(day=1),url) if day < today.replace(day=1) else None
+    if urlparse(url).hostname == "x-docket.360.one" and re.fullmatch(
+            r"/360_ONE_MF_[A-Za-z]+_20\d{2}_[a-f0-9]+\.pdf", urlparse(url).path, re.I):
+        title = "Fund Factsheet"
     text=re.sub(r"(?<=[a-z])(?=[A-Z])|(?<=[A-Za-z])(?=20\d{2}(?!\d))|(?<=20\d{2})(?=Factsheet)"," ",title+" "+unquote(document_path(url).rsplit("/",1)[-1]))
     text=re.sub(r"[_-]+"," ",text)
     if not re.search(r"factsheet|fact sheet|the asset as on|\bnippon fs\b",text,re.I) and not re.search(r"/fact[ _-]?sheets?/",unquote(urlparse(url).path),re.I) and not (urlparse(url).hostname=="www.icicipruamc.com" and re.search(r"/Historic Factsheets/",unquote(urlparse(url).path),re.I) and re.search(r"\b(?:prudent|passive simplified)\b",text,re.I)):return None
@@ -144,8 +147,8 @@ def dated_pdf(url,title,today):
         except ValueError:return None
     if len(dates)!=1:return None
     d=dates.pop()
-    # ABSL's issue dated this month reports the previous month. Confirm in the PDF.
-    if urlparse(url).hostname in ("mutualfund.adityabirlacapital.com","carnelianmf.com","www.miraeassetmf.co.in","www.jmfinancialmf.com") and d == today.replace(day=1):
+    # Some current issues report the previous month. Confirm in the PDF.
+    if urlparse(url).hostname in ("media.bajajamc.com","x-docket.360.one","mutualfund.adityabirlacapital.com","carnelianmf.com","www.miraeassetmf.co.in","www.jmfinancialmf.com") and d == today.replace(day=1):
         return d,url
     return (d,url) if d.replace(day=calendar.monthrange(d.year,d.month)[1])<=today else None
 
@@ -204,7 +207,11 @@ def reporting_month(url, publication, text):
         pattern = r"(?:Monthly Factsheet|Data) as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+),? (20\d\d)"
     elif host == "media.bajajamc.com":
         pattern = r"Data as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+) (20\d\d)"
-    elif host in ("x-docket.360.one", "mutualfund.adityabirlacapital.com","www.jmfinancialmf.com"):
+    elif host == "x-docket.360.one":
+        pattern = r"AUM as on ([A-Za-z]+) (\d{1,2}), (20\d\d)"
+        if "Monthly AUM as on" in text:
+            pattern = r"([A-Za-z]+) (\d{1,2}), (20\d\d) \(Rs\. in Cr\.\)"
+    elif host in ("mutualfund.adityabirlacapital.com","www.jmfinancialmf.com"):
         pattern = r"AUM as on ([A-Za-z]+) (\d{1,2}), (20\d\d)"
     else:
         return publication

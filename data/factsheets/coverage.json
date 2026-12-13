@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 6538,
+  "acceptedCodes": 6587,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -12,16 +12,36 @@
         ],
         "fieldCoverage": {
           "152073": [
-            "smallCap"
+            "aum",
+            "averageAum",
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "stddev"
           ],
           "152074": [
-            "smallCap"
+            "aum",
+            "averageAum",
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "stddev"
           ],
           "152075": [
-            "smallCap"
+            "aum",
+            "averageAum",
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "stddev"
           ],
           "152076": [
-            "smallCap"
+            "aum",
+            "averageAum",
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -39,25 +59,56 @@
           "122721"
         ],
         "fieldCoverage": {
-          "122612": [],
-          "122711": [],
-          "122712": [],
-          "122715": [],
-          "122717": [],
-          "122719": [],
-          "122720": [],
-          "122721": []
+          "122612": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "122711": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "122712": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "122715": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "122717": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "122719": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "122720": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "122721": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ]
         },
-        "missingCodes": [
-          "122612",
-          "122711",
-          "122712",
-          "122715",
-          "122717",
-          "122719",
-          "122720",
-          "122721"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one dynamic term fund"
       },
       {
@@ -68,17 +119,32 @@
           "151167"
         ],
         "fieldCoverage": {
-          "151164": [],
-          "151165": [],
-          "151166": [],
-          "151167": []
+          "151164": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "151165": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "151166": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "151167": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ]
         },
-        "missingCodes": [
-          "151164",
-          "151165",
-          "151166",
-          "151167"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one elss tax saver nifty 50 index fund"
       },
       {
@@ -89,17 +155,32 @@
           "151799"
         ],
         "fieldCoverage": {
-          "151796": [],
-          "151797": [],
-          "151798": [],
-          "151799": []
+          "151796": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "151797": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "151798": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "151799": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ]
         },
-        "missingCodes": [
-          "151796",
-          "151797",
-          "151798",
-          "151799"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one flexicap fund"
       },
       {
@@ -110,17 +191,32 @@
           "131581"
         ],
         "fieldCoverage": {
-          "131578": [],
-          "131579": [],
-          "131580": [],
-          "131581": []
+          "131578": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "131579": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "131580": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "131581": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ]
         },
-        "missingCodes": [
-          "131578",
-          "131579",
-          "131580",
-          "131581"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one focused fund"
       },
       {
@@ -128,11 +224,12 @@
           "153357"
         ],
         "fieldCoverage": {
-          "153357": []
+          "153357": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "153357"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one gold etf"
       },
       {
@@ -146,22 +243,40 @@
         ],
         "fieldCoverage": {
           "125259": [
-            "macaulayDuration"
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "125337": [
-            "macaulayDuration"
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "125342": [
-            "macaulayDuration"
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "125343": [
-            "macaulayDuration"
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "125345": [
-            "macaulayDuration"
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "125349": [
-            "macaulayDuration"
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
           ]
         },
         "missingCodes": [],
@@ -172,11 +287,12 @@
           "154366"
         ],
         "fieldCoverage": {
-          "154366": []
+          "154366": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "154366"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one msci india etf"
       },
       {
@@ -187,17 +303,32 @@
           "153775"
         ],
         "fieldCoverage": {
-          "153772": [],
-          "153773": [],
-          "153774": [],
-          "153775": []
+          "153772": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "153773": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "153774": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "153775": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ]
         },
-        "missingCodes": [
-          "153772",
-          "153773",
-          "153774",
-          "153775"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one multi asset allocation fund"
       },
       {
@@ -208,17 +339,32 @@
           "153703"
         ],
         "fieldCoverage": {
-          "153700": [],
-          "153701": [],
-          "153702": [],
-          "153703": []
+          "153700": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "153701": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "153702": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "153703": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ]
         },
-        "missingCodes": [
-          "153700",
-          "153701",
-          "153702",
-          "153703"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one overnight fund"
       },
       {
@@ -229,17 +375,32 @@
           "149319"
         ],
         "fieldCoverage": {
-          "149316": [],
-          "149317": [],
-          "149318": [],
-          "149319": []
+          "149316": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "149317": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "149318": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "149319": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ]
         },
-        "missingCodes": [
-          "149316",
-          "149317",
-          "149318",
-          "149319"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one quant fund"
       },
       {
@@ -247,11 +408,12 @@
           "153415"
         ],
         "fieldCoverage": {
-          "153415": []
+          "153415": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "153415"
-        ],
+        "missingCodes": [],
         "normalizedName": "360 one silver etf"
       }
     ],
@@ -7462,19 +7624,31 @@
         "fieldCoverage": {
           "152077": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "152078": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "152079": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "152080": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "beta",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -7491,26 +7665,38 @@
           "152194": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "sharpe",
+            "stddev"
           ],
           "152195": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "sharpe",
+            "stddev"
           ],
           "152196": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "sharpe",
+            "stddev"
           ],
           "152197": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -7526,27 +7712,19 @@
         "fieldCoverage": {
           "153935": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "153936": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "153937": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "153938": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ]
         },
         "missingCodes": [],
@@ -7562,21 +7740,44 @@
           "152167"
         ],
         "fieldCoverage": {
-          "152162": [],
-          "152163": [],
-          "152164": [],
-          "152165": [],
-          "152166": [],
-          "152167": []
+          "152162": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "152163": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "152164": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "152165": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "152166": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ],
+          "152167": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration"
+          ]
         },
-        "missingCodes": [
-          "152162",
-          "152163",
-          "152164",
-          "152165",
-          "152166",
-          "152167"
-        ],
+        "missingCodes": [],
         "normalizedName": "bajaj finserv banking and psu debt fund"
       },
       {
@@ -7584,11 +7785,12 @@
           "154492"
         ],
         "fieldCoverage": {
-          "154492": []
+          "154492": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "154492"
-        ],
+        "missingCodes": [],
         "normalizedName": "bajaj finserv bse top 10 banks etf"
       },
       {
@@ -7602,22 +7804,30 @@
           "153072": [
             "aum",
             "averageAum",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153073": [
             "aum",
             "averageAum",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153074": [
             "aum",
             "averageAum",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153075": [
             "aum",
             "averageAum",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -7634,26 +7844,30 @@
           "153200": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153201": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153202": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153203": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -7670,26 +7884,30 @@
           "153758": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153769": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153770": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153771": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -7706,26 +7924,30 @@
           "151895": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "151896": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "151897": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "151898": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -7742,26 +7964,26 @@
           "153206": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "153207": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "153209": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "153211": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "macaulayDuration",
+            "modifiedDuration"
           ]
         },
         "missingCodes": [],
@@ -7778,26 +8000,30 @@
           "153155": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153156": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153157": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153158": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -7814,26 +8040,30 @@
           "152780": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "152781": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "152782": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "152783": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -7847,17 +8077,36 @@
           "152408"
         ],
         "fieldCoverage": {
-          "152405": [],
-          "152406": [],
-          "152407": [],
-          "152408": []
+          "152405": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe",
+            "stddev"
+          ],
+          "152406": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe",
+            "stddev"
+          ],
+          "152407": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe",
+            "stddev"
+          ],
+          "152408": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe",
+            "stddev"
+          ]
         },
-        "missingCodes": [
-          "152405",
-          "152406",
-          "152407",
-          "152408"
-        ],
+        "missingCodes": [],
         "normalizedName": "bajaj finserv large mid cap fund"
       },
       {
@@ -7932,43 +8181,35 @@
         "fieldCoverage": {
           "151889": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "151890": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "151891": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "151892": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "151893": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "151894": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "154613": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "154614": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ]
         },
         "missingCodes": [],
@@ -7985,26 +8226,38 @@
           "152639": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "sharpe",
+            "stddev"
           ],
           "152640": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "sharpe",
+            "stddev"
           ],
           "152641": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "sharpe",
+            "stddev"
           ],
           "152642": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "macaulayDuration",
+            "modifiedDuration",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -8021,26 +8274,30 @@
           "153306": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153307": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153308": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153309": [
             "aum",
             "averageAum",
-            "directBER",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -8064,7 +8321,8 @@
         ],
         "fieldCoverage": {
           "152356": [
-            "aum"
+            "aum",
+            "averageAum"
           ]
         },
         "missingCodes": [],
@@ -8080,23 +8338,19 @@
         "fieldCoverage": {
           "153505": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "153506": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "153507": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "153508": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ]
         },
         "missingCodes": [],
@@ -8108,7 +8362,8 @@
         ],
         "fieldCoverage": {
           "152357": [
-            "aum"
+            "aum",
+            "averageAum"
           ]
         },
         "missingCodes": [],
@@ -8124,23 +8379,19 @@
         "fieldCoverage": {
           "153478": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "153479": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "153480": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ],
           "153481": [
             "aum",
-            "averageAum",
-            "regularBER"
+            "averageAum"
           ]
         },
         "missingCodes": [],
@@ -8164,75 +8415,51 @@
         "fieldCoverage": {
           "151843": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "151844": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "151845": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "151846": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "151847": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "151848": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "151849": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "151850": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "151851": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "151852": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "153437": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ],
           "153438": [
             "aum",
-            "averageAum",
-            "directBER",
-            "regularBER"
+            "averageAum"
           ]
         },
         "missingCodes": [],
@@ -8249,22 +8476,30 @@
           "153609": [
             "aum",
             "averageAum",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153610": [
             "aum",
             "averageAum",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153611": [
             "aum",
             "averageAum",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ],
           "153612": [
             "aum",
             "averageAum",
-            "regularBER"
+            "beta",
+            "sharpe",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -8278,17 +8513,24 @@
           "154204"
         ],
         "fieldCoverage": {
-          "154201": [],
-          "154202": [],
-          "154203": [],
-          "154204": []
+          "154201": [
+            "aum",
+            "averageAum"
+          ],
+          "154202": [
+            "aum",
+            "averageAum"
+          ],
+          "154203": [
+            "aum",
+            "averageAum"
+          ],
+          "154204": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "154201",
-          "154202",
-          "154203",
-          "154204"
-        ],
+        "missingCodes": [],
         "normalizedName": "bajaj finserv ultra short to short term fund"
       }
     ],
@@ -97539,14 +97781,14 @@
   "amcUniverse": [
     {
       "amfiCodes": 45,
-      "candidateCodes": 10,
-      "catalogCodes": 10,
-      "codesWithMetrics": 10,
-      "currentCodes": 0,
-      "latestReportingDate": "2024-10-31",
-      "missingCodes": 35,
+      "candidateCodes": 45,
+      "catalogCodes": 45,
+      "codesWithMetrics": 45,
+      "currentCodes": 45,
+      "latestReportingDate": "2026-11-30",
+      "missingCodes": 0,
       "name": "360 ONE Mutual Fund",
-      "staleCodes": 10
+      "staleCodes": 0
     },
     {
       "amfiCodes": 8,
@@ -97616,14 +97858,14 @@
     },
     {
       "amfiCodes": 108,
-      "candidateCodes": 93,
-      "catalogCodes": 93,
-      "codesWithMetrics": 92,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-06-30",
-      "missingCodes": 15,
+      "candidateCodes": 107,
+      "catalogCodes": 108,
+      "codesWithMetrics": 107,
+      "currentCodes": 107,
+      "latestReportingDate": "2026-11-30",
+      "missingCodes": 0,
       "name": "Bajaj Finserv Mutual Fund",
-      "staleCodes": 93
+      "staleCodes": 1
     },
     {
       "amfiCodes": 435,
@@ -98168,8 +98410,8 @@
     "https://www.taurusmutualfund.com/factsheet",
     "https://www.trustmf.com/downloads?activeTab=factsheets"
   ],
-  "candidateCodes": 6538,
-  "catalogCodes": 6871,
+  "candidateCodes": 6587,
+  "catalogCodes": 6921,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
     "ASK MUTUAL FUND": "https://www.askmutualfund.com/#/downloads",
@@ -102009,6 +102251,41 @@
       "reportingMonth": "2026-11-30",
       "status": "extracted",
       "url": "https://www.wealthcompanyamc.in/uploads/The_Wealth_Company_Factsheet_November_2026_32df9994bf.pdf"
+    },
+    {
+      "adapter": "360 one",
+      "candidateCodes": 45,
+      "distinctSchemes": 12,
+      "fieldCodeCounts": {
+        "aum": 45,
+        "averageAum": 45,
+        "beta": 20,
+        "macaulayDuration": 26,
+        "modifiedDuration": 26,
+        "stddev": 20
+      },
+      "historical": false,
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://x-docket.360.one/360_ONE_MF_November_2026_e620069c69.pdf"
+    },
+    {
+      "adapter": "bajaj finserv",
+      "candidateCodes": 107,
+      "distinctSchemes": 24,
+      "fieldCodeCounts": {
+        "aum": 107,
+        "averageAum": 107,
+        "beta": 48,
+        "macaulayDuration": 18,
+        "modifiedDuration": 18,
+        "sharpe": 48,
+        "stddev": 48
+      },
+      "historical": false,
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://media.bajajamc.com/wp-content/uploads/2026/12/Bajaj-Finserv-Factsheet_Dec-2026.pdf"
     }
   ],
   "gaps": {
@@ -102020,9 +102297,7 @@
       "WhiteOak Capital Mutual Fund"
     ],
     "staleAMCs": [
-      "360 ONE Mutual Fund",
       "Angel One Mutual Fund",
-      "Bajaj Finserv Mutual Fund",
       "Baroda BNP Paribas Mutual Fund",
       "Canara Robeco Mutual Fund",
       "Choice Mutual Fund",
@@ -105063,7 +105338,7 @@
   "hsbcHistoricalCheckpointCount": 72,
   "hsbcHistoricalNewCheckpoints": 0,
   "hsbcHistoricalUncheckpointedAttempts": 6,
-  "runMode": "Combined validated catalog and targeted refresh of previously missing AMCs using official downloads. Source diagnostics span multiple runs.",
+  "runMode": "Combined validated catalog and targeted refresh of two stale AMCs using official downloads. Source diagnostics span multiple runs.",
   "sources": [
     {
       "configuredAMCs": [
@@ -105390,48 +105665,6 @@
     },
     {
       "configuredAMCs": [
-        "360 ONE"
-      ],
-      "datedLinks": 62,
-      "directoryAMCs": [
-        "360 ONE Mutual Fund"
-      ],
-      "pdfLinks": 1122,
-      "status": "discovered",
-      "unrecognizedDateSamples": [
-        {
-          "title": "",
-          "url": "https://x-docket.360.one/IIFLAMC_MF_Factsheet_February_2018_5ce98f3443.pdf"
-        },
-        {
-          "title": "",
-          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_April_2019_5fbb1301fd.pdf"
-        },
-        {
-          "title": "",
-          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_December_2018_1b486c723a.pdf"
-        },
-        {
-          "title": "",
-          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_December_2019_03cfa50d2d.pdf"
-        },
-        {
-          "title": "",
-          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_March2023_4a894923c9.pdf"
-        },
-        {
-          "title": "",
-          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_November_2019_1b680c8f7e.pdf"
-        },
-        {
-          "title": "",
-          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_Sept22_12102022_42650b4a0a.pdf"
-        }
-      ],
-      "url": "https://www.360.one/asset/mutual-funds/downloads/"
-    },
-    {
-      "configuredAMCs": [
         "Abakkus"
       ],
       "datedLinks": 11,
@@ -105579,22 +105812,6 @@
       "status": "no_dated_pdf",
       "unrecognizedDateSamples": [],
       "url": "https://www.axismf.com/downloads"
-    },
-    {
-      "configuredAMCs": [
-        "Bajaj Finserv"
-      ],
-      "datedLinks": 2,
-      "directoryAMCs": [],
-      "pdfLinks": 430,
-      "status": "discovered",
-      "unrecognizedDateSamples": [
-        {
-          "title": "Download",
-          "url": "https://media.bajajamc.com/wp-content/uploads/2026/12/Bajaj-Finserv-Factsheet_Dec-2026.pdf"
-        }
-      ],
-      "url": "https://www.bajajamc.com/downloads?factsheet"
     },
     {
       "configuredAMCs": [],
@@ -106841,6 +107058,57 @@
         }
       ],
       "url": "https://www.wealthcompanyamc.in/literature-forms/scheme-documents/factsheets/"
+    },
+    {
+      "configuredAMCs": [
+        "360 ONE"
+      ],
+      "datedLinks": 85,
+      "directoryAMCs": [],
+      "pdfLinks": 1122,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "",
+          "url": "https://x-docket.360.one/IIFLAMC_MF_Factsheet_February_2018_5ce98f3443.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_April_2019_5fbb1301fd.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_December_2018_1b486c723a.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_December_2019_03cfa50d2d.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_March2023_4a894923c9.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_November_2019_1b680c8f7e.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://x-docket.360.one/IIFL_MF_Factsheet_Sept22_12102022_42650b4a0a.pdf"
+        }
+      ],
+      "url": "https://www.360.one/asset/mutual-funds/downloads/"
+    },
+    {
+      "configuredAMCs": [
+        "Bajaj Finserv"
+      ],
+      "datedLinks": 3,
+      "directoryAMCs": [],
+      "pdfLinks": 430,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.bajajamc.com/downloads?factsheet"
     }
   ],
   "unclassifiedAmfiCodes": 22
