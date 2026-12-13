@@ -199,6 +199,15 @@ def main():
         for name,codes in sorted(amcs.items())]
     # Reconcile HDFC against the actual NAV catalog, not a guessed scheme count.
     hdfc_codes=set().union(*(codes for name,codes in amcs.items() if name.casefold().startswith("hdfc ")))
+    report["amcSchemeInventory"]={}
+    for amc,amc_codes in sorted(amcs.items()):
+        inventory=[]
+        for name,entries in sorted(names.items()):
+            codes={code for code,_ in entries} & amc_codes
+            if not codes:continue
+            stored={code for code in codes if prior["schemes"].get(code,{}).get("metrics")}
+            inventory.append({"normalizedName":name,"amfiCodes":sorted(codes),"missingCodes":sorted(codes-stored),"fieldCoverage":{code:sorted(prior["schemes"].get(code,{}).get("metrics",{})) for code in sorted(codes)}})
+        report["amcSchemeInventory"][amc]=inventory
     report["hdfcSchemeInventory"]=[]
     for name,entries in sorted(names.items()):
         codes={code for code,_ in entries} & hdfc_codes
@@ -222,6 +231,7 @@ def main():
     report["unclassifiedAmfiCodes"]=len({code for entries in names.values() for code,_ in entries}-set().union(*amcs.values()))
     report.update(acceptedCodes=accepted,candidateCodes=len(found),catalogCodes=len(prior["schemes"]),amfiCodes=len({code for entries in names.values() for code,_ in entries}))
     ROOT.parent.mkdir(parents=True,exist_ok=True)
+    ROOT.with_name("coverage.json").write_text(json.dumps(report,indent=2,sort_keys=True)+"\n")
     if not accepted:raise SystemExit("No unambiguous mappings extracted; prior catalog retained.")
     ROOT.parent.mkdir(parents=True,exist_ok=True)
     catalog=build_catalog(prior,amcs)
