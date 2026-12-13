@@ -76,6 +76,7 @@ def main():
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}\|https://.+",legacy_key):
             del checkpoints[legacy_key]
     historical_budget=6
+    historical_attempts_by_source={}
     pending_checkpoints={}
     initial_checkpoint_count=len(checkpoints)
     pages=set(SOURCES.values()) | set(FALLBACKS)
@@ -100,10 +101,11 @@ def main():
                 historical=date!=newest
                 if date>dt.date.today():continue
                 if historical:
-                    if url!=SOURCES.get("HSBC"):continue
+                    if historical_attempts_by_source.get(url,0)>=1:continue
                     document_key=date.isoformat()+"|"+u
                     if document_key in checkpoints or historical_budget<=0:continue
                     historical_budget-=1
+                    historical_attempts_by_source[url]=historical_attempts_by_source.get(url,0)+1
                 print("Processing document:",date,u,flush=True)
                 doc={'url':u,'status':'downloading','historical':historical}
                 report['documents'].append(doc)
@@ -214,7 +216,8 @@ def main():
     report["hsbcHistoricalCheckpointCount"]=len(checkpoints)
     report["hsbcHistoricalNewCheckpoints"]=len(checkpoints)-initial_checkpoint_count
     report["hsbcHistoricalUncheckpointedAttempts"]=6-historical_budget-len(pending_checkpoints)+sum(not doc["checkpointSaved"] for doc,_ in pending_checkpoints.values())
-    report["hsbcHistoricalAttempts"]=6-historical_budget
+    report["historicalAttemptsBySource"]=historical_attempts_by_source
+    report["hsbcHistoricalAttempts"]=historical_attempts_by_source.get(SOURCES.get("HSBC"),0)
     report["amcCount"]=len(amcs)
     report["unclassifiedAmfiCodes"]=len({code for entries in names.values() for code,_ in entries}-set().union(*amcs.values()))
     report.update(acceptedCodes=accepted,candidateCodes=len(found),catalogCodes=len(prior["schemes"]),amfiCodes=len({code for entries in names.values() for code,_ in entries}))
