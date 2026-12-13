@@ -6,6 +6,7 @@ from factsheet_sources import SOURCES
 def build(coverage):
     rows=[]
     results = {s["url"]:s["status"] for s in coverage.get("sources",[])}
+    results.update({url:"discovered" for url in coverage.get("browserSources",[])})
     directory = {k.casefold():v for k,v in coverage.get("directorySources",{}).items()}
     for amc in coverage["amcUniverse"]:
         name=amc["name"]

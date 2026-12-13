@@ -2,21 +2,21 @@
 import datetime as dt
 import calendar
 import re
-from urllib.parse import urlparse, unquote
+from urllib.parse import urlparse, unquote, parse_qs
 
 DIRECTORY="https://www.amfiindia.com/online-center/download-factsheets"
 SOURCES={
     "Abakkus":"https://www.abakkusmf.com/factsheet.html",
     "AlphaGrep":"https://www.alphagrepmf.ai/disclosures",
     "Angel One":"https://www.angelonemf.com/downloads",
-    "ASK":"https://www.askmutualfund.com/#/downloads",
+    "ASK":"https://www.askmutualfund.com/pages/downloads.html",
     "Capitalmind":"https://capitalmindmf.com/factsheet.html",
-    "Choice":"https://choicemf.com/disclosures/factsheets",
+    "Choice":"https://choicemf.com/api/document-master-list",
     "Unifi":"https://unifimf.com/factsheet/",
     "The Wealth Company":"https://www.wealthcompanyamc.in/literature-forms/scheme-documents/factsheets/",
-    "Carnelian":"https://carnelianmf.com/",
-    "Monarch":"https://monarchamc.in/",
-    "Lakshya":"https://www.lakshyafunds.com/",
+    "Carnelian":"https://carnelianmf.com/forms-and-downloads",
+    "Monarch":"https://monarchamc.in/forms-downloads/statutory/factsheet",
+    "Lakshya":"https://www.lakshyafunds.com/api/ext/fund-documents/fact-sheet/list",
     "Aditya Birla Sun Life":"https://mutualfund.adityabirlacapital.com/forms-and-downloads/factsheets",
     "Bajaj Finserv":"https://www.bajajamc.com/downloads?factsheet",
     "Bank of India":"https://www.boimf.in/investor-corner",
@@ -24,12 +24,12 @@ SOURCES={
     "360 ONE":"https://www.360.one/asset/mutual-funds/downloads/",
     "Jio BlackRock":"https://www.jioblackrockamc.com/statutory-disclosure/fund-documents/factsheet",
     "Axis":"https://www.axismf.com/downloads",
-    "Bandhan":"https://cmsnew.bandhanmutual.com/category/factsheet/",
+    "Bandhan":"https://bandhanmutual.com/downloads/factsheets",
     "Canara Robeco":"https://www.canararobeco.com/documents/forms-downloads/forms-information-documents/information-documents/factsheets/",
     "Quantum":"https://www.quantumamc.com/factsheets/combined/-1/0/0",
     "DSP":"https://www.dspim.com/factsheets",
     "Edelweiss":"https://www.edelweissmf.com/downloads/factsheets",
-    "Franklin Templeton":"https://www.franklintempletonindia.com/downloads/fund-documents",
+    "Franklin Templeton":"https://www.franklintempletonindia.com/api/literature/v1/responseLitJson?type=download",
     "Groww":"https://www.growwmf.in/downloads/fact-sheet",
     "Helios":"https://www.heliosmf.in/downloads/",
     "ICICI Prudential":"https://www.archive.icicipruamc.com/downloads/factsheet-and-portfolio",
@@ -73,14 +73,57 @@ FALLBACKS=[
 "https://www.pgimindia.com/api/v1/brochure/about-us/image/Factsheet-October2026.pdf",
 "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf",
 ]
+def document_path(url):
+    parsed = urlparse(url)
+    if (parsed.hostname,parsed.path) == ("www.lakshyafunds.com","/api/ext/fund-documents/fact-sheet/download"):
+        return parse_qs(parsed.query).get("download_name",[""])[0]+".pdf"
+    if (parsed.hostname,parsed.path) == ("downloads.njmutualfund.com","/viewfile.php"):
+        return parse_qs(parsed.query).get("file",[""])[0]
+    if (parsed.hostname,parsed.path) == ("bandhanmutual.com","/investor/v1/dashboard/download-doc"):
+        return parse_qs(parsed.query).get("filepath",[""])[0]
+    return parsed.path
+
+
 def is_pdf(url):
-    return urlparse(url).scheme=="https" and urlparse(url).path.lower().endswith(".pdf")
+    return urlparse(url).scheme=="https" and document_path(url).lower().endswith(".pdf")
+
+
 def dated_pdf(url,title,today):
     if not is_pdf(url):return None
+    host = urlparse(url).hostname
+    path = unquote(urlparse(url).path)
+    if host == "www.mahindramanulife.com":
+        hit = re.fullmatch(r"/digital-factsheet/([A-Za-z]+)-(20\d\d)/PDF/[^/]+\.pdf",path,re.I)
+        if not hit:
+            return None
+        try:
+            period = dt.datetime.strptime(" ".join(hit.groups()),"%B %Y").date()
+        except ValueError:
+            return None
+        return (period,url) if period < today.replace(day=1) else None
+    if host == "www.trustmf.com":
+        # The upload folder is not the reporting date. Require the listing title.
+        if not re.fullmatch(r"[A-Za-z]+ 20\d\d",title):
+            return None
+        try:
+            period = dt.datetime.strptime(title,"%B %Y").date()
+        except ValueError:
+            return None
+        return (period,url) if period < today.replace(day=1) else None
+    if host == "www.taurusmutualfund.com" and "Taurus_Times_" in path:
+        title = "Factsheet " + title
     if urlparse(url).hostname == UTI_HOST:
         period = uti_period(url)
         return (period,url) if period and period < today.replace(day=1) else None
-    text=re.sub(r"(?<=[a-z])(?=[A-Z])|(?<=[A-Za-z])(?=20\d{2}(?!\d))|(?<=20\d{2})(?=Factsheet)"," ",title+" "+unquote(urlparse(url).path.rsplit("/",1)[-1]))
+    if urlparse(url).hostname == "www.franklintempletonindia.com":
+        hit = re.search(r"/Factsheet-as-on-([a-z]+)-(\d{1,2})-(20\d\d)_web\.pdf$",urlparse(url).path,re.I)
+        if hit:
+            try:
+                day = dt.datetime.strptime(" ".join(hit.groups()), "%B %d %Y").date()
+            except ValueError:
+                return None
+            return (day.replace(day=1),url) if day < today.replace(day=1) else None
+    text=re.sub(r"(?<=[a-z])(?=[A-Z])|(?<=[A-Za-z])(?=20\d{2}(?!\d))|(?<=20\d{2})(?=Factsheet)"," ",title+" "+unquote(document_path(url).rsplit("/",1)[-1]))
     text=re.sub(r"[_-]+"," ",text)
     if not re.search(r"factsheet|fact sheet|the asset as on|\bnippon fs\b",text,re.I) and not re.search(r"/fact[ _-]?sheets?/",unquote(urlparse(url).path),re.I) and not (urlparse(url).hostname=="www.icicipruamc.com" and re.search(r"/Historic Factsheets/",unquote(urlparse(url).path),re.I) and re.search(r"\b(?:prudent|passive simplified)\b",text,re.I)):return None
     dates=set()
@@ -102,7 +145,7 @@ def dated_pdf(url,title,today):
     if len(dates)!=1:return None
     d=dates.pop()
     # ABSL's issue dated this month reports the previous month. Confirm in the PDF.
-    if urlparse(url).hostname == "mutualfund.adityabirlacapital.com" and d == today.replace(day=1):
+    if urlparse(url).hostname in ("mutualfund.adityabirlacapital.com","carnelianmf.com","www.miraeassetmf.co.in","www.jmfinancialmf.com") and d == today.replace(day=1):
         return d,url
     return (d,url) if d.replace(day=calendar.monthrange(d.year,d.month)[1])<=today else None
 
@@ -154,9 +197,14 @@ def reporting_month(url, publication, text):
     if host == UTI_HOST:
         dates = set(re.findall(r"Fund AUM/Folio as on \d{1,2}(?:st|nd|rd|th)? ([A-Za-z]+), (20\d\d)", text))
         return publication if dates == {(publication.strftime("%B"), str(publication.year))} else None
-    if host == "media.bajajamc.com":
+    if host == "www.trustmf.com":
+        expected = publication.strftime("%B %Y").upper()
+        return publication if "MONTHLY FACTSHEET "+expected in " ".join(text[:500].upper().split()) else None
+    if host in ("www.miraeassetmf.co.in","carnelianmf.com"):
+        pattern = r"(?:Monthly Factsheet|Data) as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+),? (20\d\d)"
+    elif host == "media.bajajamc.com":
         pattern = r"Data as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+) (20\d\d)"
-    elif host in ("x-docket.360.one", "mutualfund.adityabirlacapital.com"):
+    elif host in ("x-docket.360.one", "mutualfund.adityabirlacapital.com","www.jmfinancialmf.com"):
         pattern = r"AUM as on ([A-Za-z]+) (\d{1,2}), (20\d\d)"
     else:
         return publication

@@ -15,3 +15,21 @@ AMFI expense disclosures are collected separately for the preceding month end. A
 * `api/v1/fund-intelligence.json` retains the full factsheet catalog for earlier clients.
 
 Run `python -m unittest discover -s scripts` and `python -m unittest discover -s tests` before building with `python scripts/build_api.py`. For an online refresh run `python scripts/refresh_amc_factsheets.py` and `python scripts/amfi_expenses.py` first.
+
+### JavaScript and document feeds
+
+The scheduled job uses headless Chromium for Axis, Bandhan, ITI, JM Financial, Mahindra Manulife, Navi, NJ, Tata, Taurus and Trust. This step runs before the normal refresh. Individual failures produce workflow warnings while other sources continue. The catalog keeps earlier observations when new documents cannot be verified.
+
+For a local refresh with the same sources, install the Python requirements and Poppler, then run the following in Bash.
+
+```bash
+python -m pip install playwright
+python -m playwright install chromium
+export AMC_DOWNLOAD_DIR="$(mktemp -d)"
+python scripts/factsheet_browser.py "$AMC_DOWNLOAD_DIR"
+python scripts/refresh_amc_factsheets.py
+python scripts/amfi_expenses.py
+python scripts/build_api.py
+```
+
+The temporary directory holds public downloads and a manifest. Use a new directory for each run. Check `gaps.missingAMCs` and `gaps.staleAMCs` in coverage.json separately. Discovery confirms a link was found. Only validated records count toward factsheet coverage.

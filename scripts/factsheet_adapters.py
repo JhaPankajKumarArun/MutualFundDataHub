@@ -227,6 +227,19 @@ class LabelledAssetsAdapter(GenericAdapter):
     """Only accept explicit crore amounts under an exact AMC scheme heading."""
     amount = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
     labels = {
+        "jm": r"(AA?UM) as on [A-Za-z]+ \d{1,2}, 20\d\d[ \t]+Rs\.",
+        "bandhan": r"(AA?UM) as on [A-Za-z]+ \d{1,2},[^\n]*\n[ \t]*₹",
+        "navi": r"(AA?UM)[ \t]+₹",
+        "tata": r"(AA?UM) as on [A-Za-z]+ \d{1,2}, 20\d\d[ \t]+₹",
+        "mahindra manulife": r"Monthly (AA?UM)[ \t]*:[ \t]*Rs\.?",
+        "taurus": r"(Month End AUM|Monthly Average AUM)[ \t]*:[ \t]*`",
+        "trustmf": r"(Month end AUM)[ \t]*:?[ \t]*`",
+        "axis": r"(AA?UM) as on [A-Za-z]+ \d{1,2}, 20\d\d[ \t]+₹",
+        "ask": r"(AA?UM):[ \t]*₹",
+        "mirae asset": r"(Net AUM|AAUM):[ \t]*₹",
+        "the wealth company": r"(AA?UM) as on \d{1,2}(?:st|rd|nd|th)? [A-Za-z]+[‘’']\d{2}[ \t]*`",
+        "franklin": r"(AA?UM) \(latest month end\)\s*:\s*`",
+        "nj": r"(AA?UM) as on \d{2}/\d{2}/20\d{2}:[ \t]*₹",
         "aditya birla sun life": r"(AA?UM) as on [A-Za-z]+ \d{1,2}, 20\d\d[ \t]+₹",
         "groww": r"(AA?UM)\s+`",
         "abakkus": r"(AA?UM)\s+\(latest month end\)\s*:\s*`",
@@ -240,11 +253,22 @@ class LabelledAssetsAdapter(GenericAdapter):
         self.name = prefix
 
     def rows(self, page, names):
-        heading = re.split(r"\s{2,}", page.strip().partition("\n")[0])[0]
+        lines = [line.strip() for line in page.splitlines() if line.strip()]
+        if not lines:
+            return []
+        if self.name == "axis" and lines[0].upper() == "FACTSHEET" and len(lines)>1:
+            lines = lines[1:]
+        heading = re.split(r"\s{2,}", lines[0])[0]
         name = norm(heading)
         if name not in names or not name.startswith(self.name + " "):
             return super().rows(page, names)
-        if self.name == "bajaj finserv":
+        if self.name == "choice":
+            column = page
+            pattern = r"^[ \t]*(Monthly Average AUM|Month-end AUM) \(₹ crore\):[ \t]*" + self.amount + r"(?=\s|$)"
+        elif self.name == "iti":
+            column = page
+            pattern = r"^[ \t]*(AA?UM) \(in ` Cr\)[ \t]+" + self.amount + r"(?=\s|$)"
+        elif self.name == "bajaj finserv":
             if not re.search(r"\*AUM \(IN ` CRORE\)", page, re.I):
                 return super().rows(page, names)
             column = page
@@ -260,7 +284,7 @@ class LabelledAssetsAdapter(GenericAdapter):
                        self.amount + r"[ \t]+(?:Crores?|Crs?)\.?(?=\s|$)")
         values = {}
         for label, value in re.findall(pattern, column, re.I | re.M):
-            key = "aum" if label.lower() in ("aum", "month end aum") else "averageAum"
+            key = "aum" if label.lower() in ("aum", "month end aum", "month-end aum", "net aum") else "averageAum"
             values.setdefault(key, set()).add(float(value.replace(",", "")))
         fields = {key: {"value":next(iter(v)), "unit":"Cr"} for key,v in values.items() if len(v)==1}
         if not fields:
@@ -319,7 +343,86 @@ class UTIAdapter(GenericAdapter):
         return [(name,None,fields)]
 
 
+class MonarchAdapter(GenericAdapter):
+    name = "monarch"
+
+    def rows(self, page, names):
+        lines = [line.strip() for line in page.splitlines() if line.strip()]
+        matches = {norm(line) for line in lines[:5] if norm(line).startswith("monarch ") and norm(line) in names}
+        if len(matches) != 1:
+            return []
+        for i,line in enumerate(lines):
+            if re.match(r"Month-end AUM\s+Monthly Average AUM\b",line):
+                cells = lines[i+1:i+5]
+                if len(cells)!=4 or not all(re.fullmatch(r"[\d,]+\.\d+", cells[j]) for j in (0,2)):
+                    continue
+                if not all(cells[j].startswith("₹ crore,") for j in (1,3)):
+                    continue
+                fields = {key:{"value":float(cells[j].replace(",","")), "unit":"Cr"}
+                          for key,j in (("aum",0),("averageAum",2))}
+                return [(matches.pop(),None,fields)]
+        return []
+
+
+class CarnelianAdapter(GenericAdapter):
+    name = "carnelian"
+
+    def rows(self, page, names):
+        heading = norm(page.strip().partition("\n")[0])
+        if heading not in names or not heading.startswith("carnelian "):
+            return []
+        # AUM units are missing on some pages. Only read the named TER table.
+        column = [line[:53].strip() for line in page.splitlines() if line[:53].strip()]
+        if column.count("Expense Ratio") != 1:
+            return []
+        i = column.index("Expense Ratio")
+        fields = {}
+        for line in column[i+1:i+3]:
+            hit = re.fullmatch(r"(Regular|Direct) Plan: TER\s+(\d+\.\d+)",line)
+            if hit and 0 < float(hit[2]) <= 10:
+                fields[hit[1].lower()+"TER"] = {"value":float(hit[2]),"unit":"%"}
+        return [(heading,None,fields)] if len(fields)==2 else []
+
+
+class LakshyaAdapter(GenericAdapter):
+    name = "lakshya"
+
+    def rows(self, page, names):
+        lines = [line.strip() for line in page.splitlines() if line.strip()]
+        matches = {norm(x) for x in lines if norm(x).startswith("lakshya ") and norm(x) in names}
+        if len(matches)!=1:
+            return []
+        headers = [i for i,line in enumerate(lines) if re.fullmatch(
+            r"Direct Growth NAV\s+Regular Growth NAV\s+Month-end AUM \(₹ crore\)\s+Monthly average AUM",line,re.I)]
+        if len(headers)!=1 or headers[0]+2>=len(lines):
+            return []
+        units,values=lines[headers[0]+1:headers[0]+3]
+        hit = re.fullmatch(r"₹[\d,.]+\s+₹[\d,.]+\s+(\d+\.\d+)\s+(\d+\.\d+)",values)
+        if not hit or units!="(AAUM) (₹ crore)":
+            return []
+        return [(matches.pop(),None,{"aum":{"value":float(hit[1]),"unit":"Cr"},
+                                     "averageAum":{"value":float(hit[2]),"unit":"Cr"}})]
+
+
 ADAPTERS={
+    "www.lakshyafunds.com":LakshyaAdapter(),
+    "www.mahindramanulife.com":LabelledAssetsAdapter("mahindra manulife"),
+    "public-assets.prod.navi-tech.in":LabelledAssetsAdapter("navi"),
+    "betacms.tatamutualfund.com":LabelledAssetsAdapter("tata"),
+    "www.taurusmutualfund.com":LabelledAssetsAdapter("taurus"),
+    "www.trustmf.com":LabelledAssetsAdapter("trustmf"),
+    "bandhanmutual.com":LabelledAssetsAdapter("bandhan"),
+    "www.jmfinancialmf.com":LabelledAssetsAdapter("jm"),
+    "www.monarchamc.in":MonarchAdapter(),
+    "carnelianmf.com":CarnelianAdapter(),
+    "www.axismf.com":LabelledAssetsAdapter("axis"),
+    "www.askmutualfund.com":LabelledAssetsAdapter("ask"),
+    "www.franklintempletonindia.com":LabelledAssetsAdapter("franklin"),
+    "www.wealthcompanyamc.in":LabelledAssetsAdapter("the wealth company"),
+    "www.miraeassetmf.co.in":LabelledAssetsAdapter("mirae asset"),
+    "choicemf.com":LabelledAssetsAdapter("choice"),
+    "itiamc.com":LabelledAssetsAdapter("iti"),
+    "downloads.njmutualfund.com":LabelledAssetsAdapter("nj"),
     "d3ce1o48hc5oli.cloudfront.net":UTIAdapter(),
     "mutualfund.adityabirlacapital.com":LabelledAssetsAdapter("aditya birla sun life"),
     "media.bajajamc.com":LabelledAssetsAdapter("bajaj finserv"),

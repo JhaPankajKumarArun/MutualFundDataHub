@@ -1,12 +1,13 @@
 """Conservative public factsheet extraction; no portfolio inputs."""
 import datetime as dt
+import os
 import json
 import re
 import subprocess
 import tempfile
 import time
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, urlencode
 from factsheet_schema import validate_fields
 from factsheet_merge import merge_candidates
 from factsheet_catalog import build_catalog
@@ -32,11 +33,36 @@ def load(url):
 def norm(s):
     return re.sub(r"[^a-z0-9]+"," ",s.lower()).strip()
 def scheme_name(s):
+    s = re.sub(r"^mahindramanulife\b", "Mahindra Manulife", s, flags=re.I)
     return re.sub(r"\s+(?:direct|regular|growth|idcw|dividend(?! yield\b))\b.*$","",norm(s))
 def links(url):
+    if url == SOURCES.get("Mirae Asset"):
+        response = requests.post("https://www.miraeassetmf.co.in/AjaxService/GetDownloadsData",
+            json={"request":{"modulename":"Factsheet","pgno":1,"pgsize":10}}, timeout=(12,35))
+        response.raise_for_status()
+        return [(urljoin(url,row["URL"]),row["Title"]) for row in response.json()["Data"]
+                if row["URL"].startswith("/docs/") and "factsheet" in row["Title"].lower()]
+    if url == SOURCES.get("Lakshya"):
+        result = []
+        for row in load(url).json()["data"]:
+            month = dt.date(int(row["reporting_year"]),int(row["reporting_month"]),1)
+            title = f"Lakshya Mutual Fund Factsheet - {month:%B %Y}"
+            query = urlencode({"document_id":row["document_id"],"download_name":title})
+            result.append((url.rsplit("/",1)[0]+"/download?"+query,title))
+        return result
     html = load(url).text
+    if url == SOURCES.get("Franklin Templeton"):
+        return [("https://www.franklintempletonindia.com/download"+path,"") for path in
+                re.findall(r'"literatureHref"\s*:\s*"(/en-in/fund-factsheets/[^"]+\.pdf)"',html)]
+    if url == SOURCES.get("Choice"):
+        return [(u,"") for u in embedded_pdfs(html) if u.startswith("https://choicemf.com/api/document/")]
+    if url == SOURCES.get("ASK"):
+        url = "https://www.askmutualfund.com/"
     soup = BeautifulSoup(html, "html.parser")
     anchors = [(urljoin(url, a["href"]), a.get_text(" ", strip=True)) for a in soup.select("a[href]")]
+    if url == SOURCES.get("The Wealth Company"):
+        anchors.extend((urljoin(url,path),"") for path in re.findall(
+            r'"url"\s*:\s*"(/uploads/[^"]+\.pdf)"',html.replace(r'\"','"')))
     if urlparse(url).hostname == "www.kotakmf.com":
         anchors += list(kotak_publications(anchors))
     known = {u for u, _ in anchors}
@@ -100,6 +126,24 @@ def main():
     pending_checkpoints={}
     initial_checkpoint_count=len(checkpoints)
     pages=set(SOURCES.values()) | set(FALLBACKS)
+    local_pdfs = {}
+    document_titles = {}
+    browser_sources = set()
+    if os.environ.get("AMC_DOWNLOAD_DIR"):
+        root = Path(os.environ["AMC_DOWNLOAD_DIR"])
+        manifest = root/"documents.json"
+        if manifest.exists():
+            from factsheet_browser import HOSTS
+            for address,entry in json.loads(manifest.read_text()).items():
+                if urlparse(address).hostname not in HOSTS.values() or not is_pdf(address):
+                    continue
+                pages.add(address)
+                browser_sources.update(SOURCES[key] for key,host in HOSTS.items()
+                                       if urlparse(address).hostname==host and key in SOURCES)
+                filename = entry["filename"]
+                document_titles[address] = entry["title"]
+                if filename and Path(filename).name==filename and (root/filename).is_file():
+                    local_pdfs[address] = root/filename
     for feed in uti_feed_urls(dt.date.today()):
         try:
             pages.update(uti_documents(load(feed).json()))
@@ -117,13 +161,13 @@ def main():
     except requests.RequestException as e:print("Directory unavailable:",e)
     processed = set()
     found={}
-    report={"directorySources":directory,"sources":[],"documents":[],"acceptedCodes":0,"amfiCatalogStatus":nav_status}
+    report={"browserSources":sorted(browser_sources),"directorySources":directory,"sources":[],"documents":[],"acceptedCodes":0,"amfiCatalogStatus":nav_status}
     for url in sorted(pages):
         source={"url":url,"status":"pending","pdfLinks":0,"datedLinks":0,"configuredAMCs":[name for name,source_url in SOURCES.items() if source_url==url]}
         source["directoryAMCs"] = [name for name, address in directory.items() if address == url]
         report['sources'].append(source)
         try:
-            pdfs=[(url,"")] if is_pdf(url) else [(u,t) for u,t in links(url) if is_pdf(u)]
+            pdfs=[(url,document_titles.get(url,""))] if is_pdf(url) else [(u,t) for u,t in links(url) if is_pdf(u)]
             dated,unknown=discovery_candidates(pdfs,dt.date.today())
             source['unrecognizedDateSamples']=unknown
             print("Discovery:",url,"PDF links:",len(pdfs),"dated:",len(dated),flush=True)
@@ -144,12 +188,12 @@ def main():
                 doc={'url':u,'status':'downloading','historical':historical}
                 report['documents'].append(doc)
                 try:
-                    response=load(u)
-                    if not response.content.startswith(b"%PDF"):
+                    raw=local_pdfs[u].read_bytes() if u in local_pdfs else load(u).content
+                    if not raw.startswith(b"%PDF"):
                         doc["status"]="not_pdf"
                         continue
                     with tempfile.TemporaryDirectory() as tmp:
-                        f=Path(tmp)/"factsheet.pdf";f.write_bytes(response.content)
+                        f=Path(tmp)/"factsheet.pdf";f.write_bytes(raw)
                         content=subprocess.check_output(["pdftotext","-layout",str(f),"-"],timeout=90).decode("utf-8",errors="replace")
                     import calendar
                     period = reporting_month(u,date,content)
