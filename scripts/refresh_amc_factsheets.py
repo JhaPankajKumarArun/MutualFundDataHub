@@ -36,6 +36,16 @@ def scheme_name(s):
     s = re.sub(r"^mahindramanulife\b", "Mahindra Manulife", s, flags=re.I)
     return re.sub(r"\s+(?:direct|regular|growth|idcw|dividend(?! yield\b))\b.*$","",norm(s))
 def links(url):
+    if url == SOURCES.get("Bank of India"):
+        response = requests.post(urljoin(url, "/AjaxService.asmx/GetDocuments"),
+            json={"pagno": 0, "category": None, "fromDate": None, "toDate": None,
+                  "LibraryName": "InvestorCorner", "folderName": "FACTSHEETS", "CategoryValue": "no"},
+            timeout=20)
+        response.raise_for_status()
+        rows = json.loads(response.json()["d"])["Documents"]
+        return [(row["FolderUrl"], row["DocName"]) for row in rows
+                if re.match(r"https://www\.boimf\.in/docs/default-source/investorcorner/factsheets/",
+                            row.get("FolderUrl", ""), re.I)]
     if url == SOURCES.get("Sundaram"):
         html = load(url).text
         route = re.search(r'/ajax/Modules_Forms_Download_Downloads,App_Web_[a-z0-9]+\.ashx', html, re.I)

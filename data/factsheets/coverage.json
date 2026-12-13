@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 6618,
+  "acceptedCodes": 6730,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -12183,17 +12183,40 @@
           "139530"
         ],
         "fieldCoverage": {
-          "139527": [],
-          "139528": [],
-          "139529": [],
-          "139530": []
+          "139527": [
+            "aum",
+            "averageAum",
+            "beta",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "139528": [
+            "aum",
+            "averageAum",
+            "beta",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "139529": [
+            "aum",
+            "averageAum",
+            "beta",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "139530": [
+            "aum",
+            "averageAum",
+            "beta",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "139527",
-          "139528",
-          "139529",
-          "139530"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india aggressive hybrid fund"
       },
       {
@@ -12208,25 +12231,56 @@
           "143620"
         ],
         "fieldCoverage": {
-          "143613": [],
-          "143614": [],
-          "143615": [],
-          "143616": [],
-          "143617": [],
-          "143618": [],
-          "143619": [],
-          "143620": []
+          "143613": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe"
+          ],
+          "143614": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe"
+          ],
+          "143615": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe"
+          ],
+          "143616": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe"
+          ],
+          "143617": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe"
+          ],
+          "143618": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe"
+          ],
+          "143619": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe"
+          ],
+          "143620": [
+            "aum",
+            "averageAum",
+            "beta",
+            "sharpe"
+          ]
         },
-        "missingCodes": [
-          "143613",
-          "143614",
-          "143615",
-          "143616",
-          "143617",
-          "143618",
-          "143619",
-          "143620"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india arbitrage fund"
       },
       {
@@ -12237,17 +12291,36 @@
           "127852"
         ],
         "fieldCoverage": {
-          "127849": [],
-          "127850": [],
-          "127851": [],
-          "127852": []
+          "127849": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "127850": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "127851": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "127852": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "127849",
-          "127850",
-          "127851",
-          "127852"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india balanced advantage fund"
       },
       {
@@ -12258,17 +12331,36 @@
           "154096"
         ],
         "fieldCoverage": {
-          "154093": [],
-          "154094": [],
-          "154095": [],
-          "154096": []
+          "154093": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "154094": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "154095": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "154096": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "154093",
-          "154094",
-          "154095",
-          "154096"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india banking financial services fund"
       },
       {
@@ -12279,17 +12371,44 @@
           "152791"
         ],
         "fieldCoverage": {
-          "152788": [],
-          "152789": [],
-          "152790": [],
-          "152791": []
+          "152788": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "152789": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "152790": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "152791": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "152788",
-          "152789",
-          "152790",
-          "152791"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india business cycle fund"
       },
       {
@@ -12307,31 +12426,85 @@
           "119396"
         ],
         "fieldCoverage": {
-          "111712": [],
-          "111713": [],
-          "111714": [],
-          "111715": [],
-          "111716": [],
-          "111717": [],
-          "111718": [],
-          "119393": [],
-          "119394": [],
-          "119395": [],
-          "119396": []
+          "111712": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "111713": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "111714": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "111715": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "111716": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "111717": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "111718": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "119393": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "119394": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "119395": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "119396": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "111712",
-          "111713",
-          "111714",
-          "111715",
-          "111716",
-          "111717",
-          "111718",
-          "119393",
-          "119394",
-          "119395",
-          "119396"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india conservative hybrid fund"
       },
       {
@@ -12342,17 +12515,44 @@
           "153142"
         ],
         "fieldCoverage": {
-          "153139": [],
-          "153140": [],
-          "153141": [],
-          "153142": []
+          "153139": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "153140": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "153141": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "153142": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "153139",
-          "153140",
-          "153141",
-          "153142"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india consumption fund"
       },
       {
@@ -12383,21 +12583,62 @@
           "119352"
         ],
         "fieldCoverage": {
-          "111708": [],
-          "111709": [],
-          "111710": [],
-          "111711": [],
-          "119351": [],
-          "119352": []
+          "111708": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "111709": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "111710": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "111711": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "119351": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "119352": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "111708",
-          "111709",
-          "111710",
-          "111711",
-          "119351",
-          "119352"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india elss tax saver fund"
       },
       {
@@ -12408,17 +12649,44 @@
           "148407"
         ],
         "fieldCoverage": {
-          "148404": [],
-          "148405": [],
-          "148406": [],
-          "148407": []
+          "148404": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "148405": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "148406": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "148407": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "148404",
-          "148405",
-          "148406",
-          "148407"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india flexi cap fund"
       },
       {
@@ -12429,17 +12697,44 @@
           "148983"
         ],
         "fieldCoverage": {
-          "148980": [],
-          "148981": [],
-          "148982": [],
-          "148983": []
+          "148980": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "148981": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "148982": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "148983": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "148980",
-          "148981",
-          "148982",
-          "148983"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india large cap fund"
       },
       {
@@ -12458,33 +12753,116 @@
           "119350"
         ],
         "fieldCoverage": {
-          "110598": [],
-          "110599": [],
-          "110601": [],
-          "110603": [],
-          "110604": [],
-          "110606": [],
-          "110607": [],
-          "110608": [],
-          "119300": [],
-          "119346": [],
-          "119349": [],
-          "119350": []
+          "110598": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "110599": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "110601": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "110603": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "110604": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "110606": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "110607": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "110608": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "119300": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "119346": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "119349": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "119350": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "110598",
-          "110599",
-          "110601",
-          "110603",
-          "110604",
-          "110606",
-          "110607",
-          "110608",
-          "119300",
-          "119346",
-          "119349",
-          "119350"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india large mid cap fund"
       },
       {
@@ -12555,21 +12933,62 @@
           "119365"
         ],
         "fieldCoverage": {
-          "112359": [],
-          "112360": [],
-          "112361": [],
-          "119363": [],
-          "119364": [],
-          "119365": []
+          "112359": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "112360": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "112361": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "119363": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "119364": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "119365": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "112359",
-          "112360",
-          "112361",
-          "119363",
-          "119364",
-          "119365"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india manufacturing infrastructure fund"
       },
       {
@@ -12580,17 +12999,44 @@
           "153729"
         ],
         "fieldCoverage": {
-          "153726": [],
-          "153727": [],
-          "153728": [],
-          "153729": []
+          "153726": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "153727": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "153728": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "153729": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "153726",
-          "153727",
-          "153728",
-          "153729"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india mid cap fund"
       },
       {
@@ -12647,25 +13093,40 @@
           "153301"
         ],
         "fieldCoverage": {
-          "153292": [],
-          "153293": [],
-          "153294": [],
-          "153295": [],
-          "153296": [],
-          "153298": [],
-          "153299": [],
-          "153301": []
+          "153292": [
+            "aum",
+            "averageAum"
+          ],
+          "153293": [
+            "aum",
+            "averageAum"
+          ],
+          "153294": [
+            "aum",
+            "averageAum"
+          ],
+          "153295": [
+            "aum",
+            "averageAum"
+          ],
+          "153296": [
+            "aum",
+            "averageAum"
+          ],
+          "153298": [
+            "aum",
+            "averageAum"
+          ],
+          "153299": [
+            "aum",
+            "averageAum"
+          ],
+          "153301": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "153292",
-          "153293",
-          "153294",
-          "153295",
-          "153296",
-          "153298",
-          "153299",
-          "153301"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india money market fund"
       },
       {
@@ -12676,17 +13137,44 @@
           "152399"
         ],
         "fieldCoverage": {
-          "152395": [],
-          "152396": [],
-          "152398": [],
-          "152399": []
+          "152395": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "152396": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "152398": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "152399": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "152395",
-          "152396",
-          "152398",
-          "152399"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india multi asset allocation fund"
       },
       {
@@ -12697,17 +13185,44 @@
           "151446"
         ],
         "fieldCoverage": {
-          "151443": [],
-          "151444": [],
-          "151445": [],
-          "151446": []
+          "151443": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "151444": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "151445": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "151446": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "151443",
-          "151444",
-          "151445",
-          "151446"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india multi cap fund"
       },
       {
@@ -12788,21 +13303,32 @@
           "119384"
         ],
         "fieldCoverage": {
-          "111585": [],
-          "111589": [],
-          "111590": [],
-          "119382": [],
-          "119383": [],
-          "119384": []
+          "111585": [
+            "aum",
+            "averageAum"
+          ],
+          "111589": [
+            "aum",
+            "averageAum"
+          ],
+          "111590": [
+            "aum",
+            "averageAum"
+          ],
+          "119382": [
+            "aum",
+            "averageAum"
+          ],
+          "119383": [
+            "aum",
+            "averageAum"
+          ],
+          "119384": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "111585",
-          "111589",
-          "111590",
-          "119382",
-          "119383",
-          "119384"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india short term fund"
       },
       {
@@ -12813,17 +13339,44 @@
           "145678"
         ],
         "fieldCoverage": {
-          "145675": [],
-          "145676": [],
-          "145677": [],
-          "145678": []
+          "145675": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "145676": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "145677": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ],
+          "145678": [
+            "aum",
+            "averageAum",
+            "beta",
+            "largeCap",
+            "midCap",
+            "sharpe",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "145675",
-          "145676",
-          "145677",
-          "145678"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india small cap fund"
       },
       {
@@ -12837,23 +13390,36 @@
           "126389"
         ],
         "fieldCoverage": {
-          "109264": [],
-          "109269": [],
-          "111970": [],
-          "119379": [],
-          "119380": [],
-          "119381": [],
-          "126389": []
+          "109264": [
+            "aum",
+            "averageAum"
+          ],
+          "109269": [
+            "aum",
+            "averageAum"
+          ],
+          "111970": [
+            "aum",
+            "averageAum"
+          ],
+          "119379": [
+            "aum",
+            "averageAum"
+          ],
+          "119380": [
+            "aum",
+            "averageAum"
+          ],
+          "119381": [
+            "aum",
+            "averageAum"
+          ],
+          "126389": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "109264",
-          "109269",
-          "111970",
-          "119379",
-          "119380",
-          "119381",
-          "126389"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india ultra short term fund"
       },
       {
@@ -12864,17 +13430,36 @@
           "154696"
         ],
         "fieldCoverage": {
-          "154693": [],
-          "154694": [],
-          "154695": [],
-          "154696": []
+          "154693": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "154694": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "154695": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ],
+          "154696": [
+            "aum",
+            "averageAum",
+            "largeCap",
+            "midCap",
+            "smallCap"
+          ]
         },
-        "missingCodes": [
-          "154693",
-          "154694",
-          "154695",
-          "154696"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india value fund"
       }
     ],
@@ -98053,14 +98638,14 @@
     },
     {
       "amfiCodes": 144,
-      "candidateCodes": 24,
-      "catalogCodes": 24,
-      "codesWithMetrics": 24,
+      "candidateCodes": 136,
+      "catalogCodes": 136,
+      "codesWithMetrics": 136,
       "currentCodes": 0,
-      "latestReportingDate": "2022-05-31",
-      "missingCodes": 120,
+      "latestReportingDate": "2026-10-31",
+      "missingCodes": 8,
       "name": "Bank of India Mutual Fund",
-      "staleCodes": 24
+      "staleCodes": 136
     },
     {
       "amfiCodes": 255,
@@ -98583,8 +99168,8 @@
     "https://www.taurusmutualfund.com/factsheet",
     "https://www.trustmf.com/downloads?activeTab=factsheets"
   ],
-  "candidateCodes": 6618,
-  "catalogCodes": 7078,
+  "candidateCodes": 6730,
+  "catalogCodes": 7190,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
     "ASK MUTUAL FUND": "https://www.askmutualfund.com/#/downloads",
@@ -102476,6 +103061,24 @@
       "reportingMonth": "2026-11-30",
       "status": "extracted",
       "url": "https://www.sundarammutual.com/uploaddir/consolidated_factsheet/Consolidated_Factsheet_12_2026_101226_120613.pdf"
+    },
+    {
+      "adapter": "bank of india",
+      "candidateCodes": 136,
+      "distinctSchemes": 23,
+      "fieldCodeCounts": {
+        "aum": 136,
+        "averageAum": 136,
+        "beta": 68,
+        "largeCap": 79,
+        "midCap": 83,
+        "sharpe": 68,
+        "smallCap": 83
+      },
+      "historical": false,
+      "reportingMonth": "2026-10-31",
+      "status": "extracted",
+      "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-october-2026.pdf?sfvrsn=fca71e2e_3"
     }
   ],
   "gaps": {
@@ -105526,7 +106129,7 @@
   "hsbcHistoricalCheckpointCount": 72,
   "hsbcHistoricalNewCheckpoints": 0,
   "hsbcHistoricalUncheckpointedAttempts": 6,
-  "runMode": "Combined validated catalog and targeted refresh of Sundaram consolidated factsheet using official downloads. Source diagnostics span multiple runs.",
+  "runMode": "Combined validated catalog and targeted refresh of Bank of India public listing using official downloads. Source diagnostics span multiple runs.",
   "sources": [
     {
       "configuredAMCs": [
@@ -107265,17 +107868,6 @@
     },
     {
       "configuredAMCs": [
-        "Bank of India"
-      ],
-      "datedLinks": 0,
-      "directoryAMCs": [],
-      "errorType": "RequestException",
-      "pdfLinks": 0,
-      "status": "failed",
-      "url": "https://www.boimf.in/investor-corner"
-    },
-    {
-      "configuredAMCs": [
         "DSP"
       ],
       "datedLinks": 0,
@@ -107307,6 +107899,58 @@
       "format": "json",
       "status": "extracted",
       "url": "https://www.sundarammutual.com/Upload/JSON/Fund_Card_data.json"
+    },
+    {
+      "configuredAMCs": [
+        "Bank of India"
+      ],
+      "datedLinks": 208,
+      "directoryAMCs": [],
+      "pdfLinks": 218,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "FACTSHEET7JUN11",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet7jun11.pdf?sfvrsn=39784059_2"
+        },
+        {
+          "title": "FACTSHEET_AUGUST11V2",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet_august11v2.pdf?sfvrsn=919d1854_2"
+        },
+        {
+          "title": "FACTSHEET_DEC_FINAL",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet_dec_final.pdf?sfvrsn=d234c4e2_2"
+        },
+        {
+          "title": "FACTSHEET_FEB",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet_feb.pdf?sfvrsn=2836fddd_2"
+        },
+        {
+          "title": "FACTSHEET_MAY11V",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet_may11v.pdf?sfvrsn=3c08ec15_2"
+        },
+        {
+          "title": "FACTSHEET_SEPT_2008",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet_sept_2008.pdf?sfvrsn=a14f1d8a_2"
+        },
+        {
+          "title": "FACTSHEETFEBRUARY11",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheetfebruary11.pdf?sfvrsn=eff97711_2"
+        },
+        {
+          "title": "FACTSHEETJANUARY2011",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheetjanuary2011.pdf?sfvrsn=82f4dd3a_2"
+        },
+        {
+          "title": "FACTSHEETMARCH11",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheetmarch11.pdf?sfvrsn=1faa43e3_2"
+        },
+        {
+          "title": "FINAL_FACTSHEET_FOR_THE_MONTH_OF_OCTOBER",
+          "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/final_factsheet_for_the_month_of_october.pdf?sfvrsn=5f25ed24_2"
+        }
+      ],
+      "url": "https://www.boimf.in/investor-corner"
     }
   ],
   "unclassifiedAmfiCodes": 22

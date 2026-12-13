@@ -227,6 +227,7 @@ class LabelledAssetsAdapter(GenericAdapter):
     """Only accept explicit crore amounts under an exact AMC scheme heading."""
     amount = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
     labels = {
+        "bank of india": r"(AA?UM)[ \t]+[`₹]",
         "sundaram": r"(AA?UM) \(Cr\)[ \t]+[\uf156₹`]",
         "jm": r"(AA?UM) as on [A-Za-z]+ \d{1,2}, 20\d\d[ \t]+Rs\.",
         "bandhan": r"(AA?UM) as on [A-Za-z]+ \d{1,2},[^\n]*\n[ \t]*₹",
@@ -269,7 +270,8 @@ class LabelledAssetsAdapter(GenericAdapter):
                 values = set(re.findall(r"^" + label + r"\n+[`₹] *" + self.amount + r" Crs?\.", left, re.M))
                 if len(values) == 1:
                     fields[key] = {"value": float(values.pop().replace(",", "")), "unit": "Cr"}
-            return [(name, None, fields)] if fields else []
+            if fields:
+                return [(name, None, fields)]
         if self.name == "axis" and lines[0].upper() == "FACTSHEET" and len(lines)>1:
             lines = lines[1:]
         heading = re.split(r"\s{2,}", lines[0])[0]
