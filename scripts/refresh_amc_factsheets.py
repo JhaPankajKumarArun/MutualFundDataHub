@@ -10,6 +10,7 @@ import time
 from pathlib import Path
 from urllib.parse import urljoin, urlparse, urlencode
 from factsheet_schema import validate_fields
+from factsheet_metrics import shared_metrics
 from factsheet_merge import merge_candidates
 from factsheet_catalog import build_catalog
 from factsheet_adapters import adapter_for, extract, hsbc_profile
@@ -275,7 +276,15 @@ def main():
                                 rejected_profiles.append({"page":page_number,"titles":titles,"exactMatches":[t for t in titles if norm(t) in names],"benchmarkEvidence":[line[:250] for i,line in enumerate(lines) if re.search(r"benchmark name",line,re.I) or (i and re.search(r"benchmark name",lines[i-1],re.I))][:8]})
                         for name,benchmark,fields in rows:
                             matched_names.add(name)
+                        shared = shared_metrics(page) if len({row[0] for row in rows}) == 1 else {}
                         for n,value,fields in rows:
+                            if shared:
+                                fields = {**shared, **fields}
+                                if "publishedPerformance" in shared:
+                                    fields["publishedPerformance"] = {
+                                        **fields.get("publishedPerformance", {}),
+                                        **shared["publishedPerformance"],
+                                    }
                             validated=validate_fields(fields,asof)
                             if set(fields)-set(validated):print('Rejected fields:',n,sorted(set(fields)-set(validated)),flush=True)
                             fields=validated

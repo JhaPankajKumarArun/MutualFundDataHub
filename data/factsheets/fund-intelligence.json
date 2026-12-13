@@ -461941,7 +461941,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -461973,6 +461973,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -461988,6 +461994,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
             ],
             "stddev": [
@@ -462006,6 +462015,10 @@
             "beta": {
               "unit": "",
               "value": 0.9
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -462058,7 +462071,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -462090,6 +462103,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -462105,6 +462124,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
             ],
             "stddev": [
@@ -462123,6 +462145,10 @@
             "beta": {
               "unit": "",
               "value": 0.9
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -462175,7 +462201,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -462207,6 +462233,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -462222,6 +462254,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
             ],
             "stddev": [
@@ -462240,6 +462275,10 @@
             "beta": {
               "unit": "",
               "value": 0.9
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -462292,7 +462331,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -462324,6 +462363,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -462339,6 +462384,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
             ],
             "stddev": [
@@ -462357,6 +462405,10 @@
             "beta": {
               "unit": "",
               "value": 0.9
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -471459,7 +471511,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -471491,6 +471543,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -471506,6 +471564,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
             ],
             "stddev": [
@@ -471524,6 +471585,10 @@
             "beta": {
               "unit": "",
               "value": 1.03
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -471576,7 +471641,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -471608,6 +471673,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -471623,6 +471694,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
             ],
             "stddev": [
@@ -471641,6 +471715,10 @@
             "beta": {
               "unit": "",
               "value": 1.03
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -471694,7 +471772,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -471726,6 +471804,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -471741,6 +471825,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
             ],
             "stddev": [
@@ -471759,6 +471846,10 @@
             "beta": {
               "unit": "",
               "value": 1.03
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -471811,7 +471902,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -471843,6 +471934,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -471858,6 +471955,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
             ],
             "stddev": [
@@ -471876,6 +471976,10 @@
             "beta": {
               "unit": "",
               "value": 1.03
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -477499,7 +477603,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -477531,6 +477635,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -477546,6 +477656,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -477564,6 +477677,10 @@
             "beta": {
               "unit": "",
               "value": 0.98
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -477616,7 +477733,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -477648,6 +477765,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -477663,6 +477786,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -477681,6 +477807,10 @@
             "beta": {
               "unit": "",
               "value": 0.98
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -477734,7 +477864,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -477766,6 +477896,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -477781,6 +477917,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -477799,6 +477938,10 @@
             "beta": {
               "unit": "",
               "value": 0.98
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -477851,7 +477994,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -477883,6 +478026,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -477898,6 +478047,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -477916,6 +478068,10 @@
             "beta": {
               "unit": "",
               "value": 0.98
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -484675,7 +484831,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -484707,6 +484863,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -484722,6 +484884,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -484740,6 +484905,10 @@
             "beta": {
               "unit": "",
               "value": 0.96
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -484793,7 +484962,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -484825,6 +484994,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -484840,6 +485015,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -484858,6 +485036,10 @@
             "beta": {
               "unit": "",
               "value": 0.96
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -484910,7 +485092,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -484942,6 +485124,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -484957,6 +485145,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -484975,6 +485166,10 @@
             "beta": {
               "unit": "",
               "value": 0.96
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -485027,7 +485222,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -485059,6 +485254,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -485074,6 +485275,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -485092,6 +485296,10 @@
             "beta": {
               "unit": "",
               "value": 0.96
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -521785,7 +521993,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -521817,6 +522025,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -521832,6 +522046,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
             ],
             "stddev": [
@@ -521850,6 +522067,10 @@
             "beta": {
               "unit": "",
               "value": 0.92
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -521902,7 +522123,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -521934,6 +522155,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -521949,6 +522176,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
             ],
             "stddev": [
@@ -521967,6 +522197,10 @@
             "beta": {
               "unit": "",
               "value": 0.92
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -522020,7 +522254,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -522052,6 +522286,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -522067,6 +522307,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
             ],
             "stddev": [
@@ -522085,6 +522328,10 @@
             "beta": {
               "unit": "",
               "value": 0.92
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -522138,7 +522385,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -522170,6 +522417,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -522185,6 +522438,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
             ],
             "stddev": [
@@ -522203,6 +522459,10 @@
             "beta": {
               "unit": "",
               "value": 0.92
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -543929,7 +544189,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -543961,6 +544221,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -543976,6 +544242,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -543994,6 +544263,10 @@
             "beta": {
               "unit": "",
               "value": 0.95
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -544046,7 +544319,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -544078,6 +544351,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -544093,6 +544372,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -544111,6 +544393,10 @@
             "beta": {
               "unit": "",
               "value": 0.95
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -544164,7 +544450,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -544196,6 +544482,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -544211,6 +544503,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -544229,6 +544524,10 @@
             "beta": {
               "unit": "",
               "value": 0.95
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -544281,7 +544580,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -544313,6 +544612,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -544328,6 +544633,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -544346,6 +544654,10 @@
             "beta": {
               "unit": "",
               "value": 0.95
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -564937,7 +565249,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -564969,6 +565281,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -564984,6 +565302,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
             ],
             "stddev": [
@@ -565002,6 +565323,10 @@
             "beta": {
               "unit": "",
               "value": 1.13
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -565054,7 +565379,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -565086,6 +565411,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -565101,6 +565432,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
             ],
             "stddev": [
@@ -565119,6 +565453,10 @@
             "beta": {
               "unit": "",
               "value": 1.13
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -565172,7 +565510,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -565204,6 +565542,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -565219,6 +565563,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
             ],
             "stddev": [
@@ -565237,6 +565584,10 @@
             "beta": {
               "unit": "",
               "value": 1.13
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -565290,7 +565641,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -565322,6 +565673,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -565337,6 +565694,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
             ],
             "stddev": [
@@ -565355,6 +565715,10 @@
             "beta": {
               "unit": "",
               "value": 1.13
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -581782,7 +582146,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -581814,6 +582178,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -581829,6 +582199,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
             ],
             "stddev": [
@@ -581847,6 +582220,10 @@
             "beta": {
               "unit": "",
               "value": 0.89
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -581900,7 +582277,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -581932,6 +582309,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -581947,6 +582330,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
             ],
             "stddev": [
@@ -581965,6 +582351,10 @@
             "beta": {
               "unit": "",
               "value": 0.89
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -582018,7 +582408,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -582050,6 +582440,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -582065,6 +582461,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
             ],
             "stddev": [
@@ -582083,6 +582482,10 @@
             "beta": {
               "unit": "",
               "value": 0.89
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -582135,7 +582538,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -582167,6 +582570,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -582182,6 +582591,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
             ],
             "stddev": [
@@ -582200,6 +582612,10 @@
             "beta": {
               "unit": "",
               "value": 0.89
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -619655,7 +620071,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -619687,6 +620103,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -619702,6 +620124,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
             ],
             "stddev": [
@@ -619720,6 +620145,10 @@
             "beta": {
               "unit": "",
               "value": 0.51
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -619772,7 +620201,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -619804,6 +620233,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -619819,6 +620254,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
             ],
             "stddev": [
@@ -619837,6 +620275,10 @@
             "beta": {
               "unit": "",
               "value": 0.51
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -619890,7 +620332,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -619922,6 +620364,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -619937,6 +620385,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
             ],
             "stddev": [
@@ -619955,6 +620406,10 @@
             "beta": {
               "unit": "",
               "value": 0.51
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -620008,7 +620463,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -620040,6 +620495,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -620055,6 +620516,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
             ],
             "stddev": [
@@ -620073,6 +620537,10 @@
             "beta": {
               "unit": "",
               "value": 0.51
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -627019,7 +627487,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -627051,6 +627519,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -627066,6 +627540,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
             ],
             "stddev": [
@@ -627084,6 +627561,10 @@
             "beta": {
               "unit": "",
               "value": 0.9
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -627136,7 +627617,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -627168,6 +627649,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -627183,6 +627670,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
             ],
             "stddev": [
@@ -627201,6 +627691,10 @@
             "beta": {
               "unit": "",
               "value": 0.9
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -627254,7 +627748,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -627286,6 +627780,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -627301,6 +627801,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
             ],
             "stddev": [
@@ -627319,6 +627822,10 @@
             "beta": {
               "unit": "",
               "value": 0.9
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -627371,7 +627878,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -627403,6 +627910,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -627418,6 +627931,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
             ],
             "stddev": [
@@ -627436,6 +627952,10 @@
             "beta": {
               "unit": "",
               "value": 0.9
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -675216,7 +675736,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -675248,6 +675768,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -675263,6 +675789,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -675281,6 +675810,10 @@
             "beta": {
               "unit": "",
               "value": 0.93
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -675334,7 +675867,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -675366,6 +675899,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -675381,6 +675920,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -675399,6 +675941,10 @@
             "beta": {
               "unit": "",
               "value": 0.93
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -675452,7 +675998,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -675484,6 +676030,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -675499,6 +676051,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -675517,6 +676072,10 @@
             "beta": {
               "unit": "",
               "value": 0.93
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -675569,7 +676128,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -675601,6 +676160,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -675616,6 +676181,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -675634,6 +676202,10 @@
             "beta": {
               "unit": "",
               "value": 0.93
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -694000,7 +694572,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -694032,6 +694604,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -694047,6 +694625,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
             ],
             "stddev": [
@@ -694065,6 +694646,10 @@
             "beta": {
               "unit": "",
               "value": 1.46
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -694118,7 +694703,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -694150,6 +694735,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -694165,6 +694756,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
             ],
             "stddev": [
@@ -694183,6 +694777,10 @@
             "beta": {
               "unit": "",
               "value": 1.46
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -694235,7 +694833,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -694267,6 +694865,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -694282,6 +694886,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
             ],
             "stddev": [
@@ -694300,6 +694907,10 @@
             "beta": {
               "unit": "",
               "value": 1.46
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -694353,7 +694964,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -694385,6 +694996,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -694400,6 +695017,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
             ],
             "stddev": [
@@ -694418,6 +695038,10 @@
             "beta": {
               "unit": "",
               "value": 1.46
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -770730,7 +771354,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -770762,6 +771386,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -770777,6 +771407,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -770795,6 +771428,10 @@
             "beta": {
               "unit": "",
               "value": 0.89
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -770848,7 +771485,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -770880,6 +771517,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -770895,6 +771538,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -770913,6 +771559,10 @@
             "beta": {
               "unit": "",
               "value": 0.89
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -770966,7 +771616,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -770998,6 +771648,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -771013,6 +771669,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -771031,6 +771690,10 @@
             "beta": {
               "unit": "",
               "value": 0.89
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -771083,7 +771746,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -771115,6 +771778,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -771130,6 +771799,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
             ],
             "stddev": [
@@ -771148,6 +771820,10 @@
             "beta": {
               "unit": "",
               "value": 0.89
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -1127798,7 +1128474,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -1127830,6 +1128506,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -1127845,6 +1128527,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
             ],
             "stddev": [
@@ -1127863,6 +1128548,10 @@
             "beta": {
               "unit": "",
               "value": 1.03
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -1127915,7 +1128604,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -1127947,6 +1128636,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -1127962,6 +1128657,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
             ],
             "stddev": [
@@ -1127980,6 +1128678,10 @@
             "beta": {
               "unit": "",
               "value": 1.03
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -1128033,7 +1128735,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -1128065,6 +1128767,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -1128080,6 +1128788,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
             ],
             "stddev": [
@@ -1128098,6 +1128809,10 @@
             "beta": {
               "unit": "",
               "value": 1.03
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",
@@ -1128151,7 +1128866,7 @@
             "publishedPerformance": "missing",
             "regularBER": "missing",
             "regularTER": "missing",
-            "riskFreeRate": "missing",
+            "riskFreeRate": "validated",
             "schemeCategory": "missing",
             "schemeRiskometer": "missing",
             "schemeType": "missing",
@@ -1128183,6 +1128898,12 @@
                 "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
               }
             ],
+            "riskFreeRate": [
+              {
+                "page": 1,
+                "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+              }
+            ],
             "stddev": [
               {
                 "page": 1,
@@ -1128198,6 +1128919,9 @@
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
             ],
             "beta": [
+              "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+            ],
+            "riskFreeRate": [
               "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
             ],
             "stddev": [
@@ -1128216,6 +1128940,10 @@
             "beta": {
               "unit": "",
               "value": 1.03
+            },
+            "riskFreeRate": {
+              "unit": "%",
+              "value": 5.74
             },
             "stddev": {
               "unit": "%",

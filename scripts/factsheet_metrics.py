@@ -1,10 +1,11 @@
 """Conservative extraction of explicitly labelled scheme metrics."""
 import re
-FIELDS={"beta":("Beta",""),"sharpe":("Sharpe Ratio",""),"sortino":("Sortino Ratio",""),"stddev":("Standard Deviation","%"),"equityTurnover":("Equity Turnover","%"),"totalTurnover":("Total Turnover","%"),"riskFreeRate":("Risk free rate","%"),"ytm":("Yield to Maturity|YTM","%"),"modifiedDuration":("Modified Duration","Years"),"macaulayDuration":("Macaulay Duration","Years"),"largeCap":("Large Cap","%"),"midCap":("Mid Cap","%"),"smallCap":("Small Cap","%")}
-def metrics(page):
+FIELDS={"beta":("Beta",""),"sharpe":("Sharpe Ratio",""),"sortino":(r"Sortino[ \t]+Ratio",""),"stddev":("Standard Deviation","%"),"equityTurnover":("Equity Turnover","%"),"totalTurnover":(r"Total(?:[ \t]+Portfolio)?[ \t]+Turnover(?:[ \t]+Ratio)?","%"),"riskFreeRate":(r"Risk[- \t]+free[ \t]+rate","%"),"ytm":("Yield to Maturity|YTM","%"),"modifiedDuration":("Modified Duration","Years"),"macaulayDuration":("Macaulay Duration","Years"),"largeCap":("Large Cap","%"),"midCap":("Mid Cap","%"),"smallCap":("Small Cap","%")}
+def metrics(page, keys=FIELDS):
     """Match explicit labels and units in isolated or multi-column rows."""
     result={}
-    for key,(label,unit) in FIELDS.items():
+    for key in keys:
+        label, unit = FIELDS[key]
         prefix=r"(?:^[ \t]*|(?<![ \t])[ \t]{2,})(?:\d+[.)]?[ \t]+)?(?:"+label+r")"
         num=r"(-?\d+(?:\.\d+)?)"
         end=r"(?=[ \t]*$|[ \t]{2,}\S)"
@@ -19,6 +20,26 @@ def metrics(page):
             if key in ("largeCap","midCap","smallCap") and v>100:continue
             result[key]={"value":v,"unit":unit}
     return result
+
+
+def shared_metrics(page):
+    """Extract explicitly disclosed metrics from a page matched to one scheme."""
+    fields = metrics(page, ("sortino", "totalTurnover", "riskFreeRate"))
+    # Some sheets disclose the Sharpe calculation assumption as a footnote.
+    footnotes = {float(value) for value in re.findall(
+        r"^[ \t]*[#*]?[ \t]*Risk[- \t]+free rate assumed to be[ \t]+(-?\d+(?:\.\d+)?)[ \t]*%",
+        page, re.I | re.M)}
+    if "riskFreeRate" in fields:
+        footnotes.add(fields["riskFreeRate"]["value"])
+    if len(footnotes) == 1:
+        fields["riskFreeRate"] = {"value": footnotes.pop(), "unit": "%"}
+    elif len(footnotes) > 1:
+        fields.pop("riskFreeRate", None)
+    fields.update(expense_metrics(page))
+    performance = labelled_performance(page)
+    if performance:
+        fields["publishedPerformance"] = performance
+    return fields
 
 
 def hsbc_metrics(page):
