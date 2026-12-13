@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 6730,
+  "acceptedCodes": 6922,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -13466,34 +13466,6 @@
     "Baroda BNP Paribas Mutual Fund": [
       {
         "amfiCodes": [
-          "152807",
-          "152808",
-          "152809",
-          "152810"
-        ],
-        "fieldCoverage": {
-          "152807": [
-            "beta",
-            "stddev"
-          ],
-          "152808": [
-            "beta",
-            "stddev"
-          ],
-          "152809": [
-            "beta",
-            "stddev"
-          ],
-          "152810": [
-            "beta",
-            "stddev"
-          ]
-        },
-        "missingCodes": [],
-        "normalizedName": "baroda bnp paribas"
-      },
-      {
-        "amfiCodes": [
           "150258",
           "150259",
           "150260",
@@ -13501,18 +13473,26 @@
         ],
         "fieldCoverage": {
           "150258": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150259": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150260": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150261": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -13528,17 +13508,24 @@
           "150287"
         ],
         "fieldCoverage": {
-          "150284": [],
-          "150285": [],
-          "150286": [],
-          "150287": []
+          "150284": [
+            "aum",
+            "averageAum"
+          ],
+          "150285": [
+            "aum",
+            "averageAum"
+          ],
+          "150286": [
+            "aum",
+            "averageAum"
+          ],
+          "150287": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "150284",
-          "150285",
-          "150286",
-          "150287"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas aqua fund of fund"
       },
       {
@@ -13554,34 +13541,50 @@
         ],
         "fieldCoverage": {
           "150250": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150251": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150252": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150253": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150254": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150255": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150256": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150257": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -13598,18 +13601,26 @@
         ],
         "fieldCoverage": {
           "145387": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "145389": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "145396": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "145397": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -13626,18 +13637,26 @@
         ],
         "fieldCoverage": {
           "117547": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "117549": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "119333": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "119334": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -13675,18 +13694,26 @@
         ],
         "fieldCoverage": {
           "149140": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "149141": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "149142": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "149143": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -13722,21 +13749,32 @@
           "150208"
         ],
         "fieldCoverage": {
-          "150203": [],
-          "150204": [],
-          "150205": [],
-          "150206": [],
-          "150207": [],
-          "150208": []
+          "150203": [
+            "aum",
+            "averageAum"
+          ],
+          "150204": [
+            "aum",
+            "averageAum"
+          ],
+          "150205": [
+            "aum",
+            "averageAum"
+          ],
+          "150206": [
+            "aum",
+            "averageAum"
+          ],
+          "150207": [
+            "aum",
+            "averageAum"
+          ],
+          "150208": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "150203",
-          "150204",
-          "150205",
-          "150206",
-          "150207",
-          "150208"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas conservative hybrid fund"
       },
       {
@@ -13755,34 +13793,93 @@
           "150239"
         ],
         "fieldCoverage": {
-          "150228": [],
-          "150229": [],
-          "150230": [],
-          "150231": [],
-          "150232": [],
-          "150233": [],
-          "150234": [],
-          "150235": [],
-          "150236": [],
-          "150237": [],
-          "150238": [],
-          "150239": []
+          "150228": [
+            "aum",
+            "averageAum"
+          ],
+          "150229": [
+            "aum",
+            "averageAum"
+          ],
+          "150230": [
+            "aum",
+            "averageAum"
+          ],
+          "150231": [
+            "aum",
+            "averageAum"
+          ],
+          "150232": [
+            "aum",
+            "averageAum"
+          ],
+          "150233": [
+            "aum",
+            "averageAum"
+          ],
+          "150234": [
+            "aum",
+            "averageAum"
+          ],
+          "150235": [
+            "aum",
+            "averageAum"
+          ],
+          "150236": [
+            "aum",
+            "averageAum"
+          ],
+          "150237": [
+            "aum",
+            "averageAum"
+          ],
+          "150238": [
+            "aum",
+            "averageAum"
+          ],
+          "150239": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "150228",
-          "150229",
-          "150230",
-          "150231",
-          "150232",
-          "150233",
-          "150234",
-          "150235",
-          "150236",
-          "150237",
-          "150238",
-          "150239"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas corporate bond fund"
+      },
+      {
+        "amfiCodes": [
+          "152807",
+          "152808",
+          "152809",
+          "152810"
+        ],
+        "fieldCoverage": {
+          "152807": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "152808": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "152809": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ],
+          "152810": [
+            "aum",
+            "averageAum",
+            "beta",
+            "stddev"
+          ]
+        },
+        "missingCodes": [],
+        "normalizedName": "baroda bnp paribas dividend yield fund"
       },
       {
         "amfiCodes": [
@@ -13801,35 +13898,60 @@
           "150184"
         ],
         "fieldCoverage": {
-          "150172": [],
-          "150173": [],
-          "150174": [],
-          "150175": [],
-          "150176": [],
-          "150177": [],
-          "150178": [],
-          "150179": [],
-          "150180": [],
-          "150181": [],
-          "150182": [],
-          "150183": [],
-          "150184": []
+          "150172": [
+            "aum",
+            "averageAum"
+          ],
+          "150173": [
+            "aum",
+            "averageAum"
+          ],
+          "150174": [
+            "aum",
+            "averageAum"
+          ],
+          "150175": [
+            "aum",
+            "averageAum"
+          ],
+          "150176": [
+            "aum",
+            "averageAum"
+          ],
+          "150177": [
+            "aum",
+            "averageAum"
+          ],
+          "150178": [
+            "aum",
+            "averageAum"
+          ],
+          "150179": [
+            "aum",
+            "averageAum"
+          ],
+          "150180": [
+            "aum",
+            "averageAum"
+          ],
+          "150181": [
+            "aum",
+            "averageAum"
+          ],
+          "150182": [
+            "aum",
+            "averageAum"
+          ],
+          "150183": [
+            "aum",
+            "averageAum"
+          ],
+          "150184": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "150172",
-          "150173",
-          "150174",
-          "150175",
-          "150176",
-          "150177",
-          "150178",
-          "150179",
-          "150180",
-          "150181",
-          "150182",
-          "150183",
-          "150184"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas dynamic term fund"
       },
       {
@@ -13841,18 +13963,26 @@
         ],
         "fieldCoverage": {
           "150156": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150157": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150158": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150159": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -13869,18 +13999,26 @@
         ],
         "fieldCoverage": {
           "153224": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "153225": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "153226": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "153227": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -13897,18 +14035,26 @@
         ],
         "fieldCoverage": {
           "147494": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "147495": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "147496": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "147498": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -13924,17 +14070,24 @@
           "154195"
         ],
         "fieldCoverage": {
-          "154191": [],
-          "154193": [],
-          "154194": [],
-          "154195": []
+          "154191": [
+            "aum",
+            "averageAum"
+          ],
+          "154193": [
+            "aum",
+            "averageAum"
+          ],
+          "154194": [
+            "aum",
+            "averageAum"
+          ],
+          "154195": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "154191",
-          "154193",
-          "154194",
-          "154195"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas esg best in class strategy fund"
       },
       {
@@ -13946,18 +14099,26 @@
         ],
         "fieldCoverage": {
           "150385": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150386": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150387": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150388": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -13974,18 +14135,26 @@
         ],
         "fieldCoverage": {
           "150262": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150263": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150264": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150265": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14001,17 +14170,24 @@
           "119341"
         ],
         "fieldCoverage": {
-          "101187": [],
-          "101188": [],
-          "119340": [],
-          "119341": []
+          "101187": [
+            "aum",
+            "averageAum"
+          ],
+          "101188": [
+            "aum",
+            "averageAum"
+          ],
+          "119340": [
+            "aum",
+            "averageAum"
+          ],
+          "119341": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "101187",
-          "101188",
-          "119340",
-          "119341"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas gilt fund"
       },
       {
@@ -14099,18 +14275,26 @@
         ],
         "fieldCoverage": {
           "150266": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150267": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150268": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150269": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14127,18 +14311,26 @@
         ],
         "fieldCoverage": {
           "152470": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "152471": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "152472": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "152473": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14155,18 +14347,26 @@
         ],
         "fieldCoverage": {
           "148471": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "148472": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "148474": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "148475": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14183,18 +14383,26 @@
         ],
         "fieldCoverage": {
           "150185": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150186": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150187": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150188": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14265,18 +14473,26 @@
         ],
         "fieldCoverage": {
           "152696": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "152697": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "152698": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "152699": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14293,18 +14509,26 @@
         ],
         "fieldCoverage": {
           "150209": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150210": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150211": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150212": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14324,25 +14548,40 @@
           "147382"
         ],
         "fieldCoverage": {
-          "147373": [],
-          "147376": [],
-          "147377": [],
-          "147378": [],
-          "147379": [],
-          "147380": [],
-          "147381": [],
-          "147382": []
+          "147373": [
+            "aum",
+            "averageAum"
+          ],
+          "147376": [
+            "aum",
+            "averageAum"
+          ],
+          "147377": [
+            "aum",
+            "averageAum"
+          ],
+          "147378": [
+            "aum",
+            "averageAum"
+          ],
+          "147379": [
+            "aum",
+            "averageAum"
+          ],
+          "147380": [
+            "aum",
+            "averageAum"
+          ],
+          "147381": [
+            "aum",
+            "averageAum"
+          ],
+          "147382": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "147373",
-          "147376",
-          "147377",
-          "147378",
-          "147379",
-          "147380",
-          "147381",
-          "147382"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas money market fund"
       },
       {
@@ -14375,18 +14614,26 @@
         ],
         "fieldCoverage": {
           "150863": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150864": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150865": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "150866": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14403,18 +14650,26 @@
         ],
         "fieldCoverage": {
           "102020": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "102021": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "119353": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "119354": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14430,17 +14685,24 @@
           "152331"
         ],
         "fieldCoverage": {
-          "152328": [],
-          "152329": [],
-          "152330": [],
-          "152331": []
+          "152328": [
+            "aum",
+            "averageAum"
+          ],
+          "152329": [
+            "aum",
+            "averageAum"
+          ],
+          "152330": [
+            "aum",
+            "averageAum"
+          ],
+          "152331": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "152328",
-          "152329",
-          "152330",
-          "152331"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas nifty 50 index fund"
       },
       {
@@ -14448,11 +14710,12 @@
           "152683"
         ],
         "fieldCoverage": {
-          "152683": []
+          "152683": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "152683"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas nifty bank etf"
       },
       {
@@ -14461,13 +14724,16 @@
           "153001"
         ],
         "fieldCoverage": {
-          "153000": [],
-          "153001": []
+          "153000": [
+            "aum",
+            "averageAum"
+          ],
+          "153001": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "153000",
-          "153001"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas nifty midcap 150 index fund"
       },
       {
@@ -14499,17 +14765,24 @@
           "151576"
         ],
         "fieldCoverage": {
-          "151573": [],
-          "151574": [],
-          "151575": [],
-          "151576": []
+          "151573": [
+            "aum",
+            "averageAum"
+          ],
+          "151574": [
+            "aum",
+            "averageAum"
+          ],
+          "151575": [
+            "aum",
+            "averageAum"
+          ],
+          "151576": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "151573",
-          "151574",
-          "151575",
-          "151576"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas nifty sdl december 2028 index fund"
       },
       {
@@ -14518,13 +14791,16 @@
           "152931"
         ],
         "fieldCoverage": {
-          "152930": [],
-          "152931": []
+          "152930": [
+            "aum",
+            "averageAum"
+          ],
+          "152931": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "152930",
-          "152931"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas nifty200 momentum 30 index fund"
       },
       {
@@ -14541,29 +14817,48 @@
           "149991"
         ],
         "fieldCoverage": {
-          "147193": [],
-          "147194": [],
-          "147195": [],
-          "147196": [],
-          "147197": [],
-          "147198": [],
-          "149988": [],
-          "149989": [],
-          "149990": [],
-          "149991": []
+          "147193": [
+            "aum",
+            "averageAum"
+          ],
+          "147194": [
+            "aum",
+            "averageAum"
+          ],
+          "147195": [
+            "aum",
+            "averageAum"
+          ],
+          "147196": [
+            "aum",
+            "averageAum"
+          ],
+          "147197": [
+            "aum",
+            "averageAum"
+          ],
+          "147198": [
+            "aum",
+            "averageAum"
+          ],
+          "149988": [
+            "aum",
+            "averageAum"
+          ],
+          "149989": [
+            "aum",
+            "averageAum"
+          ],
+          "149990": [
+            "aum",
+            "averageAum"
+          ],
+          "149991": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "147193",
-          "147194",
-          "147195",
-          "147196",
-          "147197",
-          "147198",
-          "149988",
-          "149989",
-          "149990",
-          "149991"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas overnight fund"
       },
       {
@@ -14574,17 +14869,24 @@
           "152628"
         ],
         "fieldCoverage": {
-          "152625": [],
-          "152626": [],
-          "152627": [],
-          "152628": []
+          "152625": [
+            "aum",
+            "averageAum"
+          ],
+          "152626": [
+            "aum",
+            "averageAum"
+          ],
+          "152627": [
+            "aum",
+            "averageAum"
+          ],
+          "152628": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "152625",
-          "152626",
-          "152627",
-          "152628"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas retirement fund"
       },
       {
@@ -14595,17 +14897,24 @@
           "154490"
         ],
         "fieldCoverage": {
-          "154485": [],
-          "154486": [],
-          "154487": [],
-          "154490": []
+          "154485": [
+            "aum",
+            "averageAum"
+          ],
+          "154486": [
+            "aum",
+            "averageAum"
+          ],
+          "154487": [
+            "aum",
+            "averageAum"
+          ],
+          "154490": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "154485",
-          "154486",
-          "154487",
-          "154490"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas services fund"
       },
       {
@@ -14704,18 +15013,26 @@
         ],
         "fieldCoverage": {
           "152128": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "152129": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "152130": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "152131": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -14733,21 +15050,32 @@
           "143511"
         ],
         "fieldCoverage": {
-          "143464": [],
-          "143507": [],
-          "143508": [],
-          "143509": [],
-          "143510": [],
-          "143511": []
+          "143464": [
+            "aum",
+            "averageAum"
+          ],
+          "143507": [
+            "aum",
+            "averageAum"
+          ],
+          "143508": [
+            "aum",
+            "averageAum"
+          ],
+          "143509": [
+            "aum",
+            "averageAum"
+          ],
+          "143510": [
+            "aum",
+            "averageAum"
+          ],
+          "143511": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "143464",
-          "143507",
-          "143508",
-          "143509",
-          "143510",
-          "143511"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas ultra short term fund"
       },
       {
@@ -14766,33 +15094,56 @@
           "150171"
         ],
         "fieldCoverage": {
-          "150160": [],
-          "150161": [],
-          "150162": [],
-          "150163": [],
-          "150164": [],
-          "150165": [],
-          "150166": [],
-          "150167": [],
-          "150168": [],
-          "150169": [],
-          "150170": [],
-          "150171": []
+          "150160": [
+            "aum",
+            "averageAum"
+          ],
+          "150161": [
+            "aum",
+            "averageAum"
+          ],
+          "150162": [
+            "aum",
+            "averageAum"
+          ],
+          "150163": [
+            "aum",
+            "averageAum"
+          ],
+          "150164": [
+            "aum",
+            "averageAum"
+          ],
+          "150165": [
+            "aum",
+            "averageAum"
+          ],
+          "150166": [
+            "aum",
+            "averageAum"
+          ],
+          "150167": [
+            "aum",
+            "averageAum"
+          ],
+          "150168": [
+            "aum",
+            "averageAum"
+          ],
+          "150169": [
+            "aum",
+            "averageAum"
+          ],
+          "150170": [
+            "aum",
+            "averageAum"
+          ],
+          "150171": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "150160",
-          "150161",
-          "150162",
-          "150163",
-          "150164",
-          "150165",
-          "150166",
-          "150167",
-          "150168",
-          "150169",
-          "150170",
-          "150171"
-        ],
+        "missingCodes": [],
         "normalizedName": "baroda bnp paribas ultra short to short term fund"
       },
       {
@@ -14804,18 +15155,26 @@
         ],
         "fieldCoverage": {
           "151747": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "151754": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "151755": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ],
           "151756": [
+            "aum",
+            "averageAum",
             "beta",
             "stddev"
           ]
@@ -98649,14 +99008,14 @@
     },
     {
       "amfiCodes": 255,
-      "candidateCodes": 0,
-      "catalogCodes": 92,
-      "codesWithMetrics": 92,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
-      "missingCodes": 163,
+      "candidateCodes": 192,
+      "catalogCodes": 192,
+      "codesWithMetrics": 192,
+      "currentCodes": 192,
+      "latestReportingDate": "2026-11-30",
+      "missingCodes": 63,
       "name": "Baroda BNP Paribas Mutual Fund",
-      "staleCodes": 92
+      "staleCodes": 0
     },
     {
       "amfiCodes": 134,
@@ -99168,8 +99527,8 @@
     "https://www.taurusmutualfund.com/factsheet",
     "https://www.trustmf.com/downloads?activeTab=factsheets"
   ],
-  "candidateCodes": 6730,
-  "catalogCodes": 7190,
+  "candidateCodes": 6922,
+  "catalogCodes": 7290,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
     "ASK MUTUAL FUND": "https://www.askmutualfund.com/#/downloads",
@@ -103079,6 +103438,21 @@
       "reportingMonth": "2026-10-31",
       "status": "extracted",
       "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-october-2026.pdf?sfvrsn=fca71e2e_3"
+    },
+    {
+      "adapter": "baroda bnp paribas",
+      "candidateCodes": 192,
+      "distinctSchemes": 39,
+      "fieldCodeCounts": {
+        "aum": 188,
+        "averageAum": 188,
+        "beta": 92,
+        "stddev": 92
+      },
+      "historical": false,
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://www.barodabnpparibasmf.in/assets/download_documents/BBNPP_MF_Fund_Facts_November_2026_21268.pdf"
     }
   ],
   "gaps": {
@@ -103091,7 +103465,6 @@
     "staleAMCs": [
       "Angel One Mutual Fund",
       "Bank of India Mutual Fund",
-      "Baroda BNP Paribas Mutual Fund",
       "Canara Robeco Mutual Fund",
       "Choice Mutual Fund",
       "Franklin Templeton Mutual Fund",
@@ -106129,7 +106502,7 @@
   "hsbcHistoricalCheckpointCount": 72,
   "hsbcHistoricalNewCheckpoints": 0,
   "hsbcHistoricalUncheckpointedAttempts": 6,
-  "runMode": "Combined validated catalog and targeted refresh of Bank of India public listing using official downloads. Source diagnostics span multiple runs.",
+  "runMode": "Combined validated catalog and targeted refresh of Baroda BNP Paribas official factsheet using official downloads. Source diagnostics span multiple runs.",
   "sources": [
     {
       "configuredAMCs": [
@@ -106619,19 +106992,6 @@
         }
       ],
       "url": "https://www.bajajamc.com/downloads?statutory-disclosures="
-    },
-    {
-      "configuredAMCs": [
-        "Baroda BNP Paribas"
-      ],
-      "datedLinks": 0,
-      "directoryAMCs": [
-        "Baroda BNP Paribas Mutual Fund"
-      ],
-      "pdfLinks": 12,
-      "status": "no_dated_pdf",
-      "unrecognizedDateSamples": [],
-      "url": "https://www.barodabnpparibasmf.in/downloads/monthly-factsheet"
     },
     {
       "configuredAMCs": [
@@ -107951,6 +108311,17 @@
         }
       ],
       "url": "https://www.boimf.in/investor-corner"
+    },
+    {
+      "configuredAMCs": [
+        "Baroda BNP Paribas"
+      ],
+      "datedLinks": 1,
+      "directoryAMCs": [],
+      "pdfLinks": 12,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.barodabnpparibasmf.in/downloads/monthly-factsheet"
     }
   ],
   "unclassifiedAmfiCodes": 22

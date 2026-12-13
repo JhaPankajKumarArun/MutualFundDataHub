@@ -93,6 +93,14 @@ def dated_pdf(url,title,today):
     if not is_pdf(url):return None
     host = urlparse(url).hostname
     path = unquote(urlparse(url).path)
+    if host == "www.barodabnpparibasmf.in":
+        match = re.fullmatch(r"/assets/download_documents/BBNPP_MF_Fund_Facts_([A-Za-z]+)_(20\d{2})_\d+\.pdf", path, re.I)
+        if match:
+            try:
+                issue = dt.datetime.strptime(" ".join(match.groups()), "%B %Y").date()
+            except ValueError:
+                return None
+            return (issue, url) if issue < today.replace(day=1) else None
     if host == "www.sundarammutual.com":
         hit = re.fullmatch(r"/uploaddir/consolidated_factsheet/Consolidated_Factsheet_(\d{2})_(20\d{2})_\d+_\d+\.pdf", path, re.I)
         if hit:
@@ -214,6 +222,10 @@ def reporting_month(url, publication, text):
         return publication if "MONTHLY FACTSHEET "+expected in " ".join(text[:500].upper().split()) else None
     if host in ("www.miraeassetmf.co.in","carnelianmf.com"):
         pattern = r"(?:Monthly Factsheet|Data) as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+),? (20\d\d)"
+    elif host == "www.barodabnpparibasmf.in":
+        if not re.search(r"/BBNPP_MF_Fund_Facts_", urlparse(url).path, re.I):
+            return publication
+        pattern = r"as on ([A-Za-z]+) (\d{1,2}), (20\d\d) \(Rs\. in Cr\.\)"
     elif host == "www.sundarammutual.com":
         if not urlparse(url).path.lower().startswith("/uploaddir/consolidated_factsheet/"):
             return publication

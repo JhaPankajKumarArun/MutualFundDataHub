@@ -295,6 +295,10 @@ class LabelledAssetsAdapter(GenericAdapter):
                 return super().rows(page, names)
             column = page
             pattern = r"^[ \t]*(Month end AUM|AAUM)[ \t]+" + self.amount + r"(?=\s|$)"
+        elif self.name == "baroda bnp paribas":
+            column = "\n".join(line[:62].strip(" \x03") for line in page.splitlines() if line[:62].strip())
+            pattern = (r"^Monthly (AA?UM)\n" + self.amount +
+                       r"\nas on [A-Za-z]+ \d{1,2}, 20\d\d \(Rs\. in Cr\.\)$")
         elif self.name in ("invesco india", "360 one"):
             width = 62 if self.name == "360 one" else 56
             cells = (line[:width].strip(" \x03") for line in page.splitlines())
@@ -454,6 +458,7 @@ ADAPTERS={
     "mutualfund.adityabirlacapital.com":LabelledAssetsAdapter("aditya birla sun life"),
     "x-docket.360.one":LabelledAssetsAdapter("360 one"),
     "www.sundarammutual.com":LabelledAssetsAdapter("sundaram"),
+    "www.barodabnpparibasmf.in":LabelledAssetsAdapter("baroda bnp paribas"),
     "www.boimf.in":LabelledAssetsAdapter("bank of india"),
     "media.bajajamc.com":LabelledAssetsAdapter("bajaj finserv"),
     "assets-netstorage.growwmf.in":LabelledAssetsAdapter("groww"),
