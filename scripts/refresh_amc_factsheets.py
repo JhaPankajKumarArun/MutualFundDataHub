@@ -1,4 +1,5 @@
 """Conservative public factsheet extraction; no portfolio inputs."""
+from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
 import os
 import json
@@ -190,12 +191,26 @@ def main():
     processed = set()
     found={}
     report={"browserSources":sorted(browser_sources),"directorySources":directory,"sources":[],"documents":[],"acceptedCodes":0,"amfiCatalogStatus":nav_status}
-    for url in sorted(pages):
+    # Listing requests are independent. Bound concurrency and keep PDF parsing ordered.
+    def discover(url):
+        try:
+            candidates = ([(url, document_titles.get(url, ""))] if is_pdf(url)
+                          else [(link, title) for link, title in links(url) if is_pdf(link)])
+            return candidates, None
+        except Exception as exc:
+            return [], exc
+
+    ordered_pages = sorted(pages)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        listings = dict(zip(ordered_pages, pool.map(discover, ordered_pages), strict=True))
+    for url in ordered_pages:
         source={"url":url,"status":"pending","pdfLinks":0,"datedLinks":0,"configuredAMCs":[name for name,source_url in SOURCES.items() if source_url==url]}
         source["directoryAMCs"] = [name for name, address in directory.items() if address == url]
         report['sources'].append(source)
         try:
-            pdfs=[(url,document_titles.get(url,""))] if is_pdf(url) else [(u,t) for u,t in links(url) if is_pdf(u)]
+            pdfs, error = listings[url]
+            if error is not None:
+                raise error
             dated,unknown=discovery_candidates(pdfs,dt.date.today())
             source['unrecognizedDateSamples']=unknown
             print("Discovery:",url,"PDF links:",len(pdfs),"dated:",len(dated),flush=True)
@@ -212,6 +227,7 @@ def main():
                     if document_key in checkpoints or historical_budget<=0:continue
                     historical_budget-=1
                     historical_attempts_by_source[url]=historical_attempts_by_source.get(url,0)+1
+                processed.add((date,u))
                 print("Processing document:",date,u,flush=True)
                 doc={'url':u,'status':'downloading','historical':historical}
                 report['documents'].append(doc)
@@ -272,7 +288,6 @@ def main():
                                 codes.add(code)
                                 for key in fields:field_codes.setdefault(key,set()).add(code)
                                 found.setdefault(code,[]).append({"name":value,"isins":isins,"source":u,"verifiedAsOf":asof,"metrics":fields,"metricPages":{k:[{"source":u,"page":page_number}] for k in fields}})
-                    processed.add((date,u))
                     doc.update(status="extracted" if codes else "no_matches",adapter=adapter.name,reportingMonth=asof,distinctSchemes=len(matched_names),candidateCodes=len(codes),fieldCodeCounts={k:len(v) for k,v in field_codes.items()})
                     if historical and codes and coverage:
                         pending_checkpoints[document_key]=(doc,set(codes))
@@ -308,7 +323,6 @@ def main():
         except (requests.RequestException, ValueError, TypeError) as exc:
             feed.update(status="failed", errorType=type(exc).__name__)
     if SOURCES.get("DSP"):
-        from concurrent.futures import ThreadPoolExecutor
         from factsheet_feeds import DSP_DIRECTORY, dsp_links, dsp_record
 
         feed = {"url": DSP_DIRECTORY, "status": "loading", "format": "digital factsheet"}
