@@ -273,6 +273,41 @@ def main():
             feed.update(status="extracted" if matched else "no_matches", candidateCodes=len(matched))
         except (requests.RequestException, ValueError, TypeError) as exc:
             feed.update(status="failed", errorType=type(exc).__name__)
+    if SOURCES.get("DSP"):
+        from concurrent.futures import ThreadPoolExecutor
+        from factsheet_feeds import DSP_DIRECTORY, dsp_links, dsp_record
+
+        feed = {"url": DSP_DIRECTORY, "status": "loading", "format": "digital factsheet"}
+        report["sources"].append(feed)
+
+        def read_dsp(link):
+            url, name = link
+            try:
+                return url, dsp_record(load(url).text, name, dt.date.today())
+            except requests.RequestException:
+                return url, None
+
+        try:
+            directory = requests.post(DSP_DIRECTORY, headers=HEADERS, timeout=20)
+            directory.raise_for_status()
+            links_to_read = sorted({(url, name) for url, name in dsp_links(directory.json())
+                                    if scheme_name(name) in names})
+            matched = set()
+            with ThreadPoolExecutor(max_workers=4) as pool:
+                for url, record in pool.map(read_dsp, links_to_read):
+                    if record is None:
+                        continue
+                    name, asof, fields = record
+                    fields = validate_fields(fields, asof)
+                    if not fields:
+                        continue
+                    for code, isins in names.get(scheme_name(name), []):
+                        found.setdefault(code, []).append({"name": None, "isins": isins,
+                            "source": url, "verifiedAsOf": asof, "metrics": fields})
+                        matched.add(code)
+            feed.update(status="extracted" if matched else "no_matches", candidateCodes=len(matched))
+        except (requests.RequestException, ValueError, AttributeError) as exc:
+            feed.update(status="failed", errorType=type(exc).__name__)
     accepted=0
     for code,rows in found.items():
         old=prior["schemes"].get(code,{})
