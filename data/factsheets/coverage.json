@@ -1775,6 +1775,16 @@
     },
     {
       "adapter": "generic",
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
+      "historical": false,
+      "reportingMonth": "2026-10-31",
+      "status": "no_matches",
+      "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Passive%20Simplified%20October%202026.pdf"
+    },
+    {
+      "adapter": "generic",
       "candidateCodes": 23,
       "distinctSchemes": 12,
       "fieldCodeCounts": {
@@ -5132,6 +5142,14 @@
         }
       ],
       "url": "https://www.heliosmf.in/downloads/"
+    },
+    {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Passive%20Simplified%20October%202026.pdf"
     },
     {
       "configuredAMCs": [
