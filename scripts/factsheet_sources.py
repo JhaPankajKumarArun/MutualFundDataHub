@@ -51,6 +51,7 @@ SOURCES={
 # Official document URLs already referenced by the application; fallback only,
 # not a substitute for discovering future monthly publications.
 FALLBACKS=[
+"https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Passive%20Simplified%20October%202026.pdf",
 "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
 "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/factsheet/2026/nov/Factsheet%20October%202026%20Active.pdf",
 "https://www.pgimindia.com/api/v1/brochure/about-us/image/Factsheet-October2026.pdf",
@@ -61,7 +62,7 @@ def is_pdf(url):
 def dated_pdf(url,title,today):
     if not is_pdf(url):return None
     text=re.sub(r"[_-]+"," ",title+" "+unquote(urlparse(url).path.rsplit("/",1)[-1]))
-    if not re.search(r"factsheet|fact sheet|the asset as on|\bnippon fs\b",text,re.I) and not re.search(r"/fact[ _-]?sheets?/",unquote(urlparse(url).path),re.I):return None
+    if not re.search(r"factsheet|fact sheet|the asset as on|\bnippon fs\b",text,re.I) and not re.search(r"/fact[ _-]?sheets?/",unquote(urlparse(url).path),re.I) and not (urlparse(url).hostname=="www.icicipruamc.com" and re.search(r"/Historic Factsheets/",unquote(urlparse(url).path),re.I) and re.search(r"\b(?:prudent|passive simplified)\b",text,re.I)):return None
     dates=set()
     for m in re.finditer(r"(?i)\b(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[\s_-]*(?:20)?(\d{2})\b",text):
         month=dt.datetime.strptime(m[1][:3].title(),"%b").month
