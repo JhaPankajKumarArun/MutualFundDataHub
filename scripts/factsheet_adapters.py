@@ -163,6 +163,9 @@ class ICICIAdapter(GenericAdapter):
             hits=re.findall(r"\b"+label+r"\s+as on\s+\d{1,2}[- /][A-Za-z]{3,9}[- /]\d{2,4}\s*:\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?)\s*crores?\b",page,re.I)
             values={float(v.replace(",","")) for v in hits}
             if len(values)==1:fields[key]={"value":values.pop(),"unit":"Cr"}
+        fields={**metrics(page),**profile_details(page),**expense_metrics(page),**holdings_metrics(page),**allocation_metrics(page),**fields}
+        performance=labelled_performance(page)
+        if performance:fields["publishedPerformance"]=performance
         return [(next(iter(matches)),None,fields)] if fields else []
 
 ADAPTERS={
