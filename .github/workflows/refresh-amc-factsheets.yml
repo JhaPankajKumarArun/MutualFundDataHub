@@ -1,7 +1,7 @@
 name: Refresh AMC fund intelligence
 on:
   schedule:
-    - cron: '30 3 * * *'
+    - cron: '30 3 * * 1'
   workflow_dispatch:
   push:
     branches: [main]
@@ -9,6 +9,7 @@ on:
       - '.github/workflows/refresh-amc-factsheets.yml'
       - 'scripts/refresh_amc_factsheets.py'
       - 'scripts/factsheet_metrics.py'
+      - 'scripts/factsheet_feeds.py'
       - 'scripts/factsheet_adapters.py'
       - 'scripts/factsheet_schema.py'
       - 'scripts/factsheet_catalog.py'

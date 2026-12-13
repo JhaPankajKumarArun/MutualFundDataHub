@@ -33,3 +33,5 @@ python scripts/build_api.py
 ```
 
 The temporary directory holds public downloads and a manifest. Use a new directory for each run. Check `gaps.missingAMCs` and `gaps.staleAMCs` in coverage.json separately. Discovery confirms a link was found. Only validated records count toward factsheet coverage.
+
+The AMC factsheet workflow checks official sources every Monday at 03:30 UTC (09:00 IST). It can also be started manually from GitHub Actions. Each run discovers available reports, parses dated metrics, preserves earlier monthly snapshots, stores validated results in data/factsheets, and publishes the public API after the refresh completes. GitHub may delay scheduled runs. Coverage artifacts record missing and stale AMCs so an inaccessible source remains visible. Sundaram's official digital factsheet feed is included in these checks.

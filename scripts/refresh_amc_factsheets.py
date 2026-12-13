@@ -337,7 +337,9 @@ def main():
     report.update(acceptedCodes=accepted,candidateCodes=len(found),catalogCodes=len(prior["schemes"]),amfiCodes=len({code for entries in names.values() for code,_ in entries}))
     ROOT.parent.mkdir(parents=True,exist_ok=True)
     ROOT.with_name("coverage.json").write_text(json.dumps(report,indent=2,sort_keys=True)+"\n")
-    if not accepted:raise SystemExit("No unambiguous mappings extracted; prior catalog retained.")
+    if not accepted:
+        print("No unambiguous mappings extracted; prior catalog retained and coverage saved.")
+        return
     ROOT.parent.mkdir(parents=True,exist_ok=True)
     catalog=build_catalog(prior,amcs)
     ROOT.with_name("fund-intelligence.json").write_text(json.dumps(catalog,indent=2,sort_keys=True)+"\n")
