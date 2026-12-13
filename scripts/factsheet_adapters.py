@@ -150,7 +150,23 @@ class HDFCAdapter(GenericAdapter):
         fields={**metrics(page),**expense_metrics(page),**fields}
         return [(name,benchmark,fields)] if benchmark or fields else []
 
+
+class ICICIAdapter(GenericAdapter):
+    name="icici-prudential"
+    def rows(self,page,names):
+        lines=[line.strip() for line in page.splitlines() if line.strip()]
+        titles={norm(re.split(r"\s{2,}|\s+\(An?\s",line,maxsplit=1,flags=re.I)[0]) for line in lines[:12]}
+        matches={n for n in titles if n in names and n.startswith("icici prudential ")}
+        if len(matches)!=1 or not re.search(r"\bScheme Details\b",page,re.I):return []
+        fields={}
+        for key,label in (("aum","Closing AUM"),("averageAum","Monthly AAUM")):
+            hits=re.findall(r"\b"+label+r"\s+as on\s+\d{1,2}[- /][A-Za-z]{3,9}[- /]\d{2,4}\s*:\s*(?:Rs\.?|₹)?\s*([\d,]+(?:\.\d+)?)\s*crores?\b",page,re.I)
+            values={float(v.replace(",","")) for v in hits}
+            if len(values)==1:fields[key]={"value":values.pop(),"unit":"Cr"}
+        return [(next(iter(matches)),None,fields)] if fields else []
+
 ADAPTERS={
+    "www.icicipruamc.com":ICICIAdapter(),
     "files.hdfcfund.com":HDFCAdapter(),
     "www.hdfcfund.com":HDFCAdapter(),
     "amc.ppfas.com":PPFASAdapter(),
