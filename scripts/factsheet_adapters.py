@@ -256,6 +256,19 @@ class LabelledAssetsAdapter(GenericAdapter):
         lines = [line.strip() for line in page.splitlines() if line.strip()]
         if not lines:
             return []
+        if self.name == "bank of india":
+            headings = {norm(re.split(r"\s{2,}", line)[0]) for line in lines[:6]}
+            matches = {name for name in headings if name.startswith("bank of india ") and name in names}
+            if len(matches) != 1:
+                return []
+            name = matches.pop()
+            fields = {}
+            left = "\n".join(line[:55].strip() for line in page.splitlines())
+            for label, key in (("LATEST AUM", "aum"), ("AVERAGE AUM", "averageAum")):
+                values = set(re.findall(r"^" + label + r"\n+[`₹] *" + self.amount + r" Crs?\.", left, re.M))
+                if len(values) == 1:
+                    fields[key] = {"value": float(values.pop().replace(",", "")), "unit": "Cr"}
+            return [(name, None, fields)] if fields else []
         if self.name == "axis" and lines[0].upper() == "FACTSHEET" and len(lines)>1:
             lines = lines[1:]
         heading = re.split(r"\s{2,}", lines[0])[0]
@@ -437,6 +450,7 @@ ADAPTERS={
     "d3ce1o48hc5oli.cloudfront.net":UTIAdapter(),
     "mutualfund.adityabirlacapital.com":LabelledAssetsAdapter("aditya birla sun life"),
     "x-docket.360.one":LabelledAssetsAdapter("360 one"),
+    "www.boimf.in":LabelledAssetsAdapter("bank of india"),
     "media.bajajamc.com":LabelledAssetsAdapter("bajaj finserv"),
     "assets-netstorage.growwmf.in":LabelledAssetsAdapter("groww"),
     "www.abakkusmf.com":LabelledAssetsAdapter("abakkus"),

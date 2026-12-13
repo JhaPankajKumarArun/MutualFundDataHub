@@ -130590,6 +130590,188 @@
         }
       }
     },
+    "109254": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01306"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "109255": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01CP1"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
     "109472": {
       "amc": "Nippon India Mutual Fund",
       "isins": [
@@ -137998,6 +138180,97 @@
             }
           },
           "source": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__November_2026_13112026161651.pdf"
+        }
+      }
+    },
+    "111971": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01CO4"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
         }
       }
     },
@@ -227662,6 +227935,279 @@
             }
           },
           "source": "https://www.barodabnpparibasmf.in/assets/download_documents/Factsheet-October_2026_20826.pdf"
+        }
+      }
+    },
+    "119368": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01CL0"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "119369": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01785"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "119370": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01CM8"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
         }
       }
     },
@@ -398818,6 +399364,188 @@
         }
       }
     },
+    "133867": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01DH6"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 15,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 15,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 165.96
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 166.62
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "133868": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01DG8"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 15,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 15,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 165.96
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 166.62
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
     "133869": {
       "amc": "UTI Mutual Fund",
       "isins": [
@@ -464738,6 +465466,362 @@
             }
           },
           "source": "https://www.dspim.com/media/pages/downloads/33cdbbf589-1791792494/dsp-factsheet-august-2026.pdf"
+        }
+      }
+    },
+    "141887": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "141888": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "141889": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "141890": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 18,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 355.4
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 373.56
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
         }
       }
     },
@@ -560376,6 +561460,97 @@
         }
       }
     },
+    "147936": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01EZ6"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
     "147943": {
       "amc": "Bandhan Mutual Fund",
       "isins": [
@@ -560841,6 +562016,645 @@
             }
           },
           "source": "https://bandhanmutual.com/investor/v1/dashboard/download-doc?filepath=https%3A%2F%2Fstorage.googleapis.com%2Fnonprod-static-assets-121to59kaawfgfi7bol%2F2026%2F12%2F9b3c849c-bandhan-sebi-factsheet-nov-2026.pdf&fname=December+2026"
+        }
+      }
+    },
+    "147947": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01FB4"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "147948": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01EY9",
+        "INF761K01EX1"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "147949": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01FD0",
+        "INF761K01FC2"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "147950": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01EW3"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "147951": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01EU7"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "147952": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01EV5"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "147953": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [
+        "INF761K01FA6"
+      ],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
         }
       }
     },
@@ -660158,6 +661972,362 @@
             }
           },
           "source": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+        }
+      }
+    },
+    "149412": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "149413": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "149414": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+        }
+      }
+    },
+    "149415": {
+      "amc": "Bank of India Mutual Fund",
+      "isins": [],
+      "latestReportingDate": "2022-05-31",
+      "snapshots": {
+        "2022-05-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 19,
+                "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ],
+            "averageAum": [
+              "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 46.67
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 59.77
+            }
+          },
+          "source": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
         }
       }
     },

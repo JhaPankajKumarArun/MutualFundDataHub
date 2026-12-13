@@ -66,6 +66,7 @@ SOURCES={
 # not a substitute for discovering future monthly publications.
 FALLBACKS=[
 "https://vatseelabs-s3.kotakmf.com/FAD/Factsheet/Factsheet-for-November-2026/KotakMFFactsheetNovember2026.pdf",
+"https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4",
 "https://www.dspim.com/media/pages/downloads/33cdbbf589-1791792494/dsp-factsheet-august-2026.pdf",
 "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Passive%20Simplified%20October%202026.pdf",
 "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
@@ -205,6 +206,8 @@ def reporting_month(url, publication, text):
         return publication if "MONTHLY FACTSHEET "+expected in " ".join(text[:500].upper().split()) else None
     if host in ("www.miraeassetmf.co.in","carnelianmf.com"):
         pattern = r"(?:Monthly Factsheet|Data) as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+),? (20\d\d)"
+    elif host == "www.boimf.in":
+        pattern = r"All data as on ([A-Za-z]+) (\d{1,2}), (20\d\d)"
     elif host == "media.bajajamc.com":
         pattern = r"Data as on (\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+) (20\d\d)"
     elif host == "x-docket.360.one":

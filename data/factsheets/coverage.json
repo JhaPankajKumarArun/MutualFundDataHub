@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 6703,
+  "acceptedCodes": 6727,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -12361,13 +12361,16 @@
           "133868"
         ],
         "fieldCoverage": {
-          "133867": [],
-          "133868": []
+          "133867": [
+            "aum",
+            "averageAum"
+          ],
+          "133868": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "133867",
-          "133868"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india credit risk fund"
       },
       {
@@ -12498,29 +12501,48 @@
           "141890"
         ],
         "fieldCoverage": {
-          "109254": [],
-          "109255": [],
-          "111971": [],
-          "119368": [],
-          "119369": [],
-          "119370": [],
-          "141887": [],
-          "141888": [],
-          "141889": [],
-          "141890": []
+          "109254": [
+            "aum",
+            "averageAum"
+          ],
+          "109255": [
+            "aum",
+            "averageAum"
+          ],
+          "111971": [
+            "aum",
+            "averageAum"
+          ],
+          "119368": [
+            "aum",
+            "averageAum"
+          ],
+          "119369": [
+            "aum",
+            "averageAum"
+          ],
+          "119370": [
+            "aum",
+            "averageAum"
+          ],
+          "141887": [
+            "aum",
+            "averageAum"
+          ],
+          "141888": [
+            "aum",
+            "averageAum"
+          ],
+          "141889": [
+            "aum",
+            "averageAum"
+          ],
+          "141890": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "109254",
-          "109255",
-          "111971",
-          "119368",
-          "119369",
-          "119370",
-          "141887",
-          "141888",
-          "141889",
-          "141890"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india liquid fund"
       },
       {
@@ -12704,33 +12726,56 @@
           "149415"
         ],
         "fieldCoverage": {
-          "147936": [],
-          "147947": [],
-          "147948": [],
-          "147949": [],
-          "147950": [],
-          "147951": [],
-          "147952": [],
-          "147953": [],
-          "149412": [],
-          "149413": [],
-          "149414": [],
-          "149415": []
+          "147936": [
+            "aum",
+            "averageAum"
+          ],
+          "147947": [
+            "aum",
+            "averageAum"
+          ],
+          "147948": [
+            "aum",
+            "averageAum"
+          ],
+          "147949": [
+            "aum",
+            "averageAum"
+          ],
+          "147950": [
+            "aum",
+            "averageAum"
+          ],
+          "147951": [
+            "aum",
+            "averageAum"
+          ],
+          "147952": [
+            "aum",
+            "averageAum"
+          ],
+          "147953": [
+            "aum",
+            "averageAum"
+          ],
+          "149412": [
+            "aum",
+            "averageAum"
+          ],
+          "149413": [
+            "aum",
+            "averageAum"
+          ],
+          "149414": [
+            "aum",
+            "averageAum"
+          ],
+          "149415": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "147936",
-          "147947",
-          "147948",
-          "147949",
-          "147950",
-          "147951",
-          "147952",
-          "147953",
-          "149412",
-          "149413",
-          "149414",
-          "149415"
-        ],
+        "missingCodes": [],
         "normalizedName": "bank of india overnight fund"
       },
       {
@@ -98097,14 +98142,14 @@
     },
     {
       "amfiCodes": 144,
-      "candidateCodes": 0,
-      "catalogCodes": 0,
-      "codesWithMetrics": 0,
+      "candidateCodes": 24,
+      "catalogCodes": 24,
+      "codesWithMetrics": 24,
       "currentCodes": 0,
-      "latestReportingDate": null,
-      "missingCodes": 144,
+      "latestReportingDate": "2022-05-31",
+      "missingCodes": 120,
       "name": "Bank of India Mutual Fund",
-      "staleCodes": 0
+      "staleCodes": 24
     },
     {
       "amfiCodes": 255,
@@ -98627,8 +98672,8 @@
     "https://www.taurusmutualfund.com/factsheet",
     "https://www.trustmf.com/downloads?activeTab=factsheets"
   ],
-  "candidateCodes": 6703,
-  "catalogCodes": 7037,
+  "candidateCodes": 6727,
+  "catalogCodes": 7061,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
     "ASK MUTUAL FUND": "https://www.askmutualfund.com/#/downloads",
@@ -100139,16 +100184,6 @@
       "reportingMonth": "2026-06-30",
       "status": "extracted",
       "url": "https://media.bajajamc.com/wp-content/uploads/2026/07/Abridged-Factsheet_July-2026.pdf"
-    },
-    {
-      "adapter": "generic",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
-      "historical": false,
-      "reportingMonth": "2022-05-31",
-      "status": "no_matches",
-      "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
     },
     {
       "adapter": "canara robeco",
@@ -102503,18 +102538,31 @@
       "reportingMonth": "2026-11-30",
       "status": "extracted",
       "url": "https://media.bajajamc.com/wp-content/uploads/2026/12/Bajaj-Finserv-Factsheet_Dec-2026.pdf"
+    },
+    {
+      "adapter": "bank of india",
+      "candidateCodes": 24,
+      "distinctSchemes": 3,
+      "fieldCodeCounts": {
+        "aum": 24,
+        "averageAum": 24
+      },
+      "historical": false,
+      "reportingMonth": "2022-05-31",
+      "status": "extracted",
+      "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
     }
   ],
   "gaps": {
     "missingAMCs": [
       "AlphaGrep Mutual Fund",
-      "Bank of India Mutual Fund",
       "IL&FS Mutual Fund (IDF)",
       "Union Mutual Fund",
       "WhiteOak Capital Mutual Fund"
     ],
     "staleAMCs": [
       "Angel One Mutual Fund",
+      "Bank of India Mutual Fund",
       "Baroda BNP Paribas Mutual Fund",
       "Canara Robeco Mutual Fund",
       "Choice Mutual Fund",
@@ -105555,7 +105603,7 @@
   "hsbcHistoricalCheckpointCount": 72,
   "hsbcHistoricalNewCheckpoints": 0,
   "hsbcHistoricalUncheckpointedAttempts": 6,
-  "runMode": "Combined validated catalog and targeted refresh of Sundaram digital factsheets using official downloads. Source diagnostics span multiple runs.",
+  "runMode": "Combined validated catalog and targeted refresh of Bank of India official archive using official downloads. Source diagnostics span multiple runs.",
   "sources": [
     {
       "configuredAMCs": [
@@ -106058,28 +106106,6 @@
       "status": "no_dated_pdf",
       "unrecognizedDateSamples": [],
       "url": "https://www.barodabnpparibasmf.in/downloads/monthly-factsheet"
-    },
-    {
-      "configuredAMCs": [],
-      "datedLinks": 1,
-      "directoryAMCs": [
-        "Bank of India Mutual Fund"
-      ],
-      "pdfLinks": 1,
-      "status": "discovered",
-      "unrecognizedDateSamples": [],
-      "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
-    },
-    {
-      "configuredAMCs": [
-        "Bank of India"
-      ],
-      "datedLinks": 0,
-      "directoryAMCs": [],
-      "pdfLinks": 1,
-      "status": "no_dated_pdf",
-      "unrecognizedDateSamples": [],
-      "url": "https://www.boimf.in/investor-corner"
     },
     {
       "configuredAMCs": [
@@ -107332,6 +107358,26 @@
       "format": "json",
       "status": "extracted",
       "url": "https://www.sundarammutual.com/Upload/JSON/Fund_Card_data.json"
+    },
+    {
+      "configuredAMCs": [],
+      "datedLinks": 1,
+      "directoryAMCs": [],
+      "pdfLinks": 1,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
+      "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
+    },
+    {
+      "configuredAMCs": [
+        "Bank of India"
+      ],
+      "datedLinks": 0,
+      "directoryAMCs": [],
+      "errorType": "RequestException",
+      "pdfLinks": 0,
+      "status": "failed",
+      "url": "https://www.boimf.in/investor-corner"
     }
   ],
   "unclassifiedAmfiCodes": 22
