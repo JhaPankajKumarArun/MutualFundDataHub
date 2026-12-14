@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 6197,
+  "acceptedCodes": 6605,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -1818,21 +1818,29 @@
         ],
         "fieldCoverage": {
           "101737": [
+            "aum",
+            "averageAum",
             "macaulayDuration",
             "modifiedDuration",
             "ytm"
           ],
           "101738": [
+            "aum",
+            "averageAum",
             "macaulayDuration",
             "modifiedDuration",
             "ytm"
           ],
           "119506": [
+            "aum",
+            "averageAum",
             "macaulayDuration",
             "modifiedDuration",
             "ytm"
           ],
           "119507": [
+            "aum",
+            "averageAum",
             "macaulayDuration",
             "modifiedDuration",
             "ytm"
@@ -99418,7 +99426,7 @@
     },
     {
       "amfiCodes": 429,
-      "candidateCodes": 0,
+      "candidateCodes": 366,
       "catalogCodes": 366,
       "codesWithMetrics": 366,
       "currentCodes": 366,
@@ -99440,7 +99448,7 @@
     },
     {
       "amfiCodes": 16,
-      "candidateCodes": 0,
+      "candidateCodes": 12,
       "catalogCodes": 15,
       "codesWithMetrics": 15,
       "currentCodes": 0,
@@ -99462,7 +99470,7 @@
     },
     {
       "amfiCodes": 108,
-      "candidateCodes": 0,
+      "candidateCodes": 107,
       "catalogCodes": 108,
       "codesWithMetrics": 107,
       "currentCodes": 107,
@@ -99616,7 +99624,7 @@
     },
     {
       "amfiCodes": 34,
-      "candidateCodes": 4,
+      "candidateCodes": 0,
       "catalogCodes": 4,
       "codesWithMetrics": 4,
       "currentCodes": 4,
@@ -99792,7 +99800,7 @@
     },
     {
       "amfiCodes": 1872,
-      "candidateCodes": 570,
+      "candidateCodes": 497,
       "catalogCodes": 570,
       "codesWithMetrics": 570,
       "currentCodes": 497,
@@ -100011,7 +100019,7 @@
     "https://www.mahindramanulife.com/downloads#mandatory-disclosures",
     "https://www.taurusmutualfund.com/factsheet"
   ],
-  "candidateCodes": 6197,
+  "candidateCodes": 6605,
   "catalogCodes": 7329,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
@@ -100090,9 +100098,9 @@
       },
       "historical": true,
       "persistedMetricCodes": 6,
-      "reportingMonth": "2026-09-30",
+      "reportingMonth": "2026-08-31",
       "status": "extracted",
-      "url": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-September-2026.pdf?08102026"
+      "url": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
     },
     {
       "adapter": "bandhan",
@@ -100131,22 +100139,17 @@
     },
     {
       "adapter": "capitalmind",
-      "candidateCodes": 12,
+      "candidateCodes": 10,
       "checkpointSaved": true,
-      "distinctSchemes": 4,
+      "distinctSchemes": 3,
       "fieldCodeCounts": {
-        "aum": 12,
-        "averageAum": 12,
-        "beta": 2,
-        "sharpe": 2,
-        "stddev": 2,
         "ytm": 10
       },
       "historical": true,
-      "persistedMetricCodes": 12,
-      "reportingMonth": "2026-10-31",
+      "persistedMetricCodes": 10,
+      "reportingMonth": "2026-08-31",
       "status": "extracted",
-      "url": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_October_2026_e628711820.pdf"
+      "url": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
     },
     {
       "adapter": "carnelian",
@@ -101525,20 +101528,13 @@
     },
     {
       "adapter": "generic",
-      "candidateCodes": 561,
-      "checkpointSaved": true,
-      "distinctSchemes": 78,
-      "fieldCodeCounts": {
-        "beta": 207,
-        "macaulayDuration": 371,
-        "modifiedDuration": 379,
-        "stddev": 207
-      },
+      "candidateCodes": 0,
+      "distinctSchemes": 0,
+      "fieldCodeCounts": {},
       "historical": true,
-      "persistedMetricCodes": 561,
-      "reportingMonth": "2026-09-30",
-      "status": "extracted",
-      "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-September-2026.pdf"
+      "reportingMonth": "2026-08-31",
+      "status": "no_matches",
+      "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-AUGUST-2026.pdf"
     },
     {
       "adapter": "monarch",
@@ -101564,9 +101560,21 @@
       "url": "https://www.monarchamc.in/uploads/Monarch_Overnight_Fund_Factsheet_Sep2026_ea011eb12e.pdf"
     },
     {
-      "errorType": "ChunkedEncodingError",
+      "adapter": "aditya birla sun life",
+      "candidateCodes": 366,
+      "distinctSchemes": 97,
+      "fieldCodeCounts": {
+        "aum": 362,
+        "averageAum": 366,
+        "beta": 128,
+        "macaulayDuration": 166,
+        "modifiedDuration": 166,
+        "stddev": 120,
+        "ytm": 166
+      },
       "historical": false,
-      "status": "failed",
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
       "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
     },
     {
@@ -101649,6 +101657,19 @@
       "url": "https://www.abakkusmf.com/uploads/Abakkus_Mutual_Fund_Factsheet_November_2026_68f18f804a.pdf"
     },
     {
+      "adapter": "angel one",
+      "candidateCodes": 12,
+      "distinctSchemes": 8,
+      "fieldCodeCounts": {
+        "aum": 3,
+        "averageAum": 12
+      },
+      "historical": false,
+      "reportingMonth": "2026-03-31",
+      "status": "extracted",
+      "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+    },
+    {
       "adapter": "ask",
       "candidateCodes": 8,
       "distinctSchemes": 1,
@@ -101704,6 +101725,24 @@
       "reportingMonth": "2026-11-30",
       "status": "extracted",
       "url": "https://www.axismf.com/1/5/1423/1484/1487/2872/4739/Axis_Fund_Factsheet_November_2026_83d53b2f5c.pdf"
+    },
+    {
+      "adapter": "bajaj finserv",
+      "candidateCodes": 107,
+      "distinctSchemes": 24,
+      "fieldCodeCounts": {
+        "aum": 107,
+        "averageAum": 107,
+        "beta": 48,
+        "macaulayDuration": 18,
+        "modifiedDuration": 18,
+        "sharpe": 48,
+        "stddev": 48
+      },
+      "historical": false,
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://media.bajajamc.com/wp-content/uploads/2026/12/Bajaj-Finserv-Factsheet_Dec-2026.pdf"
     },
     {
       "adapter": "baroda bnp paribas",
@@ -101818,18 +101857,6 @@
       "reportingMonth": "2026-11-30",
       "status": "extracted",
       "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Fact%20Sheet/2026%20-%202027/GMF%20Factsheet%20November-2026.pdf"
-    },
-    {
-      "adapter": "generic",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "beta": 4
-      },
-      "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
-      "url": "https://www.heliosmf.in/wp-content/uploads/2026/12/helios-mutual-fund-factsheet-nov26.pdf"
     },
     {
       "adapter": "icici-prudential",
@@ -105419,9 +105446,9 @@
     "https://monarchamc.in/forms-downloads/statutory/factsheet": 1
   },
   "hsbcHistoricalAttempts": 0,
-  "hsbcHistoricalCheckpointCount": 76,
-  "hsbcHistoricalNewCheckpoints": 3,
-  "hsbcHistoricalUncheckpointedAttempts": 3,
+  "hsbcHistoricalCheckpointCount": 78,
+  "hsbcHistoricalNewCheckpoints": 2,
+  "hsbcHistoricalUncheckpointedAttempts": 4,
   "sources": [
     {
       "configuredAMCs": [
@@ -105898,13 +105925,62 @@
       "configuredAMCs": [
         "Angel One"
       ],
-      "datedLinks": 0,
+      "datedLinks": 10,
       "directoryAMCs": [
         "Angel One Mutual Fund"
       ],
-      "errorType": "HTTPError",
-      "pdfLinks": 0,
-      "status": "failed",
+      "pdfLinks": 210,
+      "status": "discovered",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Download",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Apr-2026-3.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Aug-2025-1-2.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Aug-2025-1-3.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Aug-2025-1.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Aug-2026-1.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Jul-2026-1.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-July-2025-1-2.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-July-2025-1-3.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-July-2025-1.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Jun-2026-1.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-June-2025-1-2.pdf"
+        },
+        {
+          "title": "Download",
+          "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-June-2025-1-3.pdf"
+        }
+      ],
       "url": "https://www.angelonemf.com/downloads"
     },
     {
@@ -105993,22 +106069,22 @@
       "configuredAMCs": [
         "Bajaj Finserv"
       ],
-      "datedLinks": 0,
+      "datedLinks": 3,
       "directoryAMCs": [],
-      "errorType": "HTTPError",
-      "pdfLinks": 0,
-      "status": "failed",
+      "pdfLinks": 430,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
       "url": "https://www.bajajamc.com/downloads?factsheet"
     },
     {
       "configuredAMCs": [],
-      "datedLinks": 0,
+      "datedLinks": 3,
       "directoryAMCs": [
         "Bajaj Finserv Mutual Fund"
       ],
-      "errorType": "HTTPError",
-      "pdfLinks": 0,
-      "status": "failed",
+      "pdfLinks": 430,
+      "status": "discovered",
+      "unrecognizedDateSamples": [],
       "url": "https://www.bajajamc.com/downloads?statutory-disclosures="
     },
     {
@@ -106264,62 +106340,13 @@
       "configuredAMCs": [
         "Helios"
       ],
-      "datedLinks": 33,
+      "datedLinks": 0,
       "directoryAMCs": [
         "Helios Mutual Fund"
       ],
-      "pdfLinks": 464,
-      "status": "discovered",
-      "unrecognizedDateSamples": [
-        {
-          "title": "October 2023",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2023/11/Helios-MF-Factsheet-October-2023-1.pdf"
-        },
-        {
-          "title": "July 2024",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2024/08/Helios-MF-Monthly-Factsheet-July-2024-1.pdf"
-        },
-        {
-          "title": "August 2024",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2024/09/Helios-MF-Monthly-Factsheet-August2024-1.pdf"
-        },
-        {
-          "title": "October 31, 2025",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2025/11/Helios-Mutual-Fund-Factsheet_Oct25-Perf.pdf"
-        },
-        {
-          "title": "November 30, 2025",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2025/12/Helios-Mutual-Fund-Factsheet_Nov25-Perf.pdf"
-        },
-        {
-          "title": "December 31, 2025",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/01/Helios-Mutual-Fund-Factsheet_Dec25-Perf.pdf"
-        },
-        {
-          "title": "January 31, 2026",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/02/Performance_Helios-Factsheet_Jan26.pdf"
-        },
-        {
-          "title": "February 28, 2026",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/03/Perfromance_Helios-Factsheet-February-2026.pdf"
-        },
-        {
-          "title": "March 31, 2026",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/04/Perfromance_Helios-Factsheet-Mar26.pdf"
-        },
-        {
-          "title": "April 30, 2026",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/05/Performance-Helios-Factsheet_Apr-26.pdf"
-        },
-        {
-          "title": "May 31, 2026",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/06/Performance-Helios-Factsheet_May26-1.pdf"
-        },
-        {
-          "title": "June 30, 2026",
-          "url": "https://www.heliosmf.in/wp-content/uploads/2026/07/Performance-Helios-Factsheet_Jun26.pdf"
-        }
-      ],
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
       "url": "https://www.heliosmf.in/downloads/"
     },
     {

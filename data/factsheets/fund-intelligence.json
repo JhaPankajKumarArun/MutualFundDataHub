@@ -46512,8 +46512,8 @@
           "fieldQuality": {
             "alpha": "missing",
             "assetAllocation": "missing",
-            "aum": "missing",
-            "averageAum": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
             "averageMaturity": "missing",
             "benchmarkRiskometer": "missing",
             "beta": "conflicting",
@@ -46554,6 +46554,18 @@
             "ytm": "validated"
           },
           "metricPages": {
+            "aum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
             "macaulayDuration": [
               {
                 "page": 148,
@@ -46574,6 +46586,12 @@
             ]
           },
           "metricSources": {
+            "aum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
+            "averageAum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
             "macaulayDuration": [
               "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
             ],
@@ -46585,6 +46603,14 @@
             ]
           },
           "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1418.51
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1400.13
+            },
             "macaulayDuration": {
               "unit": "Years",
               "value": 2.34
@@ -46619,8 +46645,8 @@
           "fieldQuality": {
             "alpha": "missing",
             "assetAllocation": "missing",
-            "aum": "missing",
-            "averageAum": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
             "averageMaturity": "missing",
             "benchmarkRiskometer": "missing",
             "beta": "conflicting",
@@ -46661,6 +46687,18 @@
             "ytm": "validated"
           },
           "metricPages": {
+            "aum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
             "macaulayDuration": [
               {
                 "page": 148,
@@ -46681,6 +46719,12 @@
             ]
           },
           "metricSources": {
+            "aum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
+            "averageAum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
             "macaulayDuration": [
               "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
             ],
@@ -46692,6 +46736,14 @@
             ]
           },
           "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1418.51
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1400.13
+            },
             "macaulayDuration": {
               "unit": "Years",
               "value": 2.34
@@ -263570,8 +263622,8 @@
           "fieldQuality": {
             "alpha": "missing",
             "assetAllocation": "missing",
-            "aum": "missing",
-            "averageAum": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
             "averageMaturity": "missing",
             "benchmarkRiskometer": "missing",
             "beta": "conflicting",
@@ -263612,6 +263664,18 @@
             "ytm": "validated"
           },
           "metricPages": {
+            "aum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
             "macaulayDuration": [
               {
                 "page": 148,
@@ -263632,6 +263696,12 @@
             ]
           },
           "metricSources": {
+            "aum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
+            "averageAum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
             "macaulayDuration": [
               "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
             ],
@@ -263643,6 +263713,14 @@
             ]
           },
           "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1418.51
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1400.13
+            },
             "macaulayDuration": {
               "unit": "Years",
               "value": 2.34
@@ -263677,8 +263755,8 @@
           "fieldQuality": {
             "alpha": "missing",
             "assetAllocation": "missing",
-            "aum": "missing",
-            "averageAum": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
             "averageMaturity": "missing",
             "benchmarkRiskometer": "missing",
             "beta": "conflicting",
@@ -263719,6 +263797,18 @@
             "ytm": "validated"
           },
           "metricPages": {
+            "aum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
             "macaulayDuration": [
               {
                 "page": 148,
@@ -263739,6 +263829,12 @@
             ]
           },
           "metricSources": {
+            "aum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
+            "averageAum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
             "macaulayDuration": [
               "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
             ],
@@ -263750,6 +263846,14 @@
             ]
           },
           "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1418.51
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1400.13
+            },
             "macaulayDuration": {
               "unit": "Years",
               "value": 2.34
@@ -363528,6 +363632,85 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": "NIFTY 500 TRI",
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "validated",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 147404.51
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+        },
         "2026-09-30": {
           "benchmark": "NIFTY 500 TRI",
           "benchmarkStatus": "validated",
@@ -363774,6 +363957,85 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": "NIFTY 500 TRI",
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "validated",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 147404.51
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+        },
         "2026-09-30": {
           "benchmark": "NIFTY 500 TRI",
           "benchmarkStatus": "validated",
@@ -1182472,6 +1182734,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": "Nifty 50 Arbitrage TRI",
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 21,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2798.93
+            }
+          },
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+        },
         "2026-09-30": {
           "benchmark": "Nifty 50 Arbitrage TRI",
           "benchmarkStatus": "validated",
@@ -1182688,6 +1183019,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": "Nifty 50 Arbitrage TRI",
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 21,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2798.93
+            }
+          },
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+        },
         "2026-09-30": {
           "benchmark": "Nifty 50 Arbitrage TRI",
           "benchmarkStatus": "validated",
@@ -1296936,6 +1297336,75 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 15,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 53.02
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1297027,6 +1297496,75 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 15,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 53.02
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1297118,6 +1297656,88 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 3,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 3,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ],
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 37.89
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 40.07
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1316524,6 +1317144,75 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 17,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 29.72
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1316615,6 +1317304,75 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 17,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 29.72
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1316706,6 +1317464,75 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 5,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 18.45
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1343387,6 +1344214,88 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 11,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 11,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ],
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 81.77
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 83.53
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1343478,6 +1344387,75 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 21,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 30.93
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1343569,6 +1344547,75 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 21,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 30.93
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1355682,6 +1356729,85 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": "NIFTY 500 TRI",
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "validated",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 147404.51
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+        },
         "2026-09-30": {
           "benchmark": "NIFTY 500 TRI",
           "benchmarkStatus": "validated",
@@ -1355928,6 +1357054,85 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": "NIFTY 500 TRI",
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "validated",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 147404.51
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+        },
         "2026-09-30": {
           "benchmark": "NIFTY 500 TRI",
           "benchmarkStatus": "validated",
@@ -1359819,6 +1361024,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 5,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 6.06
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1360018,6 +1361292,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 5,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 6.06
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1376955,6 +1378298,88 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "validated",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "aum": [
+              {
+                "page": 13,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 13,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ],
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 22.14
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 19.55
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1377046,6 +1378471,75 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 23,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 9.32
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1377137,6 +1378631,75 @@
       ],
       "latestReportingDate": "2026-10-31",
       "snapshots": {
+        "2026-03-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "validated",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "missing"
+          },
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 23,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 9.32
+            }
+          },
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1377385,6 +1378948,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 7,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.78
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1377585,6 +1379217,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 7,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.78
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1378997,6 +1380698,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 7,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.78
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1379196,6 +1380966,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 7,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.78
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1379395,6 +1381234,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 9,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1379595,6 +1381503,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 9,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1379795,6 +1381772,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 9,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",
@@ -1379994,6 +1382040,75 @@
       ],
       "latestReportingDate": "2026-11-30",
       "snapshots": {
+        "2026-08-31": {
+          "benchmark": null,
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "fieldQuality": {
+            "alpha": "missing",
+            "assetAllocation": "missing",
+            "aum": "missing",
+            "averageAum": "missing",
+            "averageMaturity": "missing",
+            "benchmarkRiskometer": "missing",
+            "beta": "missing",
+            "creditQuality": "missing",
+            "directBER": "missing",
+            "directTER": "missing",
+            "equityTurnover": "missing",
+            "equityTurnoverMultiple": "missing",
+            "exitLoad": "missing",
+            "fundManagers": "missing",
+            "grossTurnoverMultiple": "missing",
+            "holdings": "missing",
+            "inceptionDate": "missing",
+            "investmentObjective": "missing",
+            "largeCap": "missing",
+            "macaulayDuration": "missing",
+            "marketCapAllocation": "missing",
+            "midCap": "missing",
+            "minimumInvestment": "missing",
+            "minimumSIP": "missing",
+            "modifiedDuration": "missing",
+            "pbRatio": "missing",
+            "peRatio": "missing",
+            "publishedPerformance": "missing",
+            "regularBER": "missing",
+            "regularTER": "missing",
+            "riskFreeRate": "missing",
+            "schemeCategory": "missing",
+            "schemeRiskometer": "missing",
+            "schemeType": "missing",
+            "secondaryBenchmark": "missing",
+            "sectorAllocation": "missing",
+            "sharpe": "missing",
+            "smallCap": "missing",
+            "sortino": "missing",
+            "stddev": "missing",
+            "totalTurnover": "missing",
+            "ytm": "validated"
+          },
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 9,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+        },
         "2026-10-31": {
           "benchmark": null,
           "benchmarkStatus": "missing",

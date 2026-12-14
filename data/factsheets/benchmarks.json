@@ -268,6 +268,14 @@
       "codes": 112,
       "reportingMonth": "2026-07-31"
     },
+    "2026-08-01|https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026": {
+      "codes": 6,
+      "reportingMonth": "2026-08-31"
+    },
+    "2026-08-01|https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf": {
+      "codes": 10,
+      "reportingMonth": "2026-08-31"
+    },
     "2026-08-01|https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/877d5650-5ef4-4c3e-88d7-1cf5c7446f23/the-asset-august-2026.pdf": {
       "codes": 193,
       "reportingMonth": "2026-08-31"
@@ -42569,6 +42577,18 @@
             "INF209K01CP1"
           ],
           "metricPages": {
+            "aum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
             "macaulayDuration": [
               {
                 "page": 148,
@@ -42589,6 +42609,12 @@
             ]
           },
           "metricSources": {
+            "aum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
+            "averageAum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
             "macaulayDuration": [
               "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
             ],
@@ -42600,6 +42626,14 @@
             ]
           },
           "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1418.51
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1400.13
+            },
             "macaulayDuration": {
               "unit": "Years",
               "value": 2.34
@@ -42623,6 +42657,18 @@
         "INF209K01CP1"
       ],
       "metricPages": {
+        "aum": [
+          {
+            "page": 39,
+            "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+          }
+        ],
+        "averageAum": [
+          {
+            "page": 39,
+            "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+          }
+        ],
         "macaulayDuration": [
           {
             "page": 148,
@@ -42643,6 +42689,12 @@
         ]
       },
       "metricSources": {
+        "aum": [
+          "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+        ],
+        "averageAum": [
+          "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+        ],
         "macaulayDuration": [
           "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
         ],
@@ -42654,6 +42706,14 @@
         ]
       },
       "metrics": {
+        "aum": {
+          "unit": "Cr",
+          "value": 1418.51
+        },
+        "averageAum": {
+          "unit": "Cr",
+          "value": 1400.13
+        },
         "macaulayDuration": {
           "unit": "Years",
           "value": 2.34
@@ -42688,6 +42748,18 @@
             "INF209K01405"
           ],
           "metricPages": {
+            "aum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
             "macaulayDuration": [
               {
                 "page": 148,
@@ -42708,6 +42780,12 @@
             ]
           },
           "metricSources": {
+            "aum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
+            "averageAum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
             "macaulayDuration": [
               "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
             ],
@@ -42719,6 +42797,14 @@
             ]
           },
           "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1418.51
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1400.13
+            },
             "macaulayDuration": {
               "unit": "Years",
               "value": 2.34
@@ -42741,6 +42827,18 @@
         "INF209K01405"
       ],
       "metricPages": {
+        "aum": [
+          {
+            "page": 39,
+            "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+          }
+        ],
+        "averageAum": [
+          {
+            "page": 39,
+            "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+          }
+        ],
         "macaulayDuration": [
           {
             "page": 148,
@@ -42761,6 +42859,12 @@
         ]
       },
       "metricSources": {
+        "aum": [
+          "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+        ],
+        "averageAum": [
+          "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+        ],
         "macaulayDuration": [
           "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
         ],
@@ -42772,6 +42876,14 @@
         ]
       },
       "metrics": {
+        "aum": {
+          "unit": "Cr",
+          "value": 1418.51
+        },
+        "averageAum": {
+          "unit": "Cr",
+          "value": 1400.13
+        },
         "macaulayDuration": {
           "unit": "Years",
           "value": 2.34
@@ -250095,6 +250207,18 @@
             "INF209K01WB9"
           ],
           "metricPages": {
+            "aum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
             "macaulayDuration": [
               {
                 "page": 148,
@@ -250115,6 +250239,12 @@
             ]
           },
           "metricSources": {
+            "aum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
+            "averageAum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
             "macaulayDuration": [
               "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
             ],
@@ -250126,6 +250256,14 @@
             ]
           },
           "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1418.51
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1400.13
+            },
             "macaulayDuration": {
               "unit": "Years",
               "value": 2.34
@@ -250149,6 +250287,18 @@
         "INF209K01WB9"
       ],
       "metricPages": {
+        "aum": [
+          {
+            "page": 39,
+            "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+          }
+        ],
+        "averageAum": [
+          {
+            "page": 39,
+            "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+          }
+        ],
         "macaulayDuration": [
           {
             "page": 148,
@@ -250169,6 +250319,12 @@
         ]
       },
       "metricSources": {
+        "aum": [
+          "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+        ],
+        "averageAum": [
+          "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+        ],
         "macaulayDuration": [
           "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
         ],
@@ -250180,6 +250336,14 @@
         ]
       },
       "metrics": {
+        "aum": {
+          "unit": "Cr",
+          "value": 1418.51
+        },
+        "averageAum": {
+          "unit": "Cr",
+          "value": 1400.13
+        },
         "macaulayDuration": {
           "unit": "Years",
           "value": 2.34
@@ -250214,6 +250378,18 @@
             "INF209K01WA1"
           ],
           "metricPages": {
+            "aum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 39,
+                "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+              }
+            ],
             "macaulayDuration": [
               {
                 "page": 148,
@@ -250234,6 +250410,12 @@
             ]
           },
           "metricSources": {
+            "aum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
+            "averageAum": [
+              "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+            ],
             "macaulayDuration": [
               "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
             ],
@@ -250245,6 +250427,14 @@
             ]
           },
           "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 1418.51
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 1400.13
+            },
             "macaulayDuration": {
               "unit": "Years",
               "value": 2.34
@@ -250267,6 +250457,18 @@
         "INF209K01WA1"
       ],
       "metricPages": {
+        "aum": [
+          {
+            "page": 39,
+            "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+          }
+        ],
+        "averageAum": [
+          {
+            "page": 39,
+            "source": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+          }
+        ],
         "macaulayDuration": [
           {
             "page": 148,
@@ -250287,6 +250489,12 @@
         ]
       },
       "metricSources": {
+        "aum": [
+          "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+        ],
+        "averageAum": [
+          "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
+        ],
         "macaulayDuration": [
           "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
         ],
@@ -250298,6 +250506,14 @@
         ]
       },
       "metrics": {
+        "aum": {
+          "unit": "Cr",
+          "value": 1418.51
+        },
+        "averageAum": {
+          "unit": "Cr",
+          "value": 1400.13
+        },
         "macaulayDuration": {
           "unit": "Years",
           "value": 2.34
@@ -341435,6 +341651,45 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01027"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 147404.51
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "name": "NIFTY 500 TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [],
@@ -341593,6 +341848,45 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01019"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 147404.51
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "name": "NIFTY 500 TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [],
@@ -1029007,6 +1029301,35 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01225"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 21,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2798.93
+            }
+          },
+          "name": "Nifty 50 Arbitrage TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [],
@@ -1029125,6 +1029448,35 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01217"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 21,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 2798.93
+            }
+          },
+          "name": "Nifty 50 Arbitrage TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [],
@@ -1141312,6 +1141664,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01023"
+          ],
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 15,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 53.02
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1141398,6 +1141779,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01031"
+          ],
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 15,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 53.02
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1141484,6 +1141894,48 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01015"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 3,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 3,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ],
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 37.89
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 40.07
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1160452,6 +1160904,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01072"
+          ],
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 17,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 29.72
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1160538,6 +1161019,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01080"
+          ],
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 17,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 29.72
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1160624,6 +1161134,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01064"
+          ],
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 5,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 18.45
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1186029,6 +1186568,48 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01114"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 11,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 11,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ],
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 81.77
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 83.53
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1186115,6 +1186696,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01098"
+          ],
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 21,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 30.93
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1186201,6 +1186811,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01106"
+          ],
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 21,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 30.93
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1198719,6 +1199358,45 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01308"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 147404.51
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "name": "NIFTY 500 TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [],
@@ -1198877,6 +1199555,45 @@
       "benchmarkStatus": "validated",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "validated",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF879O01324"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ],
+            "inceptionDate": [
+              {
+                "page": 2,
+                "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ],
+            "inceptionDate": [
+              "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 147404.51
+            },
+            "inceptionDate": "2013-05-24"
+          },
+          "name": "NIFTY 500 TRI",
+          "source": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-August-2026.pdf?10092026",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-09-30": {
           "benchmarkStatus": "validated",
           "conflictingMetrics": [],
@@ -1203035,6 +1203752,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401042"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 5,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 6.06
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1203202,6 +1203948,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401034"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 5,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 6.06
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1218862,6 +1219637,48 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01171"
+          ],
+          "metricPages": {
+            "aum": [
+              {
+                "page": 13,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ],
+            "averageAum": [
+              {
+                "page": 13,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "aum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ],
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "aum": {
+              "unit": "Cr",
+              "value": 22.14
+            },
+            "averageAum": {
+              "unit": "Cr",
+              "value": 19.55
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1218948,6 +1219765,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01155"
+          ],
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 23,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 9.32
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1219034,6 +1219880,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-03-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF1J2R01163"
+          ],
+          "metricPages": {
+            "averageAum": [
+              {
+                "page": 23,
+                "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "averageAum": [
+              "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf"
+            ]
+          },
+          "metrics": {
+            "averageAum": {
+              "unit": "Cr",
+              "value": 9.32
+            }
+          },
+          "name": null,
+          "source": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Mar-2026.pdf",
+          "verifiedAsOf": "2026-03-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1219240,6 +1220115,36 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401067",
+            "INF226401075"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 7,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.78
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1219410,6 +1220315,36 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401091",
+            "INF226401109"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 7,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.78
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1220950,6 +1221885,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401083"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 7,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.78
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1221117,6 +1222081,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401059"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 7,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.78
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1221284,6 +1222277,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401141"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 9,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1221451,6 +1222473,36 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401125",
+            "INF226401133"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 9,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1221621,6 +1222673,36 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401158",
+            "INF226401166"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 9,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
@@ -1221791,6 +1222873,35 @@
       "benchmarkStatus": "missing",
       "conflictingMetrics": [],
       "history": {
+        "2026-08-31": {
+          "benchmarkStatus": "missing",
+          "conflictingMetrics": [],
+          "isins": [
+            "INF226401117"
+          ],
+          "metricPages": {
+            "ytm": [
+              {
+                "page": 9,
+                "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+              }
+            ]
+          },
+          "metricSources": {
+            "ytm": [
+              "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf"
+            ]
+          },
+          "metrics": {
+            "ytm": {
+              "unit": "%",
+              "value": 5.67
+            }
+          },
+          "name": null,
+          "source": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_August_2026_c088a2d639.pdf",
+          "verifiedAsOf": "2026-08-31"
+        },
         "2026-10-31": {
           "benchmarkStatus": "missing",
           "conflictingMetrics": [],
