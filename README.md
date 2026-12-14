@@ -35,3 +35,11 @@ python scripts/build_api.py
 The temporary directory holds public downloads and a manifest. Use a new directory for each run. Check `gaps.missingAMCs` and `gaps.staleAMCs` in coverage.json separately. Discovery confirms a link was found. Only validated records count toward factsheet coverage.
 
 The AMC factsheet workflow checks official sources every Monday at 03:30 UTC (09:00 IST). It can also be started manually from GitHub Actions. Each run discovers available reports, parses dated metrics, preserves earlier monthly snapshots, stores validated results in data/factsheets, and publishes the public API after the refresh completes. GitHub may delay scheduled runs. Coverage artifacts record missing and stale AMCs so an inaccessible source remains visible. Sundaram's official digital factsheet feed is included in these checks.
+
+### Publication health
+
+`api/status.json` reports freshness for NAV, latest and historical TRI, AMC factsheets, expenses, and holdings. Its `lastRun` field records the latest completed producer run visible when the site was built. A failed refresh can leave an older snapshot available. A successful publication can contain stale or unavailable feeds.
+
+The daily reference is the previous weekday in India. A market holiday can make a valid older quote appear stale. The monthly reference expects the previous month from the 11th onward. NAV freshness includes fresh and older record counts. The expense and holdings dates describe the latest published records and do not measure complete scheme coverage.
+
+AMC factsheet and AMFI expense refreshes run independently. Read-only AMC holdings discovery publishes diagnostics as a workflow artifact, separately from authorized holdings refresh. HTTP 403 from the TRI provider requires an approved data source or confirmed access. The publisher keeps validated snapshots and checks the redistribution flag before including any benchmark values.

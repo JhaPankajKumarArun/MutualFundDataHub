@@ -1,0 +1,39 @@
+name: Refresh AMFI expenses
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 3 * * 1'
+  push:
+    branches: [main]
+    paths: ['scripts/amfi_expenses.py', '.github/workflows/refresh-amfi-expenses.yml']
+permissions:
+  contents: write
+concurrency:
+  group: amfi-expenses
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Collect AMFI expense disclosures
+        timeout-minutes: 22
+        run: python -u scripts/amfi_expenses.py
+      - name: Validate publishable catalog
+        run: python scripts/build_api.py
+      - name: Persist validated expense history
+        run: |
+          git add data/factsheets/expenses.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh AMFI expense disclosures'
+          git pull --rebase origin main
+          git push origin HEAD:main
