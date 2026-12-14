@@ -1,6 +1,14 @@
 name: Discover official AMC holdings
 on:
   workflow_dispatch:
+    inputs:
+      amc:
+        description: AMC to inspect
+        type: choice
+        options: [PPFAS, HSBC]
+        default: PPFAS
+  schedule:
+    - cron: '15 4 * * *'
   push:
     branches: [main]
     paths: ['scripts/official_holdings.py', '.github/workflows/discover-official-holdings.yml']
@@ -16,4 +24,15 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - run: python scripts/official_holdings.py
+      - name: Discover official portfolio documents
+        env:
+          DISCOVERY_AMC: ${{ inputs.amc || 'HSBC' }}
+        run: |
+          set -o pipefail
+          python scripts/official_holdings.py --amc "$DISCOVERY_AMC" | tee hsbc-discovery.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-holdings-discovery
+          path: hsbc-discovery.json
+          if-no-files-found: warn

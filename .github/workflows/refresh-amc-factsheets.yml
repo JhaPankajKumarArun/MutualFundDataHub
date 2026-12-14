@@ -16,7 +16,6 @@ on:
       - 'scripts/factsheet_sources.py'
       - 'scripts/factsheet_browser.py'
       - 'scripts/test_factsheet_*.py'
-      - 'scripts/amfi_expenses.py'
       - 'scripts/factsheet_merge.py'
       - 'scripts/test_factsheet_merge.py'
 permissions:
@@ -48,7 +47,6 @@ jobs:
       - run: python scripts/refresh_amc_factsheets.py
         env:
           AMC_DOWNLOAD_DIR: ${{ runner.temp }}/amc-downloads
-      - run: python scripts/amfi_expenses.py
       - run: python scripts/build_api.py
       - uses: actions/upload-artifact@v4
         if: always()
@@ -57,7 +55,6 @@ jobs:
           path: data/factsheets/coverage.json
           if-no-files-found: warn
       - run: |
-          if [ -f data/factsheets/expenses.json ]; then git add data/factsheets/expenses.json; fi
           git add data/factsheets/benchmarks.json data/factsheets/coverage.json data/factsheets/fund-intelligence.json data/factsheets/amfi-nav-catalog.txt
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'

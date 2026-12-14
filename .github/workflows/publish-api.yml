@@ -2,12 +2,12 @@ name: Publish public fund API
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ['Refresh AMC fund intelligence', 'Refresh public holdings', 'Daily NAV freshness', 'Refresh latest benchmark TRI', 'Refresh historical benchmark TRI']
+    workflows: ['Refresh AMC fund intelligence', 'Refresh AMFI expenses', 'Refresh public holdings', 'Daily NAV freshness', 'Refresh latest benchmark TRI', 'Refresh historical benchmark TRI']
     types: [completed]
     branches: [main]
   push:
     branches: [main]
-    paths: ['data/benchmarks/**', 'scripts/publish_tri_api.py', 'data/nav/**', 'data/factsheets/**', 'data/disclosures.json', 'scripts/build_api.py', 'scripts/build_amc_registry.py', 'scripts/test_amc_registry.py', 'scripts/factsheet_sources.py', '.github/workflows/publish-api.yml']
+    paths: ['data/benchmarks/**', 'scripts/publish_tri_api.py', 'data/nav/**', 'data/factsheets/**', 'data/disclosures.json', 'scripts/build_api.py', 'scripts/feed_status.py', 'scripts/build_amc_registry.py', 'scripts/test_amc_registry.py', 'scripts/factsheet_sources.py', '.github/workflows/publish-api.yml']
 permissions:
   contents: read
   actions: read
@@ -42,6 +42,35 @@ jobs:
         env:
           TRI_REDISTRIBUTION_ALLOWED: ${{ vars.BENCHMARK_REDISTRIBUTION_ALLOWED }}
         run: python scripts/publish_tri_api.py
+      - name: Validate feed snapshots and publish status
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m unittest discover -s scripts -p 'test_feed_status.py'
+          python - <<'PY'
+          import json, os, subprocess
+          workflows = {
+              "nav": "check-daily-nav.yml", "tri": "refresh-latest-tri.yml",
+              "factsheets": "refresh-amc-factsheets.yml", "expenses": "refresh-amfi-expenses.yml",
+              "holdings": "refresh-holdings.yml",
+          }
+          runs = {}
+          for feed, workflow in workflows.items():
+              try:
+                  result = subprocess.check_output([
+                      "gh", "run", "list", "--repo", os.environ["GITHUB_REPOSITORY"],
+                      "--branch", "main", "--workflow", workflow, "--status", "completed",
+                      "--limit", "1", "--json", "conclusion,createdAt,url",
+                  ], timeout=20, text=True, stderr=subprocess.DEVNULL)
+                  rows = json.loads(result)
+                  if rows:
+                      runs[feed] = rows[0]
+              except (OSError, ValueError, subprocess.SubprocessError):
+                  print(f"::warning::Workflow history unavailable for {feed}")
+          with open("feed-runs.json", "w") as f:
+              json.dump(runs, f)
+          PY
+          python scripts/feed_status.py --runs feed-runs.json | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -60,18 +89,38 @@ jobs:
           exit 1
       - uses: actions/deploy-pages@v4
         id: deployment
-      - name: Smoke test deployed holdings API
+      - name: Smoke test deployed feed status and holdings API
         env:
           API_ROOT: ${{ steps.deployment.outputs.page_url }}
         run: |
           python - <<'PY'
           import json, os, time, urllib.request
-          root=os.environ["API_ROOT"].rstrip("/")+"/api/v1/holdings/"
+          base=os.environ["API_ROOT"].rstrip("/")+"/api/"
+          root=base+"v1/holdings/"
           for attempt in range(12):
               try:
                   def get(name):
                       with urllib.request.urlopen(root+name+"?run="+os.environ["GITHUB_RUN_ID"], timeout=15) as r:
                           return json.load(r)
+                  with urllib.request.urlopen(base+"status.json?run="+os.environ["GITHUB_RUN_ID"], timeout=15) as r:
+                      published=json.load(r)
+                  with open("_site/api/status.json") as f:
+                      assert published==json.load(f), "Published feed status differs from this build"
+                  def api(path):
+                      with urllib.request.urlopen(base+path+"?run="+os.environ["GITHUB_RUN_ID"], timeout=15) as r:
+                          return json.load(r)
+                  feeds=published["feeds"]
+                  if feeds["nav"]["status"] != "unavailable":
+                      assert api("nav/status.json")["target"]==feeds["nav"]["target"]
+                  if feeds["factsheets"]["publishedCodes"]:
+                      assert len(api("v1/index.json")["funds"])==feeds["factsheets"]["publishedCodes"]
+                  if feeds["expenses"]["publishedCodes"]:
+                      assert len(api("v1/expenses-index.json")["funds"])==feeds["expenses"]["publishedCodes"]
+                  if feeds["tri"]["latestDates"]:
+                      observed={x["id"]:x["date"] for x in api("tri/latest.json")["indices"] if x.get("date")}
+                      assert observed==feeds["tri"]["latestDates"]
+                  for index_id, day in feeds["tri"]["historicalThrough"].items():
+                      assert api("tri/"+index_id+".json")["rows"][-1][0]==day
                   index=get("index.json")
                   catalog=get("catalog.json")
                   coverage=get("coverage.json")
