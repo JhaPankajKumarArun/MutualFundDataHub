@@ -7,11 +7,6 @@ on:
         type: choice
         options: [PPFAS, HSBC]
         default: PPFAS
-  schedule:
-    - cron: '15 4 * * *'
-  push:
-    branches: [main]
-    paths: ['scripts/official_holdings.py', '.github/workflows/discover-official-holdings.yml']
 permissions:
   contents: read
 jobs:
@@ -26,7 +21,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Discover official portfolio documents
         env:
-          DISCOVERY_AMC: ${{ inputs.amc || 'HSBC' }}
+          DISCOVERY_AMC: ${{ inputs.amc }}
         run: |
           set -o pipefail
           python scripts/official_holdings.py --amc "$DISCOVERY_AMC" | tee hsbc-discovery.json
