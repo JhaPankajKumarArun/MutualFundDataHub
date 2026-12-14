@@ -2,7 +2,7 @@ name: Publish public fund API
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ['Refresh AMC fund intelligence', 'Refresh AMFI expenses', 'Refresh public holdings', 'Daily NAV freshness', 'Refresh latest benchmark TRI', 'Refresh historical benchmark TRI']
+    workflows: ['Extract AMC factsheet data', 'Refresh AMFI expenses', 'Refresh public holdings', 'Daily NAV freshness', 'Refresh latest benchmark TRI', 'Refresh historical benchmark TRI']
     types: [completed]
     branches: [main]
   push:

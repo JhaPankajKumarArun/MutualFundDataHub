@@ -1,4 +1,4 @@
-name: Refresh AMC fund intelligence
+name: Extract AMC factsheet data
 on:
   schedule:
     - cron: '30 3 * * 1'
