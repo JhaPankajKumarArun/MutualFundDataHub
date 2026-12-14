@@ -1,6 +1,7 @@
 """Conservative public factsheet extraction; no portfolio inputs."""
 from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
+from hashlib import sha256
 import os
 import json
 import re
@@ -112,6 +113,12 @@ def coverage_gaps(universe, schemes, today):
             "staleAMCs": [r["name"] for r in universe if r["catalogCodes"] and not r["currentCodes"]]}
 
 
+def changed_document(url, raw, fingerprints):
+    """Return a fingerprint for new content, including replacements at the same URL."""
+    fingerprint = sha256(raw).hexdigest()
+    return fingerprint if fingerprints.get(url) != fingerprint else None
+
+
 def main():
     cache=ROOT.with_name("amfi-nav-catalog.txt")
     try:
@@ -146,6 +153,8 @@ def main():
     print("AMFI normalized schemes:",len(names),flush=True)
     print("HSBC catalog names:",[n for n in names if n.startswith("hsbc ")],flush=True)
     prior=json.loads(ROOT.read_text()) if ROOT.exists() else {"schema":1,"schemes":{}}
+    fingerprints = prior.setdefault("documentFingerprints", {})
+    pending_fingerprints = {}
     checkpoints=prior.setdefault("hsbcHistoricalDocuments",{})
     # Remove legacy checkpoints accidentally keyed by metric name.
     for legacy_key in list(checkpoints):
@@ -237,6 +246,10 @@ def main():
                     if not raw.startswith(b"%PDF"):
                         doc["status"]="not_pdf"
                         continue
+                    fingerprint = changed_document(u, raw, fingerprints)
+                    if fingerprint is None:
+                        doc["status"] = "unchanged"
+                        continue
                     with tempfile.TemporaryDirectory() as tmp:
                         f=Path(tmp)/"factsheet.pdf";f.write_bytes(raw)
                         content=subprocess.check_output(["pdftotext","-layout",str(f),"-"],timeout=90).decode("utf-8",errors="replace")
@@ -298,6 +311,8 @@ def main():
                                 for key in fields:field_codes.setdefault(key,set()).add(code)
                                 found.setdefault(code,[]).append({"name":value,"isins":isins,"source":u,"verifiedAsOf":asof,"metrics":fields,"metricPages":{k:[{"source":u,"page":page_number}] for k in fields}})
                     doc.update(status="extracted" if codes else "no_matches",adapter=adapter.name,reportingMonth=asof,distinctSchemes=len(matched_names),candidateCodes=len(codes),fieldCodeCounts={k:len(v) for k,v in field_codes.items()})
+                    if codes:
+                        pending_fingerprints[u] = fingerprint
                     if historical and codes and coverage:
                         pending_checkpoints[document_key]=(doc,set(codes))
                     if adapter.name=="hdfc":doc["rejectedProfiles"]=rejected_profiles
@@ -316,7 +331,10 @@ def main():
         report["sources"].append(feed)
         try:
             matched = set()
-            for name, asof, fields in sundaram_records(load(SUNDARAM_FEED).json(), dt.date.today()):
+            response = load(SUNDARAM_FEED)
+            fingerprint = changed_document(SUNDARAM_FEED, response.content, fingerprints)
+            rows = sundaram_records(response.json(), dt.date.today()) if fingerprint else ()
+            for name, asof, fields in rows:
                 fields = validate_fields(fields, asof)
                 if not fields:
                     continue
@@ -328,7 +346,10 @@ def main():
                     found.setdefault(code, []).append({"name": None, "isins": isins,
                         "source": SUNDARAM_FEED, "verifiedAsOf": asof, "metrics": fields})
                     matched.add(code)
-            feed.update(status="extracted" if matched else "no_matches", candidateCodes=len(matched))
+            if matched:
+                pending_fingerprints[SUNDARAM_FEED] = fingerprint
+            feed.update(status=("extracted" if matched else "no_matches") if fingerprint else "unchanged",
+                        candidateCodes=len(matched))
         except (requests.RequestException, ValueError, TypeError) as exc:
             feed.update(status="failed", errorType=type(exc).__name__)
     if SOURCES.get("DSP"):
@@ -340,9 +361,12 @@ def main():
         def read_dsp(link):
             url, name = link
             try:
-                return url, dsp_record(load(url).text, name, dt.date.today())
+                response = load(url)
+                fingerprint = changed_document(url, response.content, fingerprints)
+                record = dsp_record(response.text, name, dt.date.today()) if fingerprint else None
+                return url, fingerprint, record
             except requests.RequestException:
-                return url, None
+                return url, None, None
 
         try:
             directory = requests.post(DSP_DIRECTORY, headers=HEADERS, timeout=20)
@@ -351,7 +375,7 @@ def main():
                                     if scheme_name(name) in names})
             matched = set()
             with ThreadPoolExecutor(max_workers=4) as pool:
-                for url, record in pool.map(read_dsp, links_to_read):
+                for url, fingerprint, record in pool.map(read_dsp, links_to_read):
                     if record is None:
                         continue
                     name, asof, fields = record
@@ -362,6 +386,7 @@ def main():
                         found.setdefault(code, []).append({"name": None, "isins": isins,
                             "source": url, "verifiedAsOf": asof, "metrics": fields})
                         matched.add(code)
+                        pending_fingerprints[url] = fingerprint
             feed.update(status="extracted" if matched else "no_matches", candidateCodes=len(matched))
         except (requests.RequestException, ValueError, AttributeError) as exc:
             feed.update(status="failed", errorType=type(exc).__name__)
@@ -433,6 +458,7 @@ def main():
         print("No unambiguous mappings extracted; prior catalog retained and coverage saved.")
         return
     ROOT.parent.mkdir(parents=True,exist_ok=True)
+    fingerprints.update(pending_fingerprints)
     catalog=build_catalog(prior,amcs)
     ROOT.with_name("fund-intelligence.json").write_text(json.dumps(catalog,indent=2,sort_keys=True)+"\n")
     ROOT.write_text(json.dumps(prior,indent=2,sort_keys=True)+"\n")
