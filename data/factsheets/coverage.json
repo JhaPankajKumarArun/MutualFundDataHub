@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 6490,
+  "acceptedCodes": 2174,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -1759,7 +1759,8 @@
       },
       {
         "amfiCodes": [
-          "151533"
+          "151533",
+          "154998"
         ],
         "fieldCoverage": {
           "151533": [
@@ -1768,9 +1769,12 @@
             "macaulayDuration",
             "modifiedDuration",
             "ytm"
-          ]
+          ],
+          "154998": []
         },
-        "missingCodes": [],
+        "missingCodes": [
+          "154998"
+        ],
         "normalizedName": "aditya birla sun life crisil liquid overnight etf"
       },
       {
@@ -2171,6 +2175,27 @@
           "154976"
         ],
         "normalizedName": "aditya birla sun life fixed maturity plan series vd 93 days"
+      },
+      {
+        "amfiCodes": [
+          "155021",
+          "155022",
+          "155023",
+          "155024"
+        ],
+        "fieldCoverage": {
+          "155021": [],
+          "155022": [],
+          "155023": [],
+          "155024": []
+        },
+        "missingCodes": [
+          "155021",
+          "155022",
+          "155023",
+          "155024"
+        ],
+        "normalizedName": "aditya birla sun life fixed maturity plan series ve 90 days"
       },
       {
         "amfiCodes": [
@@ -7803,6 +7828,27 @@
       },
       {
         "amfiCodes": [
+          "154806",
+          "154807",
+          "154808",
+          "154809"
+        ],
+        "fieldCoverage": {
+          "154806": [],
+          "154807": [],
+          "154808": [],
+          "154809": []
+        },
+        "missingCodes": [
+          "154806",
+          "154807",
+          "154808",
+          "154809"
+        ],
+        "normalizedName": "bajaj finserv business cycle fund"
+      },
+      {
+        "amfiCodes": [
           "153072",
           "153073",
           "153074",
@@ -9639,21 +9685,25 @@
         "fieldCoverage": {
           "148786": [
             "aum",
+            "averageAum",
             "stddev",
             "ytm"
           ],
           "148787": [
             "aum",
+            "averageAum",
             "stddev",
             "ytm"
           ],
           "148788": [
             "aum",
+            "averageAum",
             "stddev",
             "ytm"
           ],
           "148789": [
             "aum",
+            "averageAum",
             "stddev",
             "ytm"
           ]
@@ -11469,6 +11519,21 @@
         },
         "missingCodes": [],
         "normalizedName": "bandhan nifty bank index fund"
+      },
+      {
+        "amfiCodes": [
+          "154917",
+          "154918"
+        ],
+        "fieldCoverage": {
+          "154917": [],
+          "154918": []
+        },
+        "missingCodes": [
+          "154917",
+          "154918"
+        ],
+        "normalizedName": "bandhan nifty commodities index fund"
       },
       {
         "amfiCodes": [
@@ -13806,6 +13871,27 @@
         },
         "missingCodes": [],
         "normalizedName": "baroda bnp paribas balanced advantage fund"
+      },
+      {
+        "amfiCodes": [
+          "154904",
+          "154905",
+          "154906",
+          "154907"
+        ],
+        "fieldCoverage": {
+          "154904": [],
+          "154905": [],
+          "154906": [],
+          "154907": []
+        },
+        "missingCodes": [
+          "154904",
+          "154905",
+          "154906",
+          "154907"
+        ],
+        "normalizedName": "baroda bnp paribas balanced hybrid fund"
       },
       {
         "amfiCodes": [
@@ -22385,22 +22471,30 @@
           "153941": [
             "aum",
             "averageAum",
-            "equityTurnover"
+            "beta",
+            "equityTurnover",
+            "stddev"
           ],
           "153942": [
             "aum",
             "averageAum",
-            "equityTurnover"
+            "beta",
+            "equityTurnover",
+            "stddev"
           ],
           "153943": [
             "aum",
             "averageAum",
-            "equityTurnover"
+            "beta",
+            "equityTurnover",
+            "stddev"
           ],
           "153944": [
             "aum",
             "averageAum",
-            "equityTurnover"
+            "beta",
+            "equityTurnover",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -29546,7 +29640,6 @@
         ],
         "fieldCoverage": {
           "151120": [
-            "aum",
             "averageAum",
             "beta",
             "equityTurnoverMultiple",
@@ -29554,14 +29647,12 @@
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "schemeType",
             "sharpe",
             "stddev",
             "ytm"
           ],
           "151121": [
-            "aum",
             "averageAum",
             "beta",
             "equityTurnoverMultiple",
@@ -29569,14 +29660,12 @@
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "schemeType",
             "sharpe",
             "stddev",
             "ytm"
           ],
           "151122": [
-            "aum",
             "averageAum",
             "beta",
             "equityTurnoverMultiple",
@@ -29584,14 +29673,12 @@
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "schemeType",
             "sharpe",
             "stddev",
             "ytm"
           ],
           "151123": [
-            "aum",
             "averageAum",
             "beta",
             "equityTurnoverMultiple",
@@ -29599,14 +29686,12 @@
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "schemeType",
             "sharpe",
             "stddev",
             "ytm"
           ],
           "151124": [
-            "aum",
             "averageAum",
             "beta",
             "equityTurnoverMultiple",
@@ -29614,14 +29699,12 @@
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "schemeType",
             "sharpe",
             "stddev",
             "ytm"
           ],
           "151125": [
-            "aum",
             "averageAum",
             "beta",
             "equityTurnoverMultiple",
@@ -29629,7 +29712,6 @@
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "schemeType",
             "sharpe",
             "stddev",
@@ -29650,6 +29732,7 @@
         ],
         "fieldCoverage": {
           "151134": [
+            "aum",
             "averageAum",
             "beta",
             "directBER",
@@ -29665,6 +29748,7 @@
             "ytm"
           ],
           "151135": [
+            "aum",
             "averageAum",
             "beta",
             "directBER",
@@ -29680,6 +29764,7 @@
             "ytm"
           ],
           "151136": [
+            "aum",
             "averageAum",
             "beta",
             "directBER",
@@ -29695,6 +29780,7 @@
             "ytm"
           ],
           "151137": [
+            "aum",
             "averageAum",
             "beta",
             "directBER",
@@ -29710,6 +29796,7 @@
             "ytm"
           ],
           "151138": [
+            "aum",
             "averageAum",
             "beta",
             "directBER",
@@ -29725,6 +29812,7 @@
             "ytm"
           ],
           "151140": [
+            "aum",
             "averageAum",
             "beta",
             "directBER",
@@ -29816,14 +29904,11 @@
         ],
         "fieldCoverage": {
           "151126": [
-            "aum",
             "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
             "schemeType",
@@ -29832,14 +29917,11 @@
             "ytm"
           ],
           "151127": [
-            "aum",
             "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
             "schemeType",
@@ -29848,14 +29930,11 @@
             "ytm"
           ],
           "151128": [
-            "aum",
             "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
             "schemeType",
@@ -29864,14 +29943,11 @@
             "ytm"
           ],
           "151129": [
-            "aum",
             "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
             "schemeType",
@@ -29896,81 +29972,73 @@
         ],
         "fieldCoverage": {
           "151102": [
-            "averageAum",
+            "aum",
             "directBER",
             "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151103": [
-            "averageAum",
+            "aum",
             "directBER",
             "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151104": [
-            "averageAum",
+            "aum",
             "directBER",
             "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151105": [
-            "averageAum",
+            "aum",
             "directBER",
             "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151106": [
-            "averageAum",
+            "aum",
             "directBER",
             "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151107": [
-            "averageAum",
+            "aum",
             "directBER",
             "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151108": [
-            "averageAum",
+            "aum",
             "directBER",
             "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151109": [
-            "averageAum",
+            "aum",
             "directBER",
             "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30125,55 +30193,55 @@
             "aum",
             "averageAum",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ],
           "102261": [
             "aum",
             "averageAum",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ],
           "102262": [
             "aum",
             "averageAum",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ],
           "120073": [
             "aum",
             "averageAum",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ],
           "120074": [
             "aum",
             "averageAum",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ],
           "120075": [
             "aum",
             "averageAum",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ]
         },
         "missingCodes": [],
@@ -30266,7 +30334,7 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
+            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30277,7 +30345,7 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
+            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30288,7 +30356,7 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
+            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30299,7 +30367,7 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
+            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30310,7 +30378,7 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
+            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30321,7 +30389,7 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
+            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30332,7 +30400,7 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
+            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30343,7 +30411,7 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
+            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30354,7 +30422,7 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
+            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30380,8 +30448,6 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30392,8 +30458,6 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30404,8 +30468,6 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30416,8 +30478,6 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30428,8 +30488,6 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30440,8 +30498,6 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30452,8 +30508,6 @@
             "directBER",
             "inceptionDate",
             "macaulayDuration",
-            "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
             "schemeType",
             "ytm"
@@ -30475,40 +30529,44 @@
             "averageAum",
             "directBER",
             "inceptionDate",
+            "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ],
           "149963": [
             "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
+            "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ],
           "149964": [
             "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
+            "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ],
           "149966": [
             "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
+            "macaulayDuration",
             "modifiedDuration",
-            "publishedPerformance",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "ytm"
           ]
         },
         "missingCodes": [],
@@ -30525,46 +30583,62 @@
           "151479": [
             "aum",
             "averageAum",
+            "beta",
             "directBER",
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "publishedPerformance",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "sharpe",
+            "stddev",
+            "ytm"
           ],
           "151480": [
             "aum",
             "averageAum",
+            "beta",
             "directBER",
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "publishedPerformance",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "sharpe",
+            "stddev",
+            "ytm"
           ],
           "151481": [
             "aum",
             "averageAum",
+            "beta",
             "directBER",
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "publishedPerformance",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "sharpe",
+            "stddev",
+            "ytm"
           ],
           "151482": [
             "aum",
             "averageAum",
+            "beta",
             "directBER",
             "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "publishedPerformance",
             "regularBER",
-            "schemeType"
+            "schemeType",
+            "sharpe",
+            "stddev",
+            "ytm"
           ]
         },
         "missingCodes": [],
@@ -30718,9 +30792,7 @@
         "fieldCoverage": {
           "151056": [
             "aum",
-            "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
@@ -30734,9 +30806,7 @@
           ],
           "151057": [
             "aum",
-            "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
@@ -30750,9 +30820,7 @@
           ],
           "151058": [
             "aum",
-            "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
@@ -30766,9 +30834,7 @@
           ],
           "151059": [
             "aum",
-            "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
@@ -30782,9 +30848,7 @@
           ],
           "151060": [
             "aum",
-            "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
@@ -30798,9 +30862,7 @@
           ],
           "151061": [
             "aum",
-            "averageAum",
             "beta",
-            "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
             "inceptionDate",
@@ -31294,40 +31356,40 @@
         "fieldCoverage": {
           "151012": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "macaulayDuration",
+            "modifiedDuration",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151013": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "macaulayDuration",
+            "modifiedDuration",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151014": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "macaulayDuration",
+            "modifiedDuration",
             "regularBER",
             "schemeType",
             "ytm"
           ],
           "151015": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "macaulayDuration",
+            "modifiedDuration",
             "regularBER",
             "schemeType",
             "ytm"
@@ -31409,6 +31471,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "grossTurnoverMultiple",
             "inceptionDate",
             "regularBER",
             "schemeType"
@@ -31429,6 +31492,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "grossTurnoverMultiple",
             "inceptionDate",
             "regularBER",
             "schemeType"
@@ -31437,6 +31501,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "grossTurnoverMultiple",
             "inceptionDate",
             "regularBER",
             "schemeType"
@@ -31445,6 +31510,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "grossTurnoverMultiple",
             "inceptionDate",
             "regularBER",
             "schemeType"
@@ -31453,6 +31519,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "grossTurnoverMultiple",
             "inceptionDate",
             "regularBER",
             "schemeType"
@@ -31613,6 +31680,7 @@
             "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
+            "inceptionDate",
             "regularBER",
             "schemeType",
             "sharpe",
@@ -31625,6 +31693,7 @@
             "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
+            "inceptionDate",
             "regularBER",
             "schemeType",
             "sharpe",
@@ -31637,6 +31706,7 @@
             "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
+            "inceptionDate",
             "regularBER",
             "schemeType",
             "sharpe",
@@ -31649,6 +31719,7 @@
             "directBER",
             "equityTurnoverMultiple",
             "grossTurnoverMultiple",
+            "inceptionDate",
             "regularBER",
             "schemeType",
             "sharpe",
@@ -31953,7 +32024,6 @@
             "averageAum",
             "directBER",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "publishedPerformance",
             "regularBER",
@@ -31965,7 +32035,6 @@
             "averageAum",
             "directBER",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "publishedPerformance",
             "regularBER",
@@ -31977,7 +32046,6 @@
             "averageAum",
             "directBER",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "publishedPerformance",
             "regularBER",
@@ -31989,7 +32057,6 @@
             "averageAum",
             "directBER",
             "inceptionDate",
-            "macaulayDuration",
             "modifiedDuration",
             "publishedPerformance",
             "regularBER",
@@ -32085,64 +32152,56 @@
             "directBER",
             "inceptionDate",
             "regularBER",
-            "schemeType",
-            "ytm"
+            "schemeType"
           ],
           "151049": [
             "aum",
             "directBER",
             "inceptionDate",
             "regularBER",
-            "schemeType",
-            "ytm"
+            "schemeType"
           ],
           "151050": [
             "aum",
             "directBER",
             "inceptionDate",
             "regularBER",
-            "schemeType",
-            "ytm"
+            "schemeType"
           ],
           "151051": [
             "aum",
             "directBER",
             "inceptionDate",
             "regularBER",
-            "schemeType",
-            "ytm"
+            "schemeType"
           ],
           "151052": [
             "aum",
             "directBER",
             "inceptionDate",
             "regularBER",
-            "schemeType",
-            "ytm"
+            "schemeType"
           ],
           "151053": [
             "aum",
             "directBER",
             "inceptionDate",
             "regularBER",
-            "schemeType",
-            "ytm"
+            "schemeType"
           ],
           "151054": [
             "aum",
             "directBER",
             "inceptionDate",
             "regularBER",
-            "schemeType",
-            "ytm"
+            "schemeType"
           ],
           "151055": [
             "aum",
             "directBER",
             "inceptionDate",
             "regularBER",
-            "schemeType",
-            "ytm"
+            "schemeType"
           ]
         },
         "missingCodes": [],
@@ -32415,7 +32474,6 @@
         "fieldCoverage": {
           "147287": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32425,7 +32483,6 @@
           ],
           "147288": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32435,7 +32492,6 @@
           ],
           "147289": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32445,7 +32501,6 @@
           ],
           "147290": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32455,7 +32510,6 @@
           ],
           "147291": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32465,7 +32519,6 @@
           ],
           "147296": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32475,7 +32528,6 @@
           ],
           "147300": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32485,7 +32537,6 @@
           ],
           "147301": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32495,7 +32546,6 @@
           ],
           "150499": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32505,7 +32555,6 @@
           ],
           "150500": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32515,7 +32564,6 @@
           ],
           "150501": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32525,7 +32573,6 @@
           ],
           "150502": [
             "aum",
-            "averageAum",
             "directBER",
             "inceptionDate",
             "publishedPerformance",
@@ -32554,6 +32601,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -32564,6 +32612,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -32574,6 +32623,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -32584,6 +32634,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -32594,6 +32645,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -32604,6 +32656,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -32614,6 +32667,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -32624,6 +32678,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -32634,6 +32689,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -32725,74 +32781,58 @@
         ],
         "fieldCoverage": {
           "147907": [
-            "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
-            "publishedPerformance",
             "regularBER",
             "schemeType"
           ],
           "147908": [
-            "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
-            "publishedPerformance",
             "regularBER",
             "schemeType"
           ],
           "147909": [
-            "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
-            "publishedPerformance",
             "regularBER",
             "schemeType"
           ],
           "147910": [
-            "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
-            "publishedPerformance",
             "regularBER",
             "schemeType"
           ],
           "147911": [
-            "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
-            "publishedPerformance",
             "regularBER",
             "schemeType"
           ],
           "147912": [
-            "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
-            "publishedPerformance",
             "regularBER",
             "schemeType"
           ],
           "147915": [
-            "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
-            "publishedPerformance",
             "regularBER",
             "schemeType"
           ],
           "147916": [
-            "aum",
             "averageAum",
             "directBER",
             "inceptionDate",
-            "publishedPerformance",
             "regularBER",
             "schemeType"
           ]
@@ -32814,6 +32854,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "publishedPerformance",
             "regularBER",
             "schemeType",
@@ -32823,6 +32864,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "publishedPerformance",
             "regularBER",
             "schemeType",
@@ -32832,6 +32874,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "publishedPerformance",
             "regularBER",
             "schemeType",
@@ -32841,6 +32884,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "publishedPerformance",
             "regularBER",
             "schemeType",
@@ -32850,6 +32894,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "publishedPerformance",
             "regularBER",
             "schemeType",
@@ -32859,6 +32904,7 @@
             "aum",
             "averageAum",
             "directBER",
+            "inceptionDate",
             "publishedPerformance",
             "regularBER",
             "schemeType",
@@ -51020,6 +51066,36 @@
       },
       {
         "amfiCodes": [
+          "154965",
+          "154966"
+        ],
+        "fieldCoverage": {
+          "154965": [],
+          "154966": []
+        },
+        "missingCodes": [
+          "154965",
+          "154966"
+        ],
+        "normalizedName": "jioblackrock crisil ibx aaa financial services index sep 2027 fund"
+      },
+      {
+        "amfiCodes": [
+          "154963",
+          "154964"
+        ],
+        "fieldCoverage": {
+          "154963": [],
+          "154964": []
+        },
+        "missingCodes": [
+          "154963",
+          "154964"
+        ],
+        "normalizedName": "jioblackrock crisil ibx aaa nbfc index jun 2027 fund"
+      },
+      {
+        "amfiCodes": [
           "153859",
           "154641"
         ],
@@ -57625,17 +57701,24 @@
           "152022"
         ],
         "fieldCoverage": {
-          "152019": [],
-          "152020": [],
-          "152021": [],
-          "152022": []
+          "152019": [
+            "beta",
+            "stddev"
+          ],
+          "152020": [
+            "beta",
+            "stddev"
+          ],
+          "152021": [
+            "beta",
+            "stddev"
+          ],
+          "152022": [
+            "beta",
+            "stddev"
+          ]
         },
-        "missingCodes": [
-          "152019",
-          "152020",
-          "152021",
-          "152022"
-        ],
+        "missingCodes": [],
         "normalizedName": "lic mf dividend yield fund"
       },
       {
@@ -58127,17 +58210,24 @@
           "153249"
         ],
         "fieldCoverage": {
-          "153246": [],
-          "153247": [],
-          "153248": [],
-          "153249": []
+          "153246": [
+            "beta",
+            "stddev"
+          ],
+          "153247": [
+            "beta",
+            "stddev"
+          ],
+          "153248": [
+            "beta",
+            "stddev"
+          ],
+          "153249": [
+            "beta",
+            "stddev"
+          ]
         },
-        "missingCodes": [
-          "153246",
-          "153247",
-          "153248",
-          "153249"
-        ],
+        "missingCodes": [],
         "normalizedName": "lic mf multi asset allocation fund"
       },
       {
@@ -60302,29 +60392,37 @@
           "140769": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "140770": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "140771": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "140772": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ]
         },
@@ -60389,7 +60487,6 @@
             "beta",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "sharpe",
             "stddev",
             "ytm"
@@ -60400,7 +60497,6 @@
             "beta",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "sharpe",
             "stddev",
             "ytm"
@@ -60411,7 +60507,6 @@
             "beta",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "sharpe",
             "stddev",
             "ytm"
@@ -60422,7 +60517,6 @@
             "beta",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "sharpe",
             "stddev",
             "ytm"
@@ -60789,21 +60883,25 @@
           "153638": [
             "aum",
             "averageAum",
+            "directBER",
             "regularBER"
           ],
           "153639": [
             "aum",
             "averageAum",
+            "directBER",
             "regularBER"
           ],
           "153640": [
             "aum",
             "averageAum",
+            "directBER",
             "regularBER"
           ],
           "153641": [
             "aum",
             "averageAum",
+            "directBER",
             "regularBER"
           ]
         },
@@ -60995,6 +61093,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "111645": [
@@ -61002,6 +61101,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "111646": [
@@ -61009,6 +61109,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "111647": [
@@ -61016,6 +61117,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "118859": [
@@ -61023,6 +61125,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "118860": [
@@ -61030,6 +61133,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "118861": [
@@ -61037,6 +61141,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "118862": [
@@ -61044,6 +61149,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ]
         },
@@ -61063,6 +61169,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "153106": [
@@ -61070,6 +61177,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "153107": [
@@ -61077,6 +61185,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ],
           "153108": [
@@ -61084,6 +61193,7 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
+            "regularBER",
             "ytm"
           ]
         },
@@ -62120,6 +62230,7 @@
           "147736": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -62128,6 +62239,7 @@
           "147737": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -62136,6 +62248,7 @@
           "147738": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -62144,6 +62257,7 @@
           "147739": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -62152,6 +62266,7 @@
           "147740": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -62160,6 +62275,7 @@
           "147741": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -62168,6 +62284,7 @@
           "147742": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -62176,6 +62293,7 @@
           "147743": [
             "aum",
             "averageAum",
+            "directBER",
             "macaulayDuration",
             "modifiedDuration",
             "regularBER",
@@ -62233,7 +62351,6 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "ytm"
           ],
           "142641": [
@@ -62241,7 +62358,6 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "ytm"
           ],
           "142642": [
@@ -62249,7 +62365,6 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "ytm"
           ],
           "142643": [
@@ -62257,7 +62372,6 @@
             "averageAum",
             "macaulayDuration",
             "modifiedDuration",
-            "regularBER",
             "ytm"
           ]
         },
@@ -78804,13 +78918,16 @@
           "147372"
         ],
         "fieldCoverage": {
-          "147371": [],
-          "147372": []
+          "147371": [
+            "beta",
+            "stddev"
+          ],
+          "147372": [
+            "beta",
+            "stddev"
+          ]
         },
-        "missingCodes": [
-          "147371",
-          "147372"
-        ],
+        "missingCodes": [],
         "normalizedName": "quantum esg best in class strategy fund"
       },
       {
@@ -78927,13 +79044,16 @@
           "141072"
         ],
         "fieldCoverage": {
-          "117608": [],
-          "141072": []
+          "117608": [
+            "beta",
+            "stddev"
+          ],
+          "141072": [
+            "beta",
+            "stddev"
+          ]
         },
-        "missingCodes": [
-          "117608",
-          "141072"
-        ],
+        "missingCodes": [],
         "normalizedName": "quantum multi asset active fof"
       },
       {
@@ -78944,17 +79064,11 @@
         "fieldCoverage": {
           "152474": [
             "beta",
-            "macaulayDuration",
-            "modifiedDuration",
-            "stddev",
-            "ytm"
+            "stddev"
           ],
           "152475": [
             "beta",
-            "macaulayDuration",
-            "modifiedDuration",
-            "stddev",
-            "ytm"
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -83510,25 +83624,13 @@
       },
       {
         "amfiCodes": [
-          "152673",
           "152674",
-          "152675",
           "152676",
           "152677",
           "152678"
         ],
         "fieldCoverage": {
-          "152673": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
           "152674": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
-          "152675": [
             "aum",
             "averageAum",
             "equityTurnover"
@@ -83839,25 +83941,19 @@
         "amfiCodes": [
           "150568",
           "150569",
-          "150570",
           "150571",
-          "150572",
           "150573"
         ],
         "fieldCoverage": {
           "150568": [],
           "150569": [],
-          "150570": [],
           "150571": [],
-          "150572": [],
           "150573": []
         },
         "missingCodes": [
           "150568",
           "150569",
-          "150570",
           "150571",
-          "150572",
           "150573"
         ],
         "normalizedName": "sundaram flexicap fund"
@@ -83993,26 +84089,20 @@
         "amfiCodes": [
           "148504",
           "148505",
-          "148506",
           "148507",
-          "148508",
-          "148509"
+          "148508"
         ],
         "fieldCoverage": {
           "148504": [],
           "148505": [],
-          "148506": [],
           "148507": [],
-          "148508": [],
-          "148509": []
+          "148508": []
         },
         "missingCodes": [
           "148504",
           "148505",
-          "148506",
           "148507",
-          "148508",
-          "148509"
+          "148508"
         ],
         "normalizedName": "sundaram large cap fund formerly know as sundaram blue chip fund"
       },
@@ -84069,27 +84159,6 @@
           "149745"
         ],
         "normalizedName": "sundaram liquid fund formerly known as principal cash management fund"
-      },
-      {
-        "amfiCodes": [
-          "139709",
-          "139710",
-          "139711",
-          "139712"
-        ],
-        "fieldCoverage": {
-          "139709": [],
-          "139710": [],
-          "139711": [],
-          "139712": []
-        },
-        "missingCodes": [
-          "139709",
-          "139710",
-          "139711",
-          "139712"
-        ],
-        "normalizedName": "sundaram long term micro cap tax advantage fund series iii"
       },
       {
         "amfiCodes": [
@@ -84337,14 +84406,12 @@
           "145046",
           "145047",
           "145048",
-          "145049",
           "145050",
           "145051",
           "145052",
           "145053",
           "145054",
           "145055",
-          "145056",
           "145057"
         ],
         "fieldCoverage": {
@@ -84383,11 +84450,6 @@
             "averageAum",
             "equityTurnover"
           ],
-          "145049": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
           "145050": [
             "aum",
             "averageAum",
@@ -84418,11 +84480,6 @@
             "averageAum",
             "equityTurnover"
           ],
-          "145056": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
           "145057": [
             "aum",
             "averageAum",
@@ -84435,24 +84492,12 @@
       {
         "amfiCodes": [
           "152311",
-          "152312",
-          "152313",
           "152314",
           "152315",
           "152316"
         ],
         "fieldCoverage": {
           "152311": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
-          "152312": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
-          "152313": [
             "aum",
             "averageAum",
             "equityTurnover"
@@ -84499,25 +84544,13 @@
       },
       {
         "amfiCodes": [
-          "153666",
           "153667",
-          "153668",
           "153669",
           "153670",
           "153671"
         ],
         "fieldCoverage": {
-          "153666": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
           "153667": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
-          "153668": [
             "aum",
             "averageAum",
             "equityTurnover"
@@ -84568,11 +84601,9 @@
           "146954",
           "146955",
           "146956",
-          "146957",
           "146958",
           "146959",
           "146960",
-          "146961",
           "146962",
           "146963",
           "146964"
@@ -84598,11 +84629,6 @@
             "averageAum",
             "equityTurnover"
           ],
-          "146957": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
           "146958": [
             "aum",
             "averageAum",
@@ -84614,11 +84640,6 @@
             "equityTurnover"
           ],
           "146960": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
-          "146961": [
             "aum",
             "averageAum",
             "equityTurnover"
@@ -84644,30 +84665,18 @@
       },
       {
         "amfiCodes": [
-          "144834",
           "144835",
           "144836",
-          "144837",
           "144838",
           "144839"
         ],
         "fieldCoverage": {
-          "144834": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
           "144835": [
             "aum",
             "averageAum",
             "equityTurnover"
           ],
           "144836": [
-            "aum",
-            "averageAum",
-            "equityTurnover"
-          ],
-          "144837": [
             "aum",
             "averageAum",
             "equityTurnover"
@@ -98631,6 +98640,27 @@
       },
       {
         "amfiCodes": [
+          "154969",
+          "154970",
+          "154971",
+          "154972"
+        ],
+        "fieldCoverage": {
+          "154969": [],
+          "154970": [],
+          "154971": [],
+          "154972": []
+        },
+        "missingCodes": [
+          "154969",
+          "154970",
+          "154971",
+          "154972"
+        ],
+        "normalizedName": "quant diversified equity all cap active fof"
+      },
+      {
+        "amfiCodes": [
           "151712",
           "151713",
           "151714",
@@ -99393,7 +99423,7 @@
   "amcUniverse": [
     {
       "amfiCodes": 45,
-      "candidateCodes": 45,
+      "candidateCodes": 0,
       "catalogCodes": 45,
       "codesWithMetrics": 45,
       "currentCodes": 45,
@@ -99404,7 +99434,7 @@
     },
     {
       "amfiCodes": 8,
-      "candidateCodes": 8,
+      "candidateCodes": 0,
       "catalogCodes": 8,
       "codesWithMetrics": 8,
       "currentCodes": 8,
@@ -99415,7 +99445,7 @@
     },
     {
       "amfiCodes": 19,
-      "candidateCodes": 19,
+      "candidateCodes": 0,
       "catalogCodes": 19,
       "codesWithMetrics": 19,
       "currentCodes": 19,
@@ -99425,13 +99455,13 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 429,
-      "candidateCodes": 366,
+      "amfiCodes": 434,
+      "candidateCodes": 0,
       "catalogCodes": 366,
       "codesWithMetrics": 366,
       "currentCodes": 366,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 63,
+      "missingCodes": 68,
       "name": "Aditya Birla Sun Life Mutual Fund",
       "staleCodes": 0
     },
@@ -99459,7 +99489,7 @@
     },
     {
       "amfiCodes": 399,
-      "candidateCodes": 394,
+      "candidateCodes": 0,
       "catalogCodes": 394,
       "codesWithMetrics": 394,
       "currentCodes": 394,
@@ -99469,24 +99499,24 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 108,
+      "amfiCodes": 112,
       "candidateCodes": 0,
       "catalogCodes": 108,
       "codesWithMetrics": 107,
       "currentCodes": 107,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 0,
+      "missingCodes": 4,
       "name": "Bajaj Finserv Mutual Fund",
       "staleCodes": 1
     },
     {
-      "amfiCodes": 435,
+      "amfiCodes": 437,
       "candidateCodes": 412,
       "catalogCodes": 412,
       "codesWithMetrics": 412,
       "currentCodes": 412,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 23,
+      "missingCodes": 25,
       "name": "Bandhan Mutual Fund",
       "staleCodes": 0
     },
@@ -99495,20 +99525,20 @@
       "candidateCodes": 136,
       "catalogCodes": 136,
       "codesWithMetrics": 136,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
+      "currentCodes": 136,
+      "latestReportingDate": "2026-11-30",
       "missingCodes": 8,
       "name": "Bank of India Mutual Fund",
-      "staleCodes": 136
+      "staleCodes": 0
     },
     {
-      "amfiCodes": 255,
+      "amfiCodes": 259,
       "candidateCodes": 192,
       "catalogCodes": 192,
       "codesWithMetrics": 192,
       "currentCodes": 192,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 63,
+      "missingCodes": 67,
       "name": "Baroda BNP Paribas Mutual Fund",
       "staleCodes": 0
     },
@@ -99525,7 +99555,7 @@
     },
     {
       "amfiCodes": 12,
-      "candidateCodes": 12,
+      "candidateCodes": 0,
       "catalogCodes": 12,
       "codesWithMetrics": 12,
       "currentCodes": 12,
@@ -99536,7 +99566,7 @@
     },
     {
       "amfiCodes": 9,
-      "candidateCodes": 4,
+      "candidateCodes": 0,
       "catalogCodes": 4,
       "codesWithMetrics": 4,
       "currentCodes": 4,
@@ -99547,7 +99577,7 @@
     },
     {
       "amfiCodes": 12,
-      "candidateCodes": 10,
+      "candidateCodes": 0,
       "catalogCodes": 10,
       "codesWithMetrics": 10,
       "currentCodes": 0,
@@ -99558,7 +99588,7 @@
     },
     {
       "amfiCodes": 367,
-      "candidateCodes": 345,
+      "candidateCodes": 219,
       "catalogCodes": 345,
       "codesWithMetrics": 345,
       "currentCodes": 219,
@@ -99569,7 +99599,7 @@
     },
     {
       "amfiCodes": 313,
-      "candidateCodes": 213,
+      "candidateCodes": 0,
       "catalogCodes": 213,
       "codesWithMetrics": 212,
       "currentCodes": 213,
@@ -99583,15 +99613,15 @@
       "candidateCodes": 195,
       "catalogCodes": 195,
       "codesWithMetrics": 195,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
+      "currentCodes": 195,
+      "latestReportingDate": "2026-11-30",
       "missingCodes": 114,
       "name": "Franklin Templeton Mutual Fund",
-      "staleCodes": 195
+      "staleCodes": 0
     },
     {
       "amfiCodes": 217,
-      "candidateCodes": 217,
+      "candidateCodes": 0,
       "catalogCodes": 217,
       "codesWithMetrics": 217,
       "currentCodes": 217,
@@ -99602,7 +99632,7 @@
     },
     {
       "amfiCodes": 583,
-      "candidateCodes": 245,
+      "candidateCodes": 0,
       "catalogCodes": 334,
       "codesWithMetrics": 334,
       "currentCodes": 0,
@@ -99613,18 +99643,18 @@
     },
     {
       "amfiCodes": 282,
-      "candidateCodes": 216,
+      "candidateCodes": 220,
       "catalogCodes": 220,
       "codesWithMetrics": 220,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
+      "currentCodes": 220,
+      "latestReportingDate": "2026-11-30",
       "missingCodes": 62,
       "name": "HSBC Mutual Fund",
-      "staleCodes": 220
+      "staleCodes": 0
     },
     {
       "amfiCodes": 34,
-      "candidateCodes": 4,
+      "candidateCodes": 0,
       "catalogCodes": 4,
       "codesWithMetrics": 4,
       "currentCodes": 4,
@@ -99635,7 +99665,7 @@
     },
     {
       "amfiCodes": 2507,
-      "candidateCodes": 153,
+      "candidateCodes": 0,
       "catalogCodes": 153,
       "codesWithMetrics": 153,
       "currentCodes": 0,
@@ -99660,15 +99690,15 @@
       "candidateCodes": 114,
       "catalogCodes": 114,
       "codesWithMetrics": 114,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
+      "currentCodes": 114,
+      "latestReportingDate": "2026-11-30",
       "missingCodes": 0,
       "name": "ITI Mutual Fund",
-      "staleCodes": 114
+      "staleCodes": 0
     },
     {
       "amfiCodes": 268,
-      "candidateCodes": 249,
+      "candidateCodes": 0,
       "catalogCodes": 249,
       "codesWithMetrics": 249,
       "currentCodes": 0,
@@ -99679,7 +99709,7 @@
     },
     {
       "amfiCodes": 178,
-      "candidateCodes": 155,
+      "candidateCodes": 0,
       "catalogCodes": 155,
       "codesWithMetrics": 155,
       "currentCodes": 155,
@@ -99689,19 +99719,19 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 35,
-      "candidateCodes": 23,
+      "amfiCodes": 39,
+      "candidateCodes": 0,
       "catalogCodes": 23,
       "codesWithMetrics": 23,
       "currentCodes": 0,
       "latestReportingDate": "2026-10-31",
-      "missingCodes": 12,
+      "missingCodes": 16,
       "name": "Jio BlackRock Mutual Fund",
       "staleCodes": 23
     },
     {
       "amfiCodes": 960,
-      "candidateCodes": 391,
+      "candidateCodes": 0,
       "catalogCodes": 391,
       "codesWithMetrics": 391,
       "currentCodes": 391,
@@ -99712,18 +99742,18 @@
     },
     {
       "amfiCodes": 220,
-      "candidateCodes": 153,
-      "catalogCodes": 153,
-      "codesWithMetrics": 149,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
-      "missingCodes": 67,
+      "candidateCodes": 157,
+      "catalogCodes": 157,
+      "codesWithMetrics": 157,
+      "currentCodes": 157,
+      "latestReportingDate": "2026-11-30",
+      "missingCodes": 63,
       "name": "LIC Mutual Fund",
-      "staleCodes": 153
+      "staleCodes": 0
     },
     {
       "amfiCodes": 2,
-      "candidateCodes": 2,
+      "candidateCodes": 0,
       "catalogCodes": 2,
       "codesWithMetrics": 2,
       "currentCodes": 2,
@@ -99737,26 +99767,26 @@
       "candidateCodes": 122,
       "catalogCodes": 122,
       "codesWithMetrics": 122,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
+      "currentCodes": 122,
+      "latestReportingDate": "2026-11-30",
       "missingCodes": 0,
       "name": "Mahindra Manulife Mutual Fund",
-      "staleCodes": 122
+      "staleCodes": 0
     },
     {
       "amfiCodes": 286,
       "candidateCodes": 247,
       "catalogCodes": 247,
       "codesWithMetrics": 247,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
+      "currentCodes": 247,
+      "latestReportingDate": "2026-11-30",
       "missingCodes": 39,
       "name": "Mirae Asset Mutual Fund",
-      "staleCodes": 247
+      "staleCodes": 0
     },
     {
       "amfiCodes": 4,
-      "candidateCodes": 4,
+      "candidateCodes": 0,
       "catalogCodes": 4,
       "codesWithMetrics": 4,
       "currentCodes": 0,
@@ -99767,7 +99797,7 @@
     },
     {
       "amfiCodes": 231,
-      "candidateCodes": 122,
+      "candidateCodes": 0,
       "catalogCodes": 122,
       "codesWithMetrics": 122,
       "currentCodes": 0,
@@ -99781,11 +99811,11 @@
       "candidateCodes": 25,
       "catalogCodes": 25,
       "codesWithMetrics": 25,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
+      "currentCodes": 25,
+      "latestReportingDate": "2026-11-30",
       "missingCodes": 0,
       "name": "NJ Mutual Fund",
-      "staleCodes": 25
+      "staleCodes": 0
     },
     {
       "amfiCodes": 78,
@@ -99800,7 +99830,7 @@
     },
     {
       "amfiCodes": 1872,
-      "candidateCodes": 497,
+      "candidateCodes": 0,
       "catalogCodes": 570,
       "codesWithMetrics": 570,
       "currentCodes": 497,
@@ -99811,7 +99841,7 @@
     },
     {
       "amfiCodes": 12,
-      "candidateCodes": 8,
+      "candidateCodes": 0,
       "catalogCodes": 8,
       "codesWithMetrics": 8,
       "currentCodes": 8,
@@ -99822,7 +99852,7 @@
     },
     {
       "amfiCodes": 199,
-      "candidateCodes": 191,
+      "candidateCodes": 0,
       "catalogCodes": 191,
       "codesWithMetrics": 191,
       "currentCodes": 0,
@@ -99833,7 +99863,7 @@
     },
     {
       "amfiCodes": 28,
-      "candidateCodes": 6,
+      "candidateCodes": 0,
       "catalogCodes": 6,
       "codesWithMetrics": 6,
       "currentCodes": 6,
@@ -99844,18 +99874,18 @@
     },
     {
       "amfiCodes": 44,
-      "candidateCodes": 34,
-      "catalogCodes": 34,
-      "codesWithMetrics": 32,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
-      "missingCodes": 10,
+      "candidateCodes": 20,
+      "catalogCodes": 36,
+      "codesWithMetrics": 36,
+      "currentCodes": 20,
+      "latestReportingDate": "2026-11-30",
+      "missingCodes": 8,
       "name": "Quantum Mutual Fund",
-      "staleCodes": 34
+      "staleCodes": 16
     },
     {
       "amfiCodes": 498,
-      "candidateCodes": 276,
+      "candidateCodes": 0,
       "catalogCodes": 276,
       "codesWithMetrics": 276,
       "currentCodes": 0,
@@ -99877,7 +99907,7 @@
     },
     {
       "amfiCodes": 39,
-      "candidateCodes": 35,
+      "candidateCodes": 0,
       "catalogCodes": 35,
       "codesWithMetrics": 35,
       "currentCodes": 35,
@@ -99887,13 +99917,13 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 277,
-      "candidateCodes": 116,
-      "catalogCodes": 132,
-      "codesWithMetrics": 132,
-      "currentCodes": 101,
+      "amfiCodes": 257,
+      "candidateCodes": 104,
+      "catalogCodes": 120,
+      "codesWithMetrics": 120,
+      "currentCodes": 89,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 145,
+      "missingCodes": 137,
       "name": "Sundaram Mutual Fund",
       "staleCodes": 31
     },
@@ -99910,7 +99940,7 @@
     },
     {
       "amfiCodes": 36,
-      "candidateCodes": 34,
+      "candidateCodes": 0,
       "catalogCodes": 34,
       "codesWithMetrics": 34,
       "currentCodes": 34,
@@ -99921,7 +99951,7 @@
     },
     {
       "amfiCodes": 49,
-      "candidateCodes": 45,
+      "candidateCodes": 0,
       "catalogCodes": 45,
       "codesWithMetrics": 45,
       "currentCodes": 45,
@@ -99943,7 +99973,7 @@
     },
     {
       "amfiCodes": 1374,
-      "candidateCodes": 369,
+      "candidateCodes": 0,
       "catalogCodes": 369,
       "codesWithMetrics": 369,
       "currentCodes": 369,
@@ -99954,7 +99984,7 @@
     },
     {
       "amfiCodes": 6,
-      "candidateCodes": 6,
+      "candidateCodes": 0,
       "catalogCodes": 6,
       "codesWithMetrics": 6,
       "currentCodes": 6,
@@ -99987,7 +100017,7 @@
     },
     {
       "amfiCodes": 25,
-      "candidateCodes": 25,
+      "candidateCodes": 0,
       "catalogCodes": 25,
       "codesWithMetrics": 25,
       "currentCodes": 25,
@@ -99997,30 +100027,29 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 153,
-      "candidateCodes": 44,
+      "amfiCodes": 157,
+      "candidateCodes": 0,
       "catalogCodes": 44,
       "codesWithMetrics": 44,
       "currentCodes": 44,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 109,
+      "missingCodes": 113,
       "name": "quant Mutual Fund",
       "staleCodes": 0
     }
   ],
   "amfiCatalogStatus": "live",
-  "amfiCodes": 14537,
+  "amfiCodes": 14540,
   "browserSources": [
     "https://bandhanmutual.com/downloads/factsheets",
     "https://downloads.njmutualfund.com/downloads.php",
-    "https://www.axismf.com/downloads",
     "https://www.itiamc.com/downloads",
     "https://www.jmfinancialmf.com/downloads/Factsheet/Factsheet",
     "https://www.mahindramanulife.com/downloads#mandatory-disclosures",
     "https://www.taurusmutualfund.com/factsheet"
   ],
-  "candidateCodes": 6490,
-  "catalogCodes": 7329,
+  "candidateCodes": 2174,
+  "catalogCodes": 7335,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
     "ASK MUTUAL FUND": "https://www.askmutualfund.com/#/downloads",
@@ -100075,16 +100104,8 @@
   },
   "documents": [
     {
-      "adapter": "ppfas",
-      "candidateCodes": 6,
-      "distinctSchemes": 2,
-      "fieldCodeCounts": {
-        "aum": 6,
-        "inceptionDate": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-November-2026.pdf?09122026"
     },
     {
@@ -100103,7 +100124,7 @@
       "distinctSchemes": 75,
       "fieldCodeCounts": {
         "aum": 378,
-        "averageAum": 380,
+        "averageAum": 384,
         "beta": 154,
         "macaulayDuration": 157,
         "modifiedDuration": 157,
@@ -100113,23 +100134,11 @@
       "historical": false,
       "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://bandhanmutual.com/investor/v1/dashboard/download-doc?filepath=https%3A%2F%2Fstorage.googleapis.com%2Fnonprod-static-assets-121to59kaawfgfi7bol%2F2026%2F12%2F9b3c849c-bandhan-sebi-factsheet-nov-2026.pdf&fname=December+2026"
+      "url": "https://bandhanmutual.com/investor/v1/dashboard/download-doc?filepath=https%3A%2F%2Fstorage.googleapis.com%2Fnonprod-static-assets-121to59kaawfgfi7bol%2F2026%2F12%2Fa1cd9620-bandhan-sebi-factsheet-nov-2026.pdf&fname=December+2026"
     },
     {
-      "adapter": "capitalmind",
-      "candidateCodes": 12,
-      "distinctSchemes": 4,
-      "fieldCodeCounts": {
-        "aum": 12,
-        "averageAum": 12,
-        "beta": 2,
-        "sharpe": 2,
-        "stddev": 2,
-        "ytm": 10
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_November_2026_734a489339.pdf"
     },
     {
@@ -100143,29 +100152,13 @@
       "url": "https://capitalmindmf.com/uploads/Capitalmind_Mutual_Fund_Factsheet_July_2026_d430bc0063.pdf"
     },
     {
-      "adapter": "carnelian",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "directTER": 4,
-        "regularTER": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://carnelianmf.com/api/documents/file/Carnelian_MF_Factsheet_December_2026.pdf?prefix=documents%2F01a0c7ec-70f3-7059-a143-544f8e604e61"
     },
     {
-      "adapter": "choice",
-      "candidateCodes": 10,
-      "distinctSchemes": 4,
-      "fieldCodeCounts": {
-        "aum": 10,
-        "averageAum": 10
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://choicemf.com/api/document/81qhl3J9QS/Choice-Mutual-Fund-Factsheet-Oct-2026.pdf"
     },
     {
@@ -100179,63 +100172,23 @@
       "url": "https://choicemf.com/api/document/1ECAAUiDxa/Choice-Mutual-Fund-Factsheet-Full-Aug-2026.pdf"
     },
     {
-      "adapter": "uti",
-      "candidateCodes": 309,
-      "distinctSchemes": 43,
-      "fieldCodeCounts": {
-        "aum": 309,
-        "averageAum": 309,
-        "directTER": 309,
-        "regularTER": 309
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-11/uti_fund_watch_active_november_2026_revised.pdf?VersionId=K_98xA.i3Utqi1Deunut47wWyibSSigv"
     },
     {
-      "adapter": "uti",
-      "candidateCodes": 54,
-      "distinctSchemes": 30,
-      "fieldCodeCounts": {
-        "aum": 54,
-        "averageAum": 54,
-        "directTER": 46,
-        "regularTER": 46
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-11/uti_fund_watch_passive_november_2026_revised.pdf?VersionId=XoYhRj6OSz7ehCzYucyjzNdcCacYPS0."
     },
     {
-      "adapter": "uti",
-      "candidateCodes": 313,
-      "distinctSchemes": 44,
-      "fieldCodeCounts": {
-        "aum": 313,
-        "averageAum": 313,
-        "directTER": 303,
-        "regularTER": 303
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-12/uti_fund_watch_active_december_2026.pdf?VersionId=vJQNrNyJwzcwZfeYU4FOcpqCZxElgvGR"
     },
     {
-      "adapter": "uti",
-      "candidateCodes": 56,
-      "distinctSchemes": 31,
-      "fieldCodeCounts": {
-        "aum": 56,
-        "averageAum": 56,
-        "directTER": 48,
-        "regularTER": 48
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-12/uti_fund_watch_passive_december_2026_revised.pdf?VersionId=ah7FHxR6wu_71iLeQNj9suydi_9GPI7w"
     },
     {
@@ -100254,1239 +100207,23 @@
         "regularTER": 25
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
+      "url": "https://downloads.njmutualfund.com/viewfile.php?file=NJ-Mutual-Fund-Factsheet---November-2026-20261216070459.pdf"
+    },
+    {
+      "historical": true,
+      "status": "unchanged",
       "url": "https://downloads.njmutualfund.com/viewfile.php?file=NJ-Mutual-Fund-Factsheet---October-2026-20261127062500.pdf"
     },
     {
-      "adapter": "nj",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
-      "historical": true,
-      "reportingMonth": "2026-09-30",
-      "status": "no_matches",
-      "url": "https://downloads.njmutualfund.com/viewfile.php?file=NJ-AMC-Factsheet-September-2026-20261012050816.pdf"
-    },
-    {
-      "adapter": "hdfc",
-      "candidateCodes": 245,
-      "distinctSchemes": 53,
-      "fieldCodeCounts": {
-        "aum": 245,
-        "averageAum": 187,
-        "beta": 102,
-        "inceptionDate": 241,
-        "macaulayDuration": 90,
-        "modifiedDuration": 90,
-        "schemeType": 115,
-        "stddev": 102
-      },
       "historical": false,
-      "rejectedProfiles": [
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC Flexi Cap Fund..........................................................................",
-            "HDFC Multi Cap Fund.........................................................................",
-            "HDFC Large Cap Fund........................................................................"
-          ],
-          "page": 6,
-          "titles": [
-            "CONTENTS",
-            "PAGE NO.",
-            "WEALTH CREATION",
-            "HDFC Flexi Cap Fund..........................................................................",
-            "HDFC Multi Cap Fund.........................................................................",
-            "HDFC Large Cap Fund........................................................................"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Flexi Cap Fund"
-          ],
-          "page": 8,
-          "titles": [
-            "HDFC Flexi Cap Fund",
-            "An open ended dynamic equity scheme investing across large cap, mid cap & small cap stocks.",
-            "FLEXI CAP FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Multi Cap Fund"
-          ],
-          "page": 10,
-          "titles": [
-            "HDFC Multi Cap Fund",
-            "An open ended equity scheme investing across large cap, mid cap & small cap stocks",
-            "MULTI CAP FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: BSE SENSEX Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Large Cap Fund"
-          ],
-          "page": 12,
-          "titles": [
-            "HDFC Large Cap Fund",
-            "An open ended equity scheme predominantly investing in large cap stocks",
-            "LARGE CAP FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Mid Cap Fund"
-          ],
-          "page": 14,
-          "titles": [
-            "HDFC Mid Cap Fund",
-            "An open ended equity scheme predominantly investing in mid cap stocks",
-            "MID CAP FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Small Cap Fund"
-          ],
-          "page": 16,
-          "titles": [
-            "HDFC Small Cap Fund",
-            "An open ended equity scheme predominantly investing in small cap stocks",
-            "SMALL CAP FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: BSE SENSEX Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Large & Mid Cap Fund"
-          ],
-          "page": 18,
-          "titles": [
-            "HDFC Large & Mid Cap Fund",
-            "(Erstwhile HDFC Large and Mid Cap Fund scheme name changed w.e.f. August 26, 2026.) An open ended",
-            "equity scheme investing in both large cap and mid cap stocks",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Value Fund"
-          ],
-          "page": 20,
-          "titles": [
-            "HDFC Value Fund",
-            "An open ended equity scheme following a value investment strategy",
-            "VALUE FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Dividend Yield Fund"
-          ],
-          "page": 22,
-          "titles": [
-            "HDFC Dividend Yield Fund",
-            "An open ended equity scheme predominantly investing in dividend yielding stocks",
-            "DIVIDEND YIELD FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: BSE SENSEX Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Focused Fund"
-          ],
-          "page": 24,
-          "titles": [
-            "HDFC Focused Fund",
-            "An open ended equity scheme investing in maximum 30 stocks in large-cap, mid-cap and small-cap",
-            "category (i.e. Multi-Cap)",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Business Cycle Fund"
-          ],
-          "page": 26,
-          "titles": [
-            "HDFC Business Cycle Fund",
-            "An open ended equity scheme investing in business cycle theme",
-            "THEMATIC FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Transportation and Logistics Fund"
-          ],
-          "page": 28,
-          "titles": [
-            "HDFC Transportation and Logistics Fund",
-            "An open-ended equity scheme investing in Transportation and Logistics theme",
-            "THEMATIC FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Defence Fund"
-          ],
-          "page": 30,
-          "titles": [
-            "HDFC Defence Fund",
-            "An open-ended equity scheme investing in Defence theme",
-            "THEMATIC FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities added"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Banking & Financial Services Fund"
-          ],
-          "page": 32,
-          "titles": [
-            "HDFC Banking & Financial Services Fund",
-            "An open ended equity scheme investing in Banking and Financial Services Sector",
-            "SECTORAL FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Technology Fund"
-          ],
-          "page": 34,
-          "titles": [
-            "HDFC Technology Fund",
-            "An open-ended equity scheme investing in Technology theme",
-            "THEMATIC FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Pharma and Healthcare Fund"
-          ],
-          "page": 36,
-          "titles": [
-            "HDFC Pharma and Healthcare Fund",
-            "An open-ended equity scheme investing in Pharma and healthcare sector",
-            "SECTORAL FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Infrastructure Fund"
-          ],
-          "page": 40,
-          "titles": [
-            "HDFC Infrastructure Fund",
-            "An open-ended equity scheme investing in infrastructure theme",
-            "THEMATIC FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC MNC Fund"
-          ],
-          "page": 42,
-          "titles": [
-            "HDFC MNC Fund",
-            "An open ended equity scheme investing in multinational company (MNC) theme",
-            "THEMATIC FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Consumption Fund"
-          ],
-          "page": 44,
-          "titles": [
-            "HDFC Consumption Fund",
-            "(Erstwhile HDFC Non-Cyclical Consumer Fund scheme name changed w.e.f. March 11, 2026.) An open",
-            "ended equity scheme investing in consumption theme",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities added"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Manufacturing Fund"
-          ],
-          "page": 46,
-          "titles": [
-            "HDFC Manufacturing Fund",
-            "An open-ended equity scheme investing in manufacturing theme",
-            "THEMATIC FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities added"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Innovation Fund"
-          ],
-          "page": 48,
-          "titles": [
-            "HDFC Innovation Fund",
-            "An open-ended equity-oriented scheme investing in innovation theme",
-            "THEMATIC FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities added"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Balanced Advantage Fund"
-          ],
-          "page": 50,
-          "titles": [
-            "HDFC Balanced Advantage Fund",
-            "An open ended dynamic asset allocation fund investing in debt and equity instruments only.",
-            "BALANCED ADVANTAGE",
-            "FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Aggressive Hybrid Fund"
-          ],
-          "page": 52,
-          "titles": [
-            "HDFC Aggressive Hybrid Fund",
-            "(Erstwhile HDFC Hybrid Equity Fund scheme name changed w.e.f. August 26, 2026.) An open ended hybrid",
-            "scheme investing predominantly in equity and equity related instruments",
-            "NET EQUITY EXPOSURE",
-            "74.13%",
-            "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC Multi Asset Allocation Fund"
-          ],
-          "page": 55,
-          "titles": [
-            "HDFC Multi Asset Allocation Fund",
-            "(Erstwhile HDFC Multi-Asset Allocation Fund scheme name changed w.e.f. August 26, 2026.) An open-ended scheme",
-            "investing in Equity and Equity related instruments, Debt & Money Market Instruments, Gold/SiIver/other permitted",
-            "Commodities ETFs and Exchange Traded Commodity Derivatives.",
-            "FUND",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC Conservative Hybrid Fund"
-          ],
-          "page": 60,
-          "titles": [
-            "HDFC Conservative Hybrid Fund",
-            "(Erstwhile HDFC Hybrid Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended hybrid",
-            "scheme investing predominantly in debt instruments",
-            "FUND",
-            "IDCW History",
-            "HDFC CONSERVATIVE HYBRID FUND (Past 5"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Multi-Asset Active FOF"
-          ],
-          "page": 62,
-          "titles": [
-            "HDFC Multi-Asset Active FOF",
-            "An open ended Fund of Funds scheme investing in equity oriented, debt oriented and gold ETFs schemes",
-            "Hybrid FOF",
-            "QUANTITATIVE MEASURES/RISK",
-            "MEASURES*",
-            "Risk Ratio"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: NIFTY 50 (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Diversified Equity All Cap Active FOF"
-          ],
-          "page": 64,
-          "titles": [
-            "HDFC Diversified Equity All Cap Active FOF",
-            "An open-ended Fund of Fund Scheme investing in units of domestic equity-oriented schemes based on",
-            "CATEGORY OF FOF",
-            "varied market caps.",
-            "Equity Oriented FOF",
-            "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC Gold ETF Fund of Fund"
-          ],
-          "page": 66,
-          "titles": [
-            "HDFC Gold ETF Fund of Fund",
-            "An open ended Fund of Fund scheme investing in HDFC Gold ETF",
-            "FUND OF FUND",
-            "(DOMESTIC)",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC Silver ETF Fund of Fund"
-          ],
-          "page": 68,
-          "titles": [
-            "HDFC Silver ETF Fund of Fund",
-            "An open ended Fund of Fund scheme investing in HDFC Silver ETF",
-            "FUND OF FUND",
-            "(DOMESTIC)",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC ELSS - Tax Saver Fund"
-          ],
-          "page": 70,
-          "titles": [
-            "HDFC ELSS - Tax Saver Fund",
-            "(Erstwhile HDFC ELSS Tax Saver scheme name changed w.e.f. August 26, 2026.) An open ended scheme with",
-            "attributes in accordance with Equity Linked Saving Scheme, 2005 notified by Ministry of Finance",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Children's Fund"
-          ],
-          "page": 72,
-          "titles": [
-            "HDFC Children's Fund",
-            "An open ended fund for investment for children having a lock-in for atleast 5 years or till the child attains",
-            "age of majority (whichever is earlier) \u03a9",
-            "QUANTITATIVE MEASURES/RISK",
-            "MEASURES*",
-            "Risk Ratio"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Retirement Fund - Equity Plan"
-          ],
-          "page": 74,
-          "titles": [
-            "HDFC Retirement Fund - Equity Plan",
-            "(Erstwhile HDFC Retirement Savings Fund - Equity Plan scheme name changed w.e.f. August 26, 2026.)A notified Tax",
-            "Savings Cum Pension Scheme An open ended retirement solution oriented scheme having a lock-in of 5 years or till",
-            "retirement age (whichever is earlier)",
-            "LOCK-IN PERIOD",
-            "Existing investments by investors including"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: Nifty 50 Index (TRI)",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Retirement Fund - Hybrid Equity Plan"
-          ],
-          "page": 76,
-          "titles": [
-            "HDFC Retirement Fund - Hybrid Equity Plan",
-            "(Erstwhile HDFC Retirement Savings Fund - Hybrid- Equity Plan scheme name changed w.e.f. August 26, 2026.)A notified",
-            "Tax Savings Cum Pension Scheme An open ended retirement solution oriented scheme having a lock-in of 5 years or till",
-            "retirement age (whichever is earlier)",
-            "LOCK-IN PERIOD",
-            "Existing investments by investors including"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Retirement Fund - Hybrid Debt Plan"
-          ],
-          "page": 78,
-          "titles": [
-            "HDFC Retirement Fund - Hybrid Debt Plan",
-            "(Erstwhile HDFC Retirement Savings Fund - Hybrid-Debt Plan scheme name changed w.e.f. August 26, 2026.) A notified",
-            "Tax Savings Cum Pension Scheme [An open ended retirement solution oriented scheme having a lock-in of 5 years or till",
-            "retirement age (whichever is earlier)]",
-            "QUANTITATIVE MEASURES/RISK",
-            "LOCK-IN PERIOD"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Overnight Fund"
-          ],
-          "page": 80,
-          "titles": [
-            "HDFC Overnight Fund",
-            "An open ended debt scheme investing in overnight securities. A Relatively Low Interest Rate Risk and",
-            "Relatively Low Credit Risk",
-            "QUANTITATIVE MEASURES/RISK",
-            "MEASURES*",
-            "Risk Ratio"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC Liquid Fund"
-          ],
-          "page": 82,
-          "titles": [
-            "HDFC Liquid Fund",
-            "An open ended liquid scheme. A Relatively Low Interest Rate Risk and Moderate Credit Risk.",
-            "LIQUID FUND",
-            "LOAD STRUCTURE",
-            "EXIT LOAD$$",
-            "\u2022 On investments made on or before October 19,"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Liquid Fund"
-          ],
-          "page": 83,
-          "titles": [
-            "HDFC Liquid Fund",
-            "An open ended liquid scheme. A Relatively Low Interest Rate Risk and Moderate Credit Risk.",
-            "LIQUID FUND",
-            "Important Weblinks: For important weblink please refer page no 117.",
-            "Additional Disclosure by AMC",
-            "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index",
-            "IDCW History"
-          ],
-          "exactMatches": [
-            "HDFC Ultra Short Term Fund"
-          ],
-          "page": 85,
-          "titles": [
-            "HDFC Ultra Short Term Fund",
-            "An open ended ultra-short term debt scheme investing in instruments such that the Macaulay Duration of the",
-            "portfolio is between 3 months to 6 months. A Moderate Interest Rate Risk and Moderate Credit Risk.",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Ultra Short to Short Term Fund"
-          ],
-          "page": 87,
-          "titles": [
-            "HDFC Ultra Short to Short Term Fund",
-            "(Erstwhile HDFC Low Duration Fund scheme name changed w.e.f. August 26, 2026.) An open ended debt scheme",
-            "investing in instruments such that the Macaulay Duration of the portfolio is between 6 months to 12 months. A",
-            "Relatively High Interest Rate Risk and Moderate Credit Risk.",
-            "TERM FUND",
-            "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Money Market Fund"
-          ],
-          "page": 89,
-          "titles": [
-            "HDFC Money Market Fund",
-            "An open ended debt scheme investing in money market instruments. A Relatively Low Interest Rate Risk",
-            "and Moderate Credit Risk",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Short Term Fund"
-          ],
-          "page": 91,
-          "titles": [
-            "HDFC Short Term Fund",
-            "(Erstwhile HDFC Short Term Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended short term debt",
-            "scheme investing in instruments such that the Macaulay Duration of the portfolio is between 1 year to 3 years. A",
-            "Relatively High Interest Rate Risk and Moderate Credit Risk.",
-            "SHORT TERM FUND",
-            "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Medium Term Fund"
-          ],
-          "page": 93,
-          "titles": [
-            "HDFC Medium Term Fund",
-            "(Erstwhile HDFC Medium Term Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended medium term",
-            "debt scheme investing in instruments such that the Macaulay Duration of the portfolio is between 3 to 4 years. A",
-            "Relatively High Interest Rate Risk and Relatively High Credit Risk.",
-            "MEDIUM TERM FUND",
-            "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Medium to Long Term Fund"
-          ],
-          "page": 95,
-          "titles": [
-            "HDFC Medium to Long Term Fund",
-            "(Erstwhile HDFC Income Fund scheme name changed w.e.f. August 26, 2026.) An open ended medium term debt scheme",
-            "investing in instruments such that the Macaulay Duration of the Portfolio is between 4 years to 7 years. A Relatively High",
-            "Interest Rate Risk and Moderate Credit Risk.",
-            "MEDIUM TO LONG TERM",
-            "FUND"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Long Term Fund"
-          ],
-          "page": 97,
-          "titles": [
-            "HDFC Long Term Fund",
-            "(Erstwhile HDFC Long Duration Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended debt scheme",
-            "investing in instruments such that the Macaulay duration of the portfolio is greater than 7 years. A Relatively High",
-            "Interest Rate Risk and Relatively Low Credit Risk",
-            "LONG TERM FUND",
-            "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 1 Year T-Bill Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Arbitrage Fund"
-          ],
-          "page": 99,
-          "titles": [
-            "HDFC Arbitrage Fund",
-            "An open ended scheme investing in arbitrage opportunities. No investment in InvITs is permitted.",
-            "ARBITRAGE FUND",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities added"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Floating Interest Rates Fund"
-          ],
-          "page": 101,
-          "titles": [
-            "HDFC Floating Interest Rates Fund",
-            "(Erstwhile HDFC Floating Rate Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended debt scheme",
-            "predominantly investing in floating rate instruments (including fixed rate instruments converted to floating rate",
-            "exposures using swaps / derivatives) A Relatively High Interest Rate Risk and Moderate Credit Risk",
-            "RATES FUND",
-            "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Corporate Bond Fund"
-          ],
-          "page": 103,
-          "titles": [
-            "HDFC Corporate Bond Fund",
-            "An open ended debt scheme predominantly investing in AA+ and above rated corporate bonds. A",
-            "Relatively High Interest Rate Risk and Moderate Credit Risk",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Banking and PSU Debt Fund"
-          ],
-          "page": 105,
-          "titles": [
-            "HDFC Banking and PSU Debt Fund",
-            "[An open ended debt scheme predominantly investing in debt instruments of banks, public sector undertakings, public",
-            "financial institutions and municipal bonds. A Relatively High Interest Rate Risk and Moderate Credit Risk]",
-            "BANKING AND PSU DEBT",
-            "FUND",
-            "Major Changes w.r.t previous month"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Credit Risk Fund"
-          ],
-          "page": 108,
-          "titles": [
-            "HDFC Credit Risk Fund",
-            "(Erstwhile HDFC Credit Risk Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended debt scheme",
-            "predominantly investing in AA and below rated corporate bonds (excluding AA+ rated corporate bonds) A Relatively",
-            "High Interest Rate Risk and Relatively High Credit Risk",
-            "CREDIT RISK FUND",
-            "Important Weblinks: For important weblink please refer page no 117."
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Dynamic Term Fund"
-          ],
-          "page": 110,
-          "titles": [
-            "HDFC Dynamic Term Fund",
-            "(Erstwhile HDFC Dynamic Debt Fund scheme name changed w.e.f. August 26, 2026.) An open ended dynamic",
-            "debt scheme investing across duration. A Relatively High Interest Rate Risk and Moderate Credit Risk",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Gilt Fund"
-          ],
-          "page": 112,
-          "titles": [
-            "HDFC Gilt Fund",
-            "An open ended debt scheme investing in government securities across maturity. A Relatively High",
-            "Interest Rate Risk and Relatively Low Credit Risk.",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "SIP PERFORMANCE ^ - Regular Plan - Growth Option"
-          ],
-          "exactMatches": [
-            "HDFC Income Plus Arbitrage Active FOF"
-          ],
-          "page": 114,
-          "titles": [
-            "HDFC Income Plus Arbitrage Active FOF",
-            "An open ended Fund of Fund scheme investing in Arbitrage and Debt Mutual Fund Schemes",
-            "CATEGORY OF FOF",
-            "Hybrid FOF (Domestic)",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any"
-          ]
-        },
-        {
-          "benchmarkEvidence": [
-            "##Additional Benchmark Name: CRISIL 10 Year Gilt Index",
-            "PLANS & OPTIONS : Regular Plan, Direct Plan. Under Each Plan: Growth & IDCW Option. The IDCW Option offers following Sub-Options: Payout of IDCW Option; and"
-          ],
-          "exactMatches": [
-            "HDFC Income Plus Arbitrage Omni FOF"
-          ],
-          "page": 116,
-          "titles": [
-            "HDFC Income Plus Arbitrage Omni FOF",
-            "An open-ended Fund of Fund Scheme investing in units of domestic Arbitrage Schemes and active/",
-            "passive Debt-oriented Schemes.",
-            "Major Changes w.r.t previous month",
-            "1. (Top 10 changes in Holding) in portfolio of the scheme, if any",
-            "Name of securities"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 118,
-          "titles": [
-            "Performance details of Schemes managed by respective Fund Managers",
-            "Sr.",
-            "No.",
-            "HDFC Mid Cap Fund (Co-managed scheme)",
-            "HDFC Small Cap Fund (Co-managed scheme)",
-            "Mr. Chirag"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 119,
-          "titles": [
-            "Performance details of Schemes managed by respective Fund Managers",
-            "Sr.",
-            "No.",
-            "HDFC NIFTY 100 Index Fund (Co-managed scheme)",
-            "18.",
-            "HDFC NIFTY Midcap 150 Index Fund (Co-managed scheme)"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC GOLD ETF"
-          ],
-          "page": 120,
-          "titles": [
-            "BHAGYESH KAGALKAR",
-            "HDFC GOLD ETF",
-            "2026",
-            "Date",
-            "Returns",
-            "(%)"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC NIFTY 100 ETF"
-          ],
-          "page": 121,
-          "titles": [
-            "HDFC NIFTY 100 ETF",
-            "2026",
-            "Date",
-            "Returns",
-            "(%)",
-            "(%)##"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC NIFTY G-SEC APR 2029 INDEX FUND"
-          ],
-          "page": 122,
-          "titles": [
-            "CO-MANAGED BY",
-            "ANUPAM JOSHI & SANKALP BAID",
-            "HDFC NIFTY G-SEC APR 2029 INDEX FUND",
-            "2026",
-            "Date",
-            "Returns"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC NIFTY 100 EQUAL WEIGHT INDEX FUND"
-          ],
-          "page": 123,
-          "titles": [
-            "HDFC NIFTY 100 EQUAL WEIGHT INDEX FUND",
-            "2026",
-            "Date",
-            "Returns",
-            "(%)",
-            "(%)##"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 124,
-          "titles": [
-            "ANUPAM JOSHI",
-            "ANUPAM JOSHI & PRAVEEN JAIN",
-            "HDFC FMP 1861D MARCH 2022 (46)",
-            "2026",
-            "Date",
-            "Returns"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [
-            "HDFC NIFTY G-SEC SEP 2032 INDEX FUND"
-          ],
-          "page": 125,
-          "titles": [
-            "HDFC NIFTY G-SEC SEP 2032 INDEX FUND",
-            "2026",
-            "Date",
-            "Returns",
-            "(%)",
-            "(%)##"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 126,
-          "titles": [
-            "HDFC NIFTY500 MULTICAP 50:25:25 INDEX",
-            "FUND",
-            "Date",
-            "Returns",
-            "SchemeBenchmark Additional",
-            "(%)"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 127,
-          "titles": [
-            "BENCHMARK AND SCHEME RISKOMETERS",
-            "Fund Name & Benchmark",
-            "(This product is suitable for",
-            "investors who are seeking ~)",
-            "HDFC BSE Sensex Index",
-            "Fund"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 128,
-          "titles": [
-            "BENCHMARK AND SCHEME RISKOMETERS",
-            "Fund Name & Benchmark",
-            "(This product is suitable for",
-            "investors who are seeking ~)",
-            "HDFC NIFTY Realty Index",
-            "Fund"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 129,
-          "titles": [
-            "BENCHMARK AND SCHEME RISKOMETERS",
-            "Fund Name & Benchmark",
-            "(This product is suitable for",
-            "investors who are seeking ~)",
-            "HDFC Nifty India Digital",
-            "Index Fund"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 130,
-          "titles": [
-            "BENCHMARK AND SCHEME RISKOMETERS",
-            "Fund Name & Benchmark",
-            "(This product is suitable for",
-            "investors who are seeking ~)",
-            "HDFC NIFTY Private Bank",
-            "ETF"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 131,
-          "titles": [
-            "BENCHMARK AND SCHEME RISKOMETERS",
-            "Fund Name & Benchmark",
-            "(This product is suitable for",
-            "investors who are seeking ~)",
-            "HDFC NIFTY Growth",
-            "Sectors 15 ETF"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 132,
-          "titles": [
-            "BENCHMARK AND SCHEME RISKOMETERS",
-            "Fund Name & Benchmark",
-            "(This product is suitable for",
-            "investors who are seeking ~)",
-            "HDFC Nifty100 Quality 30",
-            "Index Fund"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 133,
-          "titles": [
-            "BENCHMARK AND SCHEME RISKOMETERS",
-            "Fund Name &",
-            "Benchmark",
-            "for investors who are",
-            "seeking ~)",
-            "HDFC Nifty G-"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 134,
-          "titles": [
-            "BENCHMARK AND SCHEME RISKOMETERS",
-            "Fund Name &",
-            "Benchmark",
-            "for investors who are",
-            "seeking ~)",
-            "HDFC CRISIL-"
-          ]
-        },
-        {
-          "benchmarkEvidence": [],
-          "exactMatches": [],
-          "page": 135,
-          "titles": [
-            "BENCHMARK AND SCHEME RISKOMETERS",
-            "Fund Name &",
-            "Benchmark",
-            "for investors who are",
-            "seeking ~)",
-            "HDFC CRISIL-"
-          ]
-        }
-      ],
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
     },
     {
-      "adapter": "invesco india",
-      "candidateCodes": 249,
-      "distinctSchemes": 50,
-      "fieldCodeCounts": {
-        "aum": 243,
-        "averageAum": 239,
-        "directBER": 26,
-        "macaulayDuration": 65,
-        "regularBER": 227,
-        "stddev": 89,
-        "ytm": 135
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.invescomutualfund.com/docs/default-source/factsheet/invesco-mf-factsheet-october-2026.pdf"
     },
     {
@@ -101498,23 +100235,13 @@
         "averageAum": 114
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
-      "url": "https://itiamc.com/admin/pdf/1796114271-ITI_Factsheet_-_Oct_2026.pdf"
-    },
-    {
-      "adapter": "generic",
-      "candidateCodes": 497,
-      "distinctSchemes": 73,
-      "fieldCodeCounts": {
-        "beta": 211,
-        "macaulayDuration": 290,
-        "modifiedDuration": 282,
-        "stddev": 211
-      },
-      "historical": false,
       "reportingMonth": "2026-11-30",
       "status": "extracted",
+      "url": "https://itiamc.com/admin/pdf/1797419941-ITI_Factsheet_-_Nov_2026.pdf"
+    },
+    {
+      "historical": false,
+      "status": "unchanged",
       "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-November-2026.pdf"
     },
     {
@@ -101528,16 +100255,8 @@
       "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-AUGUST-2026.pdf"
     },
     {
-      "adapter": "monarch",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.monarchamc.in/uploads/Monarch_Overnight_Fund_Factsheet_Oct_2026_0368ae7b6e.pdf"
     },
     {
@@ -101551,158 +100270,65 @@
       "url": "https://www.monarchamc.in/uploads/Monarch_Overnight_Fund_Factsheet_Sep2026_ea011eb12e.pdf"
     },
     {
-      "adapter": "aditya birla sun life",
-      "candidateCodes": 366,
-      "distinctSchemes": 97,
-      "fieldCodeCounts": {
-        "aum": 362,
-        "averageAum": 366,
-        "beta": 128,
-        "macaulayDuration": 166,
-        "modifiedDuration": 166,
-        "stddev": 120,
-        "ytm": 166
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
     },
     {
-      "adapter": "generic",
-      "candidateCodes": 44,
-      "distinctSchemes": 8,
-      "fieldCodeCounts": {
-        "macaulayDuration": 44,
-        "modifiedDuration": 44,
-        "ytm": 44
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://quantmutual.com/Admin/Factsheet/quant_Factsheet_-_November_2026.pdf"
     },
     {
-      "adapter": "unifi",
-      "candidateCodes": 6,
-      "distinctSchemes": 3,
-      "fieldCodeCounts": {
-        "aum": 6,
-        "averageAum": 6,
-        "macaulayDuration": 2,
-        "modifiedDuration": 2,
-        "regularBER": 6,
-        "ytm": 2
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://unifimf.com/wp-content/uploads/fund-sheets/UnifiMF_Factsheet_November-2026.pdf"
     },
     {
-      "adapter": "kotak",
-      "candidateCodes": 391,
-      "distinctSchemes": 109,
-      "fieldCodeCounts": {
-        "aum": 391,
-        "averageAum": 387,
-        "beta": 24,
-        "equityTurnover": 20,
-        "modifiedDuration": 4,
-        "stddev": 69
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://vatseelabs-s3.kotakmf.com/FAD/Factsheet/Factsheet-for-November-2026/KotakMFFactsheetNovember2026.pdf"
     },
     {
-      "adapter": "360 one",
-      "candidateCodes": 45,
-      "distinctSchemes": 12,
-      "fieldCodeCounts": {
-        "aum": 45,
-        "averageAum": 45,
-        "beta": 20,
-        "macaulayDuration": 26,
-        "modifiedDuration": 26,
-        "stddev": 20
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://x-docket.360.one/360_ONE_MF_November_2026_e620069c69.pdf"
     },
     {
-      "adapter": "abakkus",
-      "candidateCodes": 19,
-      "distinctSchemes": 4,
-      "fieldCodeCounts": {
-        "aum": 8,
-        "averageAum": 8,
-        "ytm": 19
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.abakkusmf.com/uploads/Abakkus_Mutual_Fund_Factsheet_November_2026_68f18f804a.pdf"
     },
     {
-      "adapter": "ask",
-      "candidateCodes": 8,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 8,
-        "averageAum": 8,
-        "macaulayDuration": 8,
-        "ytm": 8
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.askmutualfund.com/assests/pdf/ASK_Liquid_fund_factsheet_Nov26.pdf"
     },
     {
       "adapter": "hsbc",
-      "candidateCodes": 216,
-      "distinctSchemes": 41,
+      "candidateCodes": 220,
+      "distinctSchemes": 42,
       "fieldCodeCounts": {
-        "aum": 158,
-        "averageAum": 158,
-        "beta": 82,
-        "directBER": 160,
-        "equityTurnoverMultiple": 46,
-        "grossTurnoverMultiple": 58,
-        "inceptionDate": 143,
-        "macaulayDuration": 89,
-        "modifiedDuration": 89,
-        "publishedPerformance": 87,
-        "regularBER": 176,
-        "schemeType": 176,
-        "sharpe": 42,
-        "stddev": 82,
-        "ytm": 117
-      },
-      "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
-      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/f111d9ef-4a93-4e3e-9c50-e7ff6c83b330/the-asset-as-on-october-2026.pdf"
-    },
-    {
-      "adapter": "axis",
-      "candidateCodes": 394,
-      "distinctSchemes": 87,
-      "fieldCodeCounts": {
-        "aum": 394,
-        "averageAum": 394,
-        "macaulayDuration": 82,
-        "modifiedDuration": 128,
-        "ytm": 198
+        "aum": 198,
+        "averageAum": 172,
+        "beta": 86,
+        "directBER": 194,
+        "equityTurnoverMultiple": 90,
+        "grossTurnoverMultiple": 107,
+        "inceptionDate": 198,
+        "macaulayDuration": 79,
+        "modifiedDuration": 77,
+        "publishedPerformance": 109,
+        "regularBER": 214,
+        "schemeType": 220,
+        "sharpe": 86,
+        "stddev": 86,
+        "ytm": 123
       },
       "historical": false,
       "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.axismf.com/1/5/1423/1484/1487/2872/4739/Axis_Fund_Factsheet_November_2026_83d53b2f5c.pdf"
+      "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/ac620918-669d-4d1d-88fe-11c406d172fd/the-asset-as-on-november-2026.pdf"
     },
     {
       "adapter": "baroda bnp paribas",
@@ -101720,16 +100346,8 @@
       "url": "https://www.barodabnpparibasmf.in/assets/download_documents/BBNPP_MF_Fund_Facts_November_2026_21268.pdf"
     },
     {
-      "adapter": "bank of india",
-      "candidateCodes": 24,
-      "distinctSchemes": 3,
-      "fieldCodeCounts": {
-        "aum": 24,
-        "averageAum": 24
-      },
       "historical": false,
-      "reportingMonth": "2022-05-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
     },
     {
@@ -101746,38 +100364,14 @@
         "smallCap": 83
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
-      "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-october-2026.pdf?sfvrsn=fca71e2e_3"
-    },
-    {
-      "adapter": "dsp",
-      "candidateCodes": 340,
-      "distinctSchemes": 86,
-      "fieldCodeCounts": {
-        "aum": 340,
-        "averageAum": 340
-      },
-      "historical": false,
-      "reportingMonth": "2026-08-31",
-      "status": "extracted",
-      "url": "https://www.dspim.com/media/pages/downloads/33cdbbf589-1791792494/dsp-factsheet-august-2026.pdf"
-    },
-    {
-      "adapter": "generic",
-      "candidateCodes": 213,
-      "distinctSchemes": 52,
-      "fieldCodeCounts": {
-        "beta": 123,
-        "macaulayDuration": 120,
-        "modifiedDuration": 120,
-        "sharpe": 95,
-        "stddev": 123
-      },
-      "historical": false,
       "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__November_2026_13112026161651.pdf"
+      "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-november-2026.pdf?sfvrsn=ee4dfe91_3"
+    },
+    {
+      "historical": false,
+      "status": "unchanged",
+      "url": "https://www.dspim.com/media/pages/downloads/33cdbbf589-1791792494/dsp-factsheet-august-2026.pdf"
     },
     {
       "adapter": "franklin",
@@ -101786,123 +100380,64 @@
       "fieldCodeCounts": {
         "aum": 191,
         "averageAum": 191,
-        "beta": 56,
+        "beta": 60,
         "directBER": 12,
         "equityTurnover": 60,
         "macaulayDuration": 119,
         "modifiedDuration": 4,
         "regularBER": 12,
-        "stddev": 48
-      },
-      "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
-      "url": "https://www.franklintempletonindia.com/download/en-in/fund-factsheets/156ab331-0352-408b-80e6-6bdde7b3c297/Factsheet-as-on-October-30-2026_web.pdf"
-    },
-    {
-      "adapter": "groww",
-      "candidateCodes": 217,
-      "distinctSchemes": 62,
-      "fieldCodeCounts": {
-        "aum": 209,
-        "averageAum": 207,
-        "beta": 34,
-        "directBER": 73,
-        "macaulayDuration": 37,
-        "modifiedDuration": 37,
-        "regularBER": 132,
-        "ytm": 65
+        "stddev": 52
       },
       "historical": false,
       "reportingMonth": "2026-11-30",
       "status": "extracted",
+      "url": "https://www.franklintempletonindia.com/download/en-in/fund-factsheets/d3a5f7d7-4545-4640-b432-615060988dcc/Factsheet-as-on-November-30-2026_web.pdf"
+    },
+    {
+      "historical": false,
+      "status": "unchanged",
       "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Fact%20Sheet/2026%20-%202027/GMF%20Factsheet%20November-2026.pdf"
     },
     {
-      "adapter": "generic",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "beta": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.heliosmf.in/wp-content/uploads/2026/12/helios-mutual-fund-factsheet-nov26.pdf"
     },
     {
-      "adapter": "icici-prudential",
-      "candidateCodes": 153,
-      "distinctSchemes": 65,
-      "fieldCodeCounts": {
-        "aum": 153,
-        "averageAum": 153
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Passive%20Simplified%20October%202026.pdf"
     },
     {
-      "adapter": "generic",
-      "candidateCodes": 23,
-      "distinctSchemes": 12,
-      "fieldCodeCounts": {
-        "equityTurnover": 19,
-        "macaulayDuration": 4,
-        "modifiedDuration": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-mwsxmrd2-541a52.pdf"
     },
     {
-      "adapter": "jm",
-      "candidateCodes": 155,
-      "distinctSchemes": 17,
-      "fieldCodeCounts": {
-        "aum": 155,
-        "averageAum": 155,
-        "beta": 80,
-        "macaulayDuration": 83,
-        "modifiedDuration": 87,
-        "stddev": 80,
-        "ytm": 93
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.jmfinancialmf.com/CMS/downloads/Factsheet/Factsheet/Factsheet%20December%202026.pdf"
     },
     {
-      "adapter": "lakshya",
-      "candidateCodes": 2,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 2,
-        "averageAum": 2
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.lakshyafunds.com/api/ext/fund-documents/fact-sheet/download?document_id=5FD180C6-9CC3-45B4-9E28-C62C2927352C&download_name=Lakshya+Mutual+Fund+Factsheet+-+November+2026"
     },
     {
       "adapter": "generic",
-      "candidateCodes": 153,
-      "distinctSchemes": 30,
+      "candidateCodes": 157,
+      "distinctSchemes": 31,
       "fieldCodeCounts": {
-        "beta": 78,
+        "beta": 82,
         "macaulayDuration": 47,
         "modifiedDuration": 47,
-        "stddev": 78,
+        "stddev": 82,
         "ytm": 83
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/11/lic-mf-factsheet-31st-october-2026-294800677.pdf"
+      "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/12/lic-mf-factsheet-30th-November-2026.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -101916,9 +100451,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -101932,9 +100467,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -101948,9 +100483,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -101964,9 +100499,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -101980,9 +100515,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -101993,9 +100528,9 @@
         "averageAum": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/16_Mahindra-Manulife-Asia-Pacific-REITs-FOF.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/16_Mahindra-Manulife-Asia-Pacific-REITs-FOF.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102006,9 +100541,9 @@
         "averageAum": 8
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/17_Mahindra-Manulife-Liquid-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/17_Mahindra-Manulife-Liquid-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102022,9 +100557,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102035,9 +100570,9 @@
         "averageAum": 8
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Low-Duration-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/18_Mahindra-Manulife-Low-Duration-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102048,9 +100583,9 @@
         "averageAum": 6
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/19_Mahindra-Manulife-Dynamic-Bond-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/19_Mahindra-Manulife-Dynamic-Bond-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102061,9 +100596,9 @@
         "averageAum": 6
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/20_Mahindra-Manulife-Overnight-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/20_Mahindra-Manulife-Overnight-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102074,9 +100609,9 @@
         "averageAum": 6
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/21_Mahindra-Manulife-Ultra-Short-Duration-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/21_Mahindra-Manulife-Ultra-Short-Duration-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102087,9 +100622,9 @@
         "averageAum": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/22_Mahindra-Manulife-Short-Duration-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/22_Mahindra-Manulife-Short-Duration-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102103,9 +100638,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102116,9 +100651,9 @@
         "averageAum": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/24_Mahindra-Manulife-Multi-Asset-Allocation-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/24_Mahindra-Manulife-Multi-Asset-Allocation-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102129,9 +100664,9 @@
         "averageAum": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/25_Mahindra-Manulife-Manufacturing-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/25_Mahindra-Manulife-Manufacturing-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102142,9 +100677,9 @@
         "averageAum": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/26_Mahindra-Manulife-Value-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/26_Mahindra-Manulife-Value-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102155,9 +100690,9 @@
         "averageAum": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/27_Mahindra-Manulife-Banking-Financial-Services-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/27_Mahindra-Manulife-Banking-Financial-Services-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102171,9 +100706,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102187,9 +100722,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102203,9 +100738,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102219,9 +100754,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102235,9 +100770,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102251,9 +100786,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102267,9 +100802,9 @@
         "stddev": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102280,9 +100815,9 @@
         "averageAum": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/Income-Plus-Arbitrage-Active_FOF.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/Income-Plus-Arbitrage-Active_FOF.pdf"
     },
     {
       "adapter": "mahindra manulife",
@@ -102293,9 +100828,9 @@
         "averageAum": 4
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/Innovation-Opportunities-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/Innovation-Opportunities-Fund.pdf"
     },
     {
       "adapter": "mirae asset",
@@ -102311,9 +100846,9 @@
         "ytm": 15
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.miraeassetmf.co.in/docs/default-source/fachsheet/passive-factsheet---november-2026.pdf"
+      "url": "https://www.miraeassetmf.co.in/docs/default-source/fachsheet/passive-factsheet---december-2026_new.pdf"
     },
     {
       "adapter": "mirae asset",
@@ -102323,96 +100858,47 @@
         "aum": 131,
         "averageAum": 131,
         "beta": 52,
-        "directBER": 8,
+        "directBER": 24,
         "macaulayDuration": 79,
         "modifiedDuration": 79,
-        "regularBER": 84,
+        "regularBER": 92,
         "sharpe": 52,
         "stddev": 52,
         "ytm": 79
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.miraeassetmf.co.in/docs/default-source/fachsheet/active-factsheet---nov-2026.pdf"
+      "url": "https://www.miraeassetmf.co.in/docs/default-source/fachsheet/active-factsheet---december-2026.pdf"
     },
     {
-      "adapter": "motilal-oswal",
-      "candidateCodes": 122,
-      "distinctSchemes": 25,
-      "fieldCodeCounts": {
-        "aum": 122,
-        "averageAum": 122,
-        "beta": 38,
-        "directBER": 86,
-        "directTER": 86,
-        "fundManagers": 94,
-        "regularBER": 74,
-        "regularTER": 74,
-        "schemeType": 96,
-        "sharpe": 20,
-        "stddev": 28,
-        "ytm": 38
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/factsheet/2026/nov/Factsheet%20October%202026%20Active.pdf"
     },
     {
-      "adapter": "generic",
-      "candidateCodes": 8,
-      "distinctSchemes": 2,
-      "fieldCodeCounts": {
-        "beta": 8,
-        "stddev": 8
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.oldbridgemf.com/uploads/OLD_BRIDGE_MF_Factsheet_Nov_26_65dffd0747.pdf"
     },
     {
-      "adapter": "pgim",
-      "candidateCodes": 191,
-      "distinctSchemes": 23,
-      "fieldCodeCounts": {
-        "aum": 191,
-        "averageAum": 191,
-        "beta": 63,
-        "fundManagers": 65,
-        "macaulayDuration": 31,
-        "modifiedDuration": 74,
-        "schemeType": 191,
-        "stddev": 63,
-        "ytm": 146
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.pgimindia.com/api/v1/brochure/about-us/image/Factsheet-October2026.pdf"
     },
     {
       "adapter": "generic",
-      "candidateCodes": 34,
-      "distinctSchemes": 9,
+      "candidateCodes": 20,
+      "distinctSchemes": 5,
       "fieldCodeCounts": {
-        "beta": 20,
-        "macaulayDuration": 6,
-        "modifiedDuration": 6,
-        "stddev": 20,
-        "ytm": 16
+        "beta": 10,
+        "stddev": 10,
+        "ytm": 10
       },
       "historical": false,
-      "reportingMonth": "2026-10-31",
+      "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.quantumamc.com/FileCDN/FactSheet/c44f1f43-c4e9-4e4a-b592-29dc48718b37.pdf"
-    },
-    {
-      "errorType": "HTTPError",
-      "historical": false,
-      "status": "failed",
-      "url": "https://www.samcomf.com/amc-document-download/Factsheet-November2026_1796301847.pdf"
+      "url": "https://www.quantumamc.com/FileCDN/FactSheet/370b3834-b02c-47ff-bd06-9641ed319ff4.pdf"
     },
     {
       "adapter": "generic",
@@ -102425,43 +100911,21 @@
       "historical": false,
       "reportingMonth": "2026-11-30",
       "status": "extracted",
+      "url": "https://www.samcomf.com/amc-document-download/Factsheet-November2026_1796301847.pdf"
+    },
+    {
+      "historical": false,
+      "status": "unchanged",
       "url": "https://media.samcomf.com/scomamc/amc_documents/Factsheet-November2026_1796301847.pdf"
     },
     {
-      "adapter": "sbi",
-      "candidateCodes": 276,
-      "distinctSchemes": 56,
-      "fieldCodeCounts": {
-        "aum": 276,
-        "beta": 92,
-        "directBER": 26,
-        "directTER": 26,
-        "macaulayDuration": 158,
-        "modifiedDuration": 158,
-        "regularBER": 26,
-        "regularTER": 26,
-        "riskFreeRate": 104,
-        "schemeType": 268,
-        "sharpe": 92
-      },
       "historical": false,
-      "reportingMonth": "2026-10-31",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf"
     },
     {
-      "adapter": "generic",
-      "candidateCodes": 35,
-      "distinctSchemes": 10,
-      "fieldCodeCounts": {
-        "beta": 20,
-        "macaulayDuration": 19,
-        "modifiedDuration": 25,
-        "ytm": 25
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://cdn.shriramamc.in/uploads/fact-sheet/Fact-Sheet/2026-2027/Shriram-AMC-November-2026.pdf"
     },
     {
@@ -102475,43 +100939,18 @@
       "url": "https://www.sundarammutual.com/uploaddir/consolidated_factsheet/Consolidated_Factsheet_12_2026_101226_120613.pdf"
     },
     {
-      "adapter": "taurus",
-      "candidateCodes": 34,
-      "distinctSchemes": 8,
-      "fieldCodeCounts": {
-        "aum": 34,
-        "averageAum": 34
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.taurusmutualfund.com/sites/default/files/downloads/Taurus_Times_Nov_2026.pdf"
     },
     {
-      "adapter": "the wealth company",
-      "candidateCodes": 45,
-      "distinctSchemes": 11,
-      "fieldCodeCounts": {
-        "aum": 41,
-        "averageAum": 45,
-        "macaulayDuration": 20,
-        "modifiedDuration": 20
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.wealthcompanyamc.in/uploads/The_Wealth_Company_Factsheet_November_2026_32df9994bf.pdf"
     },
     {
-      "adapter": "generic",
-      "candidateCodes": 25,
-      "distinctSchemes": 25,
-      "fieldCodeCounts": {
-        "beta": 25
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://assets.zerodhafundhouse.com/offer-documents/factsheet/Factsheet - Nov 26.pdf"
     }
   ],
@@ -102524,24 +100963,15 @@
     ],
     "staleAMCs": [
       "Angel One Mutual Fund",
-      "Bank of India Mutual Fund",
       "Canara Robeco Mutual Fund",
       "Choice Mutual Fund",
-      "Franklin Templeton Mutual Fund",
       "HDFC Mutual Fund",
-      "HSBC Mutual Fund",
       "ICICI Prudential Mutual Fund",
-      "ITI Mutual Fund",
       "Invesco Mutual Fund",
       "Jio BlackRock Mutual Fund",
-      "LIC Mutual Fund",
-      "Mahindra Manulife Mutual Fund",
-      "Mirae Asset Mutual Fund",
       "Monarch Mutual Fund",
       "Motilal Oswal Mutual Fund",
-      "NJ Mutual Fund",
       "PGIM India Mutual Fund",
-      "Quantum Mutual Fund",
       "SBI Mutual Fund",
       "Tata Mutual Fund",
       "Trust Mutual Fund"
@@ -102556,12 +100986,7 @@
         "119061",
         "119062"
       ],
-      "candidateCodes": [
-        "102947",
-        "102948",
-        "119061",
-        "119062"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "102947",
         "102948",
@@ -102578,12 +101003,7 @@
         "129052",
         "129054"
       ],
-      "candidateCodes": [
-        "106793",
-        "129051",
-        "129052",
-        "129054"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "106793",
         "129051",
@@ -102600,12 +101020,7 @@
         "118968",
         "118969"
       ],
-      "candidateCodes": [
-        "100119",
-        "100120",
-        "118968",
-        "118969"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "100119",
         "100120",
@@ -102622,12 +101037,7 @@
         "128628",
         "128629"
       ],
-      "candidateCodes": [
-        "128626",
-        "128627",
-        "128628",
-        "128629"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "128626",
         "128627",
@@ -102644,12 +101054,7 @@
         "148986",
         "148987"
       ],
-      "candidateCodes": [
-        "148984",
-        "148985",
-        "148986",
-        "148987"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "148984",
         "148985",
@@ -102744,12 +101149,7 @@
         "150805",
         "150806"
       ],
-      "candidateCodes": [
-        "150803",
-        "150804",
-        "150805",
-        "150806"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "150803",
         "150804",
@@ -102800,12 +101200,7 @@
         "119066",
         "119067"
       ],
-      "candidateCodes": [
-        "100899",
-        "100900",
-        "119066",
-        "119067"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "100899",
         "100900",
@@ -102824,14 +101219,7 @@
         "119119",
         "119120"
       ],
-      "candidateCodes": [
-        "102147",
-        "102148",
-        "102149",
-        "119118",
-        "119119",
-        "119120"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "102147",
         "102148",
@@ -102850,12 +101238,7 @@
         "151804",
         "151805"
       ],
-      "candidateCodes": [
-        "151802",
-        "151803",
-        "151804",
-        "151805"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "151802",
         "151803",
@@ -102874,14 +101257,7 @@
         "132848",
         "132849"
       ],
-      "candidateCodes": [
-        "113070",
-        "113071",
-        "118986",
-        "118987",
-        "132848",
-        "132849"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "113070",
         "113071",
@@ -102902,14 +101278,7 @@
         "133147",
         "133148"
       ],
-      "candidateCodes": [
-        "128050",
-        "128051",
-        "128052",
-        "128053",
-        "133147",
-        "133148"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "128050",
         "128051",
@@ -102954,12 +101323,7 @@
         "151750",
         "151751"
       ],
-      "candidateCodes": [
-        "151748",
-        "151749",
-        "151750",
-        "151751"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "151748",
         "151749",
@@ -102989,12 +101353,7 @@
         "153862",
         "153863"
       ],
-      "candidateCodes": [
-        "153860",
-        "153861",
-        "153862",
-        "153863"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "153860",
         "153861",
@@ -103011,12 +101370,7 @@
         "148610",
         "148611"
       ],
-      "candidateCodes": [
-        "148608",
-        "148609",
-        "148610",
-        "148611"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "148608",
         "148609",
@@ -103039,18 +101393,7 @@
         "133369",
         "133370"
       ],
-      "candidateCodes": [
-        "101872",
-        "101873",
-        "101874",
-        "101875",
-        "119072",
-        "119073",
-        "119074",
-        "119075",
-        "133369",
-        "133370"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "101872",
         "101873",
@@ -103073,12 +101416,7 @@
         "119059",
         "119060"
       ],
-      "candidateCodes": [
-        "101979",
-        "101980",
-        "119059",
-        "119060"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "101979",
         "101980",
@@ -103129,12 +101467,7 @@
         "119128",
         "119129"
       ],
-      "candidateCodes": [
-        "101585",
-        "101586",
-        "119128",
-        "119129"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "101585",
         "101586",
@@ -103151,12 +101484,7 @@
         "118954",
         "118955"
       ],
-      "candidateCodes": [
-        "101762",
-        "101763",
-        "118954",
-        "118955"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "101762",
         "101763",
@@ -103177,16 +101505,7 @@
         "118961",
         "118962"
       ],
-      "candidateCodes": [
-        "106838",
-        "106839",
-        "106840",
-        "106841",
-        "118959",
-        "118960",
-        "118961",
-        "118962"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "106838",
         "106839",
@@ -104022,12 +102341,7 @@
         "118949",
         "118950"
       ],
-      "candidateCodes": [
-        "102760",
-        "102761",
-        "118949",
-        "118950"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "102760",
         "102761",
@@ -104055,12 +102369,7 @@
         "119115",
         "119116"
       ],
-      "candidateCodes": [
-        "101083",
-        "101084",
-        "119115",
-        "119116"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "101083",
         "101084",
@@ -104086,10 +102395,7 @@
         "115934",
         "119132"
       ],
-      "candidateCodes": [
-        "115934",
-        "119132"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "115934",
         "119132"
@@ -104117,12 +102423,7 @@
         "141923",
         "141924"
       ],
-      "candidateCodes": [
-        "141921",
-        "141922",
-        "141923",
-        "141924"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "141921",
         "141922",
@@ -104139,12 +102440,7 @@
         "130543",
         "130547"
       ],
-      "candidateCodes": [
-        "130533",
-        "130540",
-        "130543",
-        "130547"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "130533",
         "130540",
@@ -104161,12 +102457,7 @@
         "154263",
         "154264"
       ],
-      "candidateCodes": [
-        "154261",
-        "154262",
-        "154263",
-        "154264"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "154261",
         "154262",
@@ -104183,12 +102474,7 @@
         "118978",
         "118979"
       ],
-      "candidateCodes": [
-        "107524",
-        "107525",
-        "118978",
-        "118979"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "107524",
         "107525",
@@ -104205,12 +102491,7 @@
         "153643",
         "153647"
       ],
-      "candidateCodes": [
-        "153619",
-        "153620",
-        "153643",
-        "153647"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "153619",
         "153620",
@@ -104227,12 +102508,7 @@
         "119017",
         "119018"
       ],
-      "candidateCodes": [
-        "102000",
-        "102001",
-        "119017",
-        "119018"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "102000",
         "102001",
@@ -104249,12 +102525,7 @@
         "130498",
         "130499"
       ],
-      "candidateCodes": [
-        "130496",
-        "130497",
-        "130498",
-        "130499"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "130496",
         "130497",
@@ -104278,19 +102549,7 @@
         "119090",
         "119091"
       ],
-      "candidateCodes": [
-        "100868",
-        "100872",
-        "100874",
-        "100875",
-        "100876",
-        "100878",
-        "100881",
-        "119088",
-        "119089",
-        "119090",
-        "119091"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "100868",
         "100872",
@@ -104331,12 +102590,7 @@
         "151313",
         "151314"
       ],
-      "candidateCodes": [
-        "151311",
-        "151312",
-        "151313",
-        "151314"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "151311",
         "151312",
@@ -104353,12 +102607,7 @@
         "152602",
         "152603"
       ],
-      "candidateCodes": [
-        "152600",
-        "152601",
-        "152602",
-        "152603"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "152600",
         "152601",
@@ -104377,14 +102626,7 @@
         "132852",
         "132853"
       ],
-      "candidateCodes": [
-        "101989",
-        "101990",
-        "119080",
-        "119081",
-        "132852",
-        "132853"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "101989",
         "101990",
@@ -104405,14 +102647,7 @@
         "133365",
         "133366"
       ],
-      "candidateCodes": [
-        "100123",
-        "100124",
-        "119068",
-        "119069",
-        "133365",
-        "133366"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "100123",
         "100124",
@@ -104431,12 +102666,7 @@
         "118988",
         "118989"
       ],
-      "candidateCodes": [
-        "105757",
-        "105758",
-        "118988",
-        "118989"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "105757",
         "105758",
@@ -104453,12 +102683,7 @@
         "151459",
         "151460"
       ],
-      "candidateCodes": [
-        "151457",
-        "151458",
-        "151459",
-        "151460"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "151457",
         "151458",
@@ -104477,14 +102702,7 @@
         "119093",
         "119094"
       ],
-      "candidateCodes": [
-        "101993",
-        "101994",
-        "101995",
-        "119092",
-        "119093",
-        "119094"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "101993",
         "101994",
@@ -104503,12 +102721,7 @@
         "148902",
         "148903"
       ],
-      "candidateCodes": [
-        "148900",
-        "148901",
-        "148902",
-        "148903"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "148900",
         "148901",
@@ -104525,12 +102738,7 @@
         "119130",
         "119131"
       ],
-      "candidateCodes": [
-        "103130",
-        "103131",
-        "119130",
-        "119131"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "103130",
         "103131",
@@ -104547,12 +102755,7 @@
         "149367",
         "149368"
       ],
-      "candidateCodes": [
-        "149365",
-        "149366",
-        "149367",
-        "149368"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "149365",
         "149366",
@@ -105100,12 +103303,7 @@
         "119109",
         "119110"
       ],
-      "candidateCodes": [
-        "101996",
-        "101997",
-        "119109",
-        "119110"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "101996",
         "101997",
@@ -105122,12 +103320,7 @@
         "152083",
         "152084"
       ],
-      "candidateCodes": [
-        "152081",
-        "152082",
-        "152083",
-        "152084"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "152081",
         "152082",
@@ -105142,10 +103335,7 @@
         "136090",
         "136094"
       ],
-      "candidateCodes": [
-        "136090",
-        "136094"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "136090",
         "136094"
@@ -105158,10 +103348,7 @@
         "136465",
         "136466"
       ],
-      "candidateCodes": [
-        "136465",
-        "136466"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "136465",
         "136466"
@@ -105174,10 +103361,7 @@
         "136463",
         "136464"
       ],
-      "candidateCodes": [
-        "136463",
-        "136464"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "136463",
         "136464"
@@ -105194,14 +103378,7 @@
         "133367",
         "133368"
       ],
-      "candidateCodes": [
-        "113047",
-        "113048",
-        "119015",
-        "119016",
-        "133367",
-        "133368"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "113047",
         "113048",
@@ -105229,10 +103406,7 @@
         "150736",
         "150737"
       ],
-      "candidateCodes": [
-        "150736",
-        "150737"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "150736",
         "150737"
@@ -105247,12 +103421,7 @@
         "130503",
         "130504"
       ],
-      "candidateCodes": [
-        "130501",
-        "130502",
-        "130503",
-        "130504"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "130501",
         "130502",
@@ -105269,12 +103438,7 @@
         "152059",
         "152060"
       ],
-      "candidateCodes": [
-        "152057",
-        "152058",
-        "152059",
-        "152060"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "152057",
         "152058",
@@ -105291,12 +103455,7 @@
         "151901",
         "151902"
       ],
-      "candidateCodes": [
-        "151899",
-        "151900",
-        "151901",
-        "151902"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "151899",
         "151900",
@@ -105317,16 +103476,7 @@
         "145040",
         "145041"
       ],
-      "candidateCodes": [
-        "145034",
-        "145035",
-        "145036",
-        "145037",
-        "145038",
-        "145039",
-        "145040",
-        "145041"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "145034",
         "145035",
@@ -105355,20 +103505,7 @@
         "118944",
         "118945"
       ],
-      "candidateCodes": [
-        "102452",
-        "102453",
-        "105543",
-        "105544",
-        "105545",
-        "105546",
-        "105547",
-        "105548",
-        "118942",
-        "118943",
-        "118944",
-        "118945"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "102452",
         "102453",
@@ -105393,12 +103530,7 @@
         "118934",
         "118935"
       ],
-      "candidateCodes": [
-        "101764",
-        "101765",
-        "118934",
-        "118935"
-      ],
+      "candidateCodes": [],
       "codesWithMetrics": [
         "101764",
         "101765",
@@ -105462,7 +103594,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://bandhanmutual.com/investor/v1/dashboard/download-doc?filepath=https%3A%2F%2Fstorage.googleapis.com%2Fnonprod-static-assets-121to59kaawfgfi7bol%2F2026%2F12%2F9b3c849c-bandhan-sebi-factsheet-nov-2026.pdf&fname=December+2026"
+      "url": "https://bandhanmutual.com/investor/v1/dashboard/download-doc?filepath=https%3A%2F%2Fstorage.googleapis.com%2Fnonprod-static-assets-121to59kaawfgfi7bol%2F2026%2F12%2Fa1cd9620-bandhan-sebi-factsheet-nov-2026.pdf&fname=December+2026"
     },
     {
       "configuredAMCs": [
@@ -105519,7 +103651,7 @@
       ],
       "datedLinks": 5,
       "directoryAMCs": [],
-      "pdfLinks": 190,
+      "pdfLinks": 191,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -105584,11 +103716,11 @@
       "configuredAMCs": [
         "NJ"
       ],
-      "datedLinks": 60,
+      "datedLinks": 61,
       "directoryAMCs": [
         "NJ Mutual Fund"
       ],
-      "pdfLinks": 336,
+      "pdfLinks": 338,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://downloads.njmutualfund.com/downloads.php"
@@ -105600,7 +103732,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://downloads.njmutualfund.com/viewfile.php?file=NJ-Mutual-Fund-Factsheet---October-2026-20261127062500.pdf"
+      "url": "https://downloads.njmutualfund.com/viewfile.php?file=NJ-Mutual-Fund-Factsheet---November-2026-20261216070459.pdf"
     },
     {
       "configuredAMCs": [],
@@ -105629,7 +103761,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://itiamc.com/admin/pdf/1796114271-ITI_Factsheet_-_Oct_2026.pdf"
+      "url": "https://itiamc.com/admin/pdf/1797419941-ITI_Factsheet_-_Nov_2026.pdf"
     },
     {
       "configuredAMCs": [
@@ -105639,9 +103771,13 @@
       "directoryAMCs": [
         "Nippon India Mutual Fund"
       ],
-      "pdfLinks": 180,
+      "pdfLinks": 181,
       "status": "discovered",
       "unrecognizedDateSamples": [
+        {
+          "title": "Download",
+          "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-December-2026.pdf"
+        },
         {
           "title": "Download",
           "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Changes-in-Riskometers-in-FY21.pdf"
@@ -105685,10 +103821,6 @@
         {
           "title": "Download",
           "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Fundamentals%20-%20February-2016.pdf"
-        },
-        {
-          "title": "Download",
-          "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/Fundamentals-April-2016(revised).pdf"
         }
       ],
       "url": "https://mf.nipponindiaim.com/investor-service/downloads/factsheet-portfolio-and-other-disclosures"
@@ -105828,7 +103960,7 @@
       "directoryAMCs": [
         "360 ONE Mutual Fund"
       ],
-      "pdfLinks": 1122,
+      "pdfLinks": 1135,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -105934,7 +104066,7 @@
       ],
       "datedLinks": 2,
       "directoryAMCs": [],
-      "pdfLinks": 105,
+      "pdfLinks": 106,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -105946,11 +104078,11 @@
     },
     {
       "configuredAMCs": [],
-      "datedLinks": 79,
+      "datedLinks": 80,
       "directoryAMCs": [
         "HSBC Mutual Fund"
       ],
-      "pdfLinks": 8641,
+      "pdfLinks": 8649,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources?Date=&Cap=&Doc=fund-factsheets#&module-17=1"
@@ -105959,21 +104091,12 @@
       "configuredAMCs": [
         "HSBC"
       ],
-      "datedLinks": 79,
+      "datedLinks": 80,
       "directoryAMCs": [],
-      "pdfLinks": 8641,
+      "pdfLinks": 8649,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources?Doc=fund-factsheets"
-    },
-    {
-      "configuredAMCs": [],
-      "datedLinks": 1,
-      "directoryAMCs": [],
-      "pdfLinks": 1,
-      "status": "discovered",
-      "unrecognizedDateSamples": [],
-      "url": "https://www.axismf.com/1/5/1423/1484/1487/2872/4739/Axis_Fund_Factsheet_November_2026_83d53b2f5c.pdf"
     },
     {
       "configuredAMCs": [
@@ -106038,9 +104161,9 @@
       "configuredAMCs": [
         "Bank of India"
       ],
-      "datedLinks": 208,
+      "datedLinks": 209,
       "directoryAMCs": [],
-      "pdfLinks": 218,
+      "pdfLinks": 219,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -106134,22 +104257,27 @@
       "configuredAMCs": [
         "Edelweiss"
       ],
-      "datedLinks": 1,
+      "datedLinks": 0,
       "directoryAMCs": [
         "Edelweiss Mutual Fund"
       ],
       "pdfLinks": 19,
-      "status": "discovered",
-      "unrecognizedDateSamples": [],
+      "status": "no_dated_pdf",
+      "unrecognizedDateSamples": [
+        {
+          "title": "Edelweiss Factsheet - December 2026",
+          "url": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__December_2026_09122026103235.pdf"
+        }
+      ],
       "url": "https://www.edelweissmf.com/downloads/factsheets"
     },
     {
       "configuredAMCs": [
         "Franklin Templeton"
       ],
-      "datedLinks": 99,
+      "datedLinks": 106,
       "directoryAMCs": [],
-      "pdfLinks": 134,
+      "pdfLinks": 141,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -106222,7 +104350,7 @@
       "directoryAMCs": [
         "Groww Mutual Fund"
       ],
-      "pdfLinks": 453,
+      "pdfLinks": 454,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -106267,7 +104395,7 @@
       "directoryAMCs": [
         "Helios Mutual Fund"
       ],
-      "pdfLinks": 464,
+      "pdfLinks": 465,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -106442,11 +104570,11 @@
       "configuredAMCs": [
         "LIC"
       ],
-      "datedLinks": 8,
+      "datedLinks": 9,
       "directoryAMCs": [
         "LIC Mutual Fund"
       ],
-      "pdfLinks": 33,
+      "pdfLinks": 34,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.licmf.com/downloads/factsheet"
@@ -106458,7 +104586,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106467,7 +104595,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106476,7 +104604,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106485,7 +104613,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106494,7 +104622,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106503,7 +104631,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/16_Mahindra-Manulife-Asia-Pacific-REITs-FOF.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/16_Mahindra-Manulife-Asia-Pacific-REITs-FOF.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106512,7 +104640,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/17_Mahindra-Manulife-Liquid-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/17_Mahindra-Manulife-Liquid-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106521,7 +104649,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106530,7 +104658,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/18_Mahindra-Manulife-Low-Duration-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/18_Mahindra-Manulife-Low-Duration-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106539,7 +104667,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/19_Mahindra-Manulife-Dynamic-Bond-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/19_Mahindra-Manulife-Dynamic-Bond-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106548,7 +104676,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/20_Mahindra-Manulife-Overnight-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/20_Mahindra-Manulife-Overnight-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106557,7 +104685,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/21_Mahindra-Manulife-Ultra-Short-Duration-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/21_Mahindra-Manulife-Ultra-Short-Duration-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106566,7 +104694,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/22_Mahindra-Manulife-Short-Duration-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/22_Mahindra-Manulife-Short-Duration-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106575,7 +104703,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106584,7 +104712,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/24_Mahindra-Manulife-Multi-Asset-Allocation-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/24_Mahindra-Manulife-Multi-Asset-Allocation-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106593,7 +104721,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/25_Mahindra-Manulife-Manufacturing-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/25_Mahindra-Manulife-Manufacturing-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106602,7 +104730,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/26_Mahindra-Manulife-Value-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/26_Mahindra-Manulife-Value-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106611,7 +104739,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/27_Mahindra-Manulife-Banking-Financial-Services-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/27_Mahindra-Manulife-Banking-Financial-Services-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106620,7 +104748,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106629,7 +104757,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106638,7 +104766,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106647,7 +104775,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106656,7 +104784,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106665,7 +104793,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106674,7 +104802,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106683,7 +104811,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/Income-Plus-Arbitrage-Active_FOF.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/Income-Plus-Arbitrage-Active_FOF.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106692,7 +104820,7 @@
       "pdfLinks": 1,
       "status": "discovered",
       "unrecognizedDateSamples": [],
-      "url": "https://www.mahindramanulife.com/digital-factsheet/October-2026/PDF/Innovation-Opportunities-Fund.pdf"
+      "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/Innovation-Opportunities-Fund.pdf"
     },
     {
       "configuredAMCs": [],
@@ -106866,7 +104994,7 @@
       "directoryAMCs": [
         "Samco Mutual Fund"
       ],
-      "pdfLinks": 1255,
+      "pdfLinks": 1258,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -107022,7 +105150,7 @@
       "directoryAMCs": [
         "Union Mutual Fund"
       ],
-      "errorType": "ConnectionError",
+      "errorType": "ConnectTimeout",
       "pdfLinks": 0,
       "status": "failed",
       "url": "https://www.unionmf.com/about-us/downloads/factsheets"
@@ -107035,7 +105163,7 @@
       "directoryAMCs": [
         "UTI Mutual Fund"
       ],
-      "pdfLinks": 16,
+      "pdfLinks": 17,
       "status": "no_dated_pdf",
       "unrecognizedDateSamples": [],
       "url": "https://www.utimf.com/downloads/fact-sheet"
@@ -107093,7 +105221,7 @@
       "url": "https://www.zerodhafundhouse.com/resources/fund-documents/"
     },
     {
-      "candidateCodes": 116,
+      "candidateCodes": 104,
       "format": "json",
       "status": "extracted",
       "url": "https://www.sundarammutual.com/Upload/JSON/Fund_Card_data.json"
