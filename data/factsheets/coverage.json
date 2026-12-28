@@ -1,5 +1,5 @@
 {
-  "acceptedCodes": 2174,
+  "acceptedCodes": 1249,
   "amcCount": 56,
   "amcSchemeInventory": {
     "360 ONE Mutual Fund": [
@@ -1770,11 +1770,15 @@
             "modifiedDuration",
             "ytm"
           ],
-          "154998": []
+          "154998": [
+            "aum",
+            "averageAum",
+            "macaulayDuration",
+            "modifiedDuration",
+            "ytm"
+          ]
         },
-        "missingCodes": [
-          "154998"
-        ],
+        "missingCodes": [],
         "normalizedName": "aditya birla sun life crisil liquid overnight etf"
       },
       {
@@ -6857,6 +6861,21 @@
       },
       {
         "amfiCodes": [
+          "154967",
+          "154968"
+        ],
+        "fieldCoverage": {
+          "154967": [],
+          "154968": []
+        },
+        "missingCodes": [
+          "154967",
+          "154968"
+        ],
+        "normalizedName": "axis nifty largemidcap 250 index fund"
+      },
+      {
+        "amfiCodes": [
           "149935",
           "149936",
           "149937",
@@ -9991,6 +10010,27 @@
           "153319"
         ],
         "normalizedName": "bandhan fixed maturity plan fmp series 209 93 days"
+      },
+      {
+        "amfiCodes": [
+          "155035",
+          "155036",
+          "155042",
+          "155043"
+        ],
+        "fieldCoverage": {
+          "155035": [],
+          "155036": [],
+          "155042": [],
+          "155043": []
+        },
+        "missingCodes": [
+          "155035",
+          "155036",
+          "155042",
+          "155043"
+        ],
+        "normalizedName": "bandhan fixed maturity plan fmp series 222 77 days"
       },
       {
         "amfiCodes": [
@@ -16507,13 +16547,16 @@
           "154841"
         ],
         "fieldCoverage": {
-          "154840": [],
-          "154841": []
+          "154840": [
+            "aum",
+            "averageAum"
+          ],
+          "154841": [
+            "aum",
+            "averageAum"
+          ]
         },
-        "missingCodes": [
-          "154840",
-          "154841"
-        ],
+        "missingCodes": [],
         "normalizedName": "choice large mid cap fund"
       },
       {
@@ -16563,23 +16606,28 @@
         "fieldCoverage": {
           "154413": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "macaulayDuration"
           ],
           "154414": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "macaulayDuration"
           ],
           "154415": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "macaulayDuration"
           ],
           "154416": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "macaulayDuration"
           ],
           "154624": [
             "aum",
-            "averageAum"
+            "averageAum",
+            "macaulayDuration"
           ]
         },
         "missingCodes": [],
@@ -49032,6 +49080,18 @@
       },
       {
         "amfiCodes": [
+          "155017"
+        ],
+        "fieldCoverage": {
+          "155017": []
+        },
+        "missingCodes": [
+          "155017"
+        ],
+        "normalizedName": "invesco india nifty it etf"
+      },
+      {
+        "amfiCodes": [
           "154895",
           "154896",
           "154897",
@@ -51039,10 +51099,14 @@
         ],
         "fieldCoverage": {
           "154076": [
-            "equityTurnover"
+            "equityTurnover",
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "154638": [
-            "equityTurnover"
+            "equityTurnover",
+            "macaulayDuration",
+            "modifiedDuration"
           ]
         },
         "missingCodes": [],
@@ -51055,10 +51119,14 @@
         ],
         "fieldCoverage": {
           "154701": [
-            "equityTurnover"
+            "equityTurnover",
+            "macaulayDuration",
+            "modifiedDuration"
           ],
           "154702": [
-            "equityTurnover"
+            "equityTurnover",
+            "macaulayDuration",
+            "modifiedDuration"
           ]
         },
         "missingCodes": [],
@@ -60227,6 +60295,27 @@
       },
       {
         "amfiCodes": [
+          "154921",
+          "154922",
+          "154923",
+          "154924"
+        ],
+        "fieldCoverage": {
+          "154921": [],
+          "154922": [],
+          "154923": [],
+          "154924": []
+        },
+        "missingCodes": [
+          "154921",
+          "154922",
+          "154923",
+          "154924"
+        ],
+        "normalizedName": "mirae asset contra fund"
+      },
+      {
+        "amfiCodes": [
           "148755",
           "148756",
           "148757",
@@ -61291,6 +61380,18 @@
         },
         "missingCodes": [],
         "normalizedName": "mirae asset money market fund"
+      },
+      {
+        "amfiCodes": [
+          "155018"
+        ],
+        "fieldCoverage": {
+          "155018": []
+        },
+        "missingCodes": [
+          "155018"
+        ],
+        "normalizedName": "mirae asset msci india capital markets select etf"
       },
       {
         "amfiCodes": [
@@ -71389,6 +71490,33 @@
         },
         "missingCodes": [],
         "normalizedName": "nippon india nifty g sec sep 2027 maturity index fund"
+      },
+      {
+        "amfiCodes": [
+          "154977"
+        ],
+        "fieldCoverage": {
+          "154977": []
+        },
+        "missingCodes": [
+          "154977"
+        ],
+        "normalizedName": "nippon india nifty india defence etf"
+      },
+      {
+        "amfiCodes": [
+          "154978",
+          "154979"
+        ],
+        "fieldCoverage": {
+          "154978": [],
+          "154979": []
+        },
+        "missingCodes": [
+          "154978",
+          "154979"
+        ],
+        "normalizedName": "nippon india nifty india defence index fund"
       },
       {
         "amfiCodes": [
@@ -81705,6 +81833,18 @@
       },
       {
         "amfiCodes": [
+          "155027"
+        ],
+        "fieldCoverage": {
+          "155027": []
+        },
+        "missingCodes": [
+          "155027"
+        ],
+        "normalizedName": "sbi msci india etf"
+      },
+      {
+        "amfiCodes": [
           "103400",
           "103401",
           "103408",
@@ -84972,48 +85112,48 @@
         "fieldCoverage": {
           "100414": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "101222": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "113134": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "119053": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "119057": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "119058": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
@@ -85034,54 +85174,42 @@
         "fieldCoverage": {
           "145723": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "145724": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "145725": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "145726": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "145727": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "145728": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "modifiedDuration",
             "stddev",
             "ytm"
@@ -85102,7 +85230,6 @@
         "fieldCoverage": {
           "146005": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -85111,7 +85238,6 @@
           ],
           "146006": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -85120,7 +85246,6 @@
           ],
           "146007": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -85129,7 +85254,6 @@
           ],
           "146008": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -85138,7 +85262,6 @@
           ],
           "146009": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -85147,7 +85270,6 @@
           ],
           "146010": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -85197,27 +85319,33 @@
         "fieldCoverage": {
           "154064": [
             "aum",
-            "averageAum"
+            "beta",
+            "stddev"
           ],
           "154065": [
             "aum",
-            "averageAum"
+            "beta",
+            "stddev"
           ],
           "154066": [
             "aum",
-            "averageAum"
+            "beta",
+            "stddev"
           ],
           "154067": [
             "aum",
-            "averageAum"
+            "beta",
+            "stddev"
           ],
           "154068": [
             "aum",
-            "averageAum"
+            "beta",
+            "stddev"
           ],
           "154069": [
             "aum",
-            "averageAum"
+            "beta",
+            "stddev"
           ]
         },
         "missingCodes": [],
@@ -85235,37 +85363,31 @@
         "fieldCoverage": {
           "153420": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153421": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153422": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153423": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153424": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153425": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85285,37 +85407,31 @@
         "fieldCoverage": {
           "153131": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153132": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153133": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153134": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153135": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153136": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85331,13 +85447,11 @@
         "fieldCoverage": {
           "101746": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119287": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85357,37 +85471,31 @@
         "fieldCoverage": {
           "149066": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "149067": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "149068": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "149069": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "149070": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "149071": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85403,13 +85511,11 @@
         "fieldCoverage": {
           "101491": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119312": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85437,113 +85543,85 @@
         "fieldCoverage": {
           "149351": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149352": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149353": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149354": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149355": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149356": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149357": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149358": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149359": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149360": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149361": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149362": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149363": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ],
           "149364": [
             "aum",
-            "averageAum",
             "beta",
-            "macaulayDuration",
             "stddev",
             "ytm"
           ]
@@ -85563,44 +85641,26 @@
         "fieldCoverage": {
           "154744": [
             "aum",
-            "averageAum",
-            "macaulayDuration",
-            "modifiedDuration",
             "ytm"
           ],
           "154745": [
             "aum",
-            "averageAum",
-            "macaulayDuration",
-            "modifiedDuration",
             "ytm"
           ],
           "154746": [
             "aum",
-            "averageAum",
-            "macaulayDuration",
-            "modifiedDuration",
             "ytm"
           ],
           "154747": [
             "aum",
-            "averageAum",
-            "macaulayDuration",
-            "modifiedDuration",
             "ytm"
           ],
           "154748": [
             "aum",
-            "averageAum",
-            "macaulayDuration",
-            "modifiedDuration",
             "ytm"
           ],
           "154749": [
             "aum",
-            "averageAum",
-            "macaulayDuration",
-            "modifiedDuration",
             "ytm"
           ]
         },
@@ -85646,37 +85706,31 @@
         "fieldCoverage": {
           "135795": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135796": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135797": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135798": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135799": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135800": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85696,37 +85750,31 @@
         "fieldCoverage": {
           "148947": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "148948": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "148949": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "148950": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "148951": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "148952": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85765,25 +85813,21 @@
         "fieldCoverage": {
           "100474": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119281": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "132756": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "132757": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85828,25 +85872,21 @@
         "fieldCoverage": {
           "100415": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "101833": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119171": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119172": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85904,6 +85944,27 @@
       },
       {
         "amfiCodes": [
+          "155030",
+          "155031",
+          "155032",
+          "155033"
+        ],
+        "fieldCoverage": {
+          "155030": [],
+          "155031": [],
+          "155032": [],
+          "155033": []
+        },
+        "missingCodes": [
+          "155030",
+          "155031",
+          "155032",
+          "155033"
+        ],
+        "normalizedName": "tata fixed maturity plan series 62 scheme a 85 days"
+      },
+      {
+        "amfiCodes": [
           "144543",
           "144544",
           "144545",
@@ -85914,37 +85975,31 @@
         "fieldCoverage": {
           "144543": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "144544": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "144545": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "144546": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "144547": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "144548": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -85972,101 +86027,115 @@
         "fieldCoverage": {
           "149000": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149001": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149002": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149003": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149004": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149005": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149006": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149007": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149033": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149034": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149035": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149036": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149037": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ],
           "149038": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
-            "stddev"
+            "modifiedDuration",
+            "stddev",
+            "ytm"
           ]
         },
         "missingCodes": [],
@@ -86084,37 +86153,31 @@
         "fieldCoverage": {
           "147756": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "147757": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "147758": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "147759": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "147760": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "147761": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86134,7 +86197,6 @@
         "fieldCoverage": {
           "101042": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86143,7 +86205,6 @@
           ],
           "101049": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86152,7 +86213,6 @@
           ],
           "101945": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86161,7 +86221,6 @@
           ],
           "102046": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86170,7 +86229,6 @@
           ],
           "119953": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86179,7 +86237,6 @@
           ],
           "119954": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86202,37 +86259,31 @@
         "fieldCoverage": {
           "152286": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152287": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152288": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152289": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152290": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152291": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86247,7 +86298,6 @@
         "fieldCoverage": {
           "152284": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86267,37 +86317,31 @@
         "fieldCoverage": {
           "150532": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150533": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150534": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150535": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150536": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150537": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86344,7 +86388,6 @@
         "fieldCoverage": {
           "153509": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86353,7 +86396,6 @@
           ],
           "153510": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86362,7 +86404,6 @@
           ],
           "153511": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86371,7 +86412,6 @@
           ],
           "153512": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86380,7 +86420,6 @@
           ],
           "153513": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86389,7 +86428,6 @@
           ],
           "153514": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86412,37 +86450,31 @@
         "fieldCoverage": {
           "135801": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135802": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135803": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135804": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135805": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135806": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86462,37 +86494,31 @@
         "fieldCoverage": {
           "153054": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153055": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153056": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153057": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153058": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153059": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86537,25 +86563,21 @@
         "fieldCoverage": {
           "101766": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "101852": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119243": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119244": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86573,25 +86595,21 @@
         "fieldCoverage": {
           "100475": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "102036": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119159": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119160": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86609,25 +86627,21 @@
         "fieldCoverage": {
           "101823": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "101824": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119201": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119202": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86647,42 +86661,36 @@
         "fieldCoverage": {
           "101714": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "102672": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "119861": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "119862": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "153688": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "153689": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
@@ -86722,25 +86730,21 @@
         "fieldCoverage": {
           "102326": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "102328": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119177": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119178": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86758,28 +86762,24 @@
         "fieldCoverage": {
           "101847": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "101986": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "119421": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "119424": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
@@ -86800,7 +86800,6 @@
         "fieldCoverage": {
           "148049": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86809,7 +86808,6 @@
           ],
           "148050": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86818,7 +86816,6 @@
           ],
           "148051": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86827,7 +86824,6 @@
           ],
           "148052": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86836,7 +86832,6 @@
           ],
           "148053": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86845,7 +86840,6 @@
           ],
           "148054": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -86867,28 +86861,22 @@
         ],
         "fieldCoverage": {
           "154405": [
-            "aum",
-            "averageAum"
+            "aum"
           ],
           "154406": [
-            "aum",
-            "averageAum"
+            "aum"
           ],
           "154407": [
-            "aum",
-            "averageAum"
+            "aum"
           ],
           "154408": [
-            "aum",
-            "averageAum"
+            "aum"
           ],
           "154409": [
-            "aum",
-            "averageAum"
+            "aum"
           ],
           "154410": [
-            "aum",
-            "averageAum"
+            "aum"
           ]
         },
         "missingCodes": [],
@@ -86906,37 +86894,31 @@
         "fieldCoverage": {
           "151232": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "151233": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "151234": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "151235": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "151236": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "151237": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86951,7 +86933,6 @@
         "fieldCoverage": {
           "145801": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86967,13 +86948,11 @@
         "fieldCoverage": {
           "101659": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119288": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -86993,37 +86972,31 @@
         "fieldCoverage": {
           "152556": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152557": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152558": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152559": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152560": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152561": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87043,37 +87016,31 @@
         "fieldCoverage": {
           "152951": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152952": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152953": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152954": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152955": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152956": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87093,37 +87060,31 @@
         "fieldCoverage": {
           "152574": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152575": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152576": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152577": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152578": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152579": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87143,7 +87104,6 @@
         "fieldCoverage": {
           "151301": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87152,7 +87112,6 @@
           ],
           "151302": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87161,7 +87120,6 @@
           ],
           "151303": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87170,7 +87128,6 @@
           ],
           "151304": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87179,7 +87136,6 @@
           ],
           "151305": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87188,7 +87144,6 @@
           ],
           "151306": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87211,7 +87166,6 @@
         "fieldCoverage": {
           "151273": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87220,7 +87174,6 @@
           ],
           "151274": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87229,7 +87182,6 @@
           ],
           "151275": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87238,7 +87190,6 @@
           ],
           "151276": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87247,7 +87198,6 @@
           ],
           "151277": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87256,7 +87206,6 @@
           ],
           "151278": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87279,37 +87228,31 @@
         "fieldCoverage": {
           "150340": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150341": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150342": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150343": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150344": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150345": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87324,7 +87267,6 @@
         "fieldCoverage": {
           "149959": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87344,37 +87286,31 @@
         "fieldCoverage": {
           "152742": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152743": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152744": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152745": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152746": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152747": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87394,37 +87330,31 @@
         "fieldCoverage": {
           "153577": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153578": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153579": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153580": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153581": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153582": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87444,37 +87374,31 @@
         "fieldCoverage": {
           "150738": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150739": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150740": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150741": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150742": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "150743": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87494,37 +87418,31 @@
         "fieldCoverage": {
           "152562": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152563": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152564": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152565": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152566": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152567": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87544,37 +87462,31 @@
         "fieldCoverage": {
           "153853": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153854": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153855": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153856": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153857": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "153858": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87589,7 +87501,6 @@
         "fieldCoverage": {
           "147614": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87609,37 +87520,31 @@
         "fieldCoverage": {
           "152568": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152569": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152570": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152571": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152572": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152573": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87659,7 +87564,6 @@
         "fieldCoverage": {
           "150326": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "stddev",
@@ -87667,7 +87571,6 @@
           ],
           "150327": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "stddev",
@@ -87675,7 +87578,6 @@
           ],
           "150328": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "stddev",
@@ -87683,7 +87585,6 @@
           ],
           "150329": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "stddev",
@@ -87691,7 +87592,6 @@
           ],
           "150330": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "stddev",
@@ -87699,7 +87599,6 @@
           ],
           "150331": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "stddev",
@@ -87721,37 +87620,31 @@
         "fieldCoverage": {
           "152833": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152834": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152835": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152836": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152837": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152838": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87798,37 +87691,31 @@
         "fieldCoverage": {
           "152594": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152595": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152596": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152597": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152598": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152599": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87846,28 +87733,24 @@
         "fieldCoverage": {
           "146977": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146978": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146979": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146980": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
@@ -87915,37 +87798,31 @@
         "fieldCoverage": {
           "135813": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135814": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135815": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135816": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135817": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "135818": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -87961,7 +87838,6 @@
         "fieldCoverage": {
           "115944": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87970,7 +87846,6 @@
           ],
           "119256": [
             "aum",
-            "averageAum",
             "beta",
             "macaulayDuration",
             "modifiedDuration",
@@ -87989,13 +87864,11 @@
         "fieldCoverage": {
           "115943": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119255": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -88011,13 +87884,11 @@
         "fieldCoverage": {
           "115942": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119251": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -88037,43 +87908,49 @@
         "fieldCoverage": {
           "101547": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
+            "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "101548": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
+            "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "119949": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
+            "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "119950": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
+            "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "133974": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
+            "modifiedDuration",
             "stddev",
             "ytm"
           ],
           "133975": [
             "aum",
-            "averageAum",
             "beta",
+            "macaulayDuration",
+            "modifiedDuration",
             "stddev",
             "ytm"
           ]
@@ -88093,37 +87970,31 @@
         "fieldCoverage": {
           "152292": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152293": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152294": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152295": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152296": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "152297": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -88138,7 +88009,6 @@
         "fieldCoverage": {
           "152285": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -88158,37 +88028,31 @@
         "fieldCoverage": {
           "145205": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "145206": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "145207": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "145208": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "145209": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "145210": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -88212,70 +88076,60 @@
         "fieldCoverage": {
           "146067": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146068": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146069": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146070": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146071": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146072": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146073": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146074": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146075": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "146076": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
@@ -88298,56 +88152,48 @@
         "fieldCoverage": {
           "103158": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "103159": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "103160": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "115464": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "119863": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "119864": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "119865": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
           ],
           "119957": [
             "aum",
-            "averageAum",
             "beta",
             "stddev",
             "ytm"
@@ -88368,37 +88214,31 @@
         "fieldCoverage": {
           "101672": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "102428": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "112218": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119231": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119232": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ],
           "119233": [
             "aum",
-            "averageAum",
             "beta",
             "stddev"
           ]
@@ -89046,6 +88886,21 @@
         },
         "missingCodes": [],
         "normalizedName": "trustmf arbitrage fund"
+      },
+      {
+        "amfiCodes": [
+          "154944",
+          "154945"
+        ],
+        "fieldCoverage": {
+          "154944": [],
+          "154945": []
+        },
+        "missingCodes": [
+          "154944",
+          "154945"
+        ],
+        "normalizedName": "trustmf balanced advantage fund"
       },
       {
         "amfiCodes": [
@@ -97235,24 +97090,6 @@
       },
       {
         "amfiCodes": [
-          "151622",
-          "151623",
-          "151624"
-        ],
-        "fieldCoverage": {
-          "151622": [],
-          "151623": [],
-          "151624": []
-        },
-        "missingCodes": [
-          "151622",
-          "151623",
-          "151624"
-        ],
-        "normalizedName": "union fixed maturity plan series 13 1114 days"
-      },
-      {
-        "amfiCodes": [
           "115270",
           "115290",
           "119292",
@@ -97840,6 +97677,21 @@
           "154162"
         ],
         "normalizedName": "whiteoak capital consumption opportunities fund"
+      },
+      {
+        "amfiCodes": [
+          "154911",
+          "154912"
+        ],
+        "fieldCoverage": {
+          "154911": [],
+          "154912": []
+        },
+        "missingCodes": [
+          "154911",
+          "154912"
+        ],
+        "normalizedName": "whiteoak capital contra fund"
       },
       {
         "amfiCodes": [
@@ -99456,12 +99308,12 @@
     },
     {
       "amfiCodes": 434,
-      "candidateCodes": 0,
-      "catalogCodes": 366,
-      "codesWithMetrics": 366,
-      "currentCodes": 366,
+      "candidateCodes": 367,
+      "catalogCodes": 367,
+      "codesWithMetrics": 367,
+      "currentCodes": 367,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 68,
+      "missingCodes": 67,
       "name": "Aditya Birla Sun Life Mutual Fund",
       "staleCodes": 0
     },
@@ -99488,13 +99340,13 @@
       "staleCodes": 15
     },
     {
-      "amfiCodes": 399,
+      "amfiCodes": 401,
       "candidateCodes": 0,
       "catalogCodes": 394,
       "codesWithMetrics": 394,
       "currentCodes": 394,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 5,
+      "missingCodes": 7,
       "name": "Axis Mutual Fund",
       "staleCodes": 0
     },
@@ -99510,19 +99362,19 @@
       "staleCodes": 1
     },
     {
-      "amfiCodes": 437,
-      "candidateCodes": 412,
+      "amfiCodes": 441,
+      "candidateCodes": 0,
       "catalogCodes": 412,
       "codesWithMetrics": 412,
       "currentCodes": 412,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 25,
+      "missingCodes": 29,
       "name": "Bandhan Mutual Fund",
       "staleCodes": 0
     },
     {
       "amfiCodes": 144,
-      "candidateCodes": 136,
+      "candidateCodes": 0,
       "catalogCodes": 136,
       "codesWithMetrics": 136,
       "currentCodes": 136,
@@ -99533,7 +99385,7 @@
     },
     {
       "amfiCodes": 259,
-      "candidateCodes": 192,
+      "candidateCodes": 0,
       "catalogCodes": 192,
       "codesWithMetrics": 192,
       "currentCodes": 192,
@@ -99577,14 +99429,14 @@
     },
     {
       "amfiCodes": 12,
-      "candidateCodes": 0,
-      "catalogCodes": 10,
-      "codesWithMetrics": 10,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
-      "missingCodes": 2,
+      "candidateCodes": 12,
+      "catalogCodes": 12,
+      "codesWithMetrics": 12,
+      "currentCodes": 12,
+      "latestReportingDate": "2026-11-30",
+      "missingCodes": 0,
       "name": "Choice Mutual Fund",
-      "staleCodes": 10
+      "staleCodes": 0
     },
     {
       "amfiCodes": 367,
@@ -99610,7 +99462,7 @@
     },
     {
       "amfiCodes": 309,
-      "candidateCodes": 195,
+      "candidateCodes": 0,
       "catalogCodes": 195,
       "codesWithMetrics": 195,
       "currentCodes": 195,
@@ -99643,7 +99495,7 @@
     },
     {
       "amfiCodes": 282,
-      "candidateCodes": 220,
+      "candidateCodes": 0,
       "catalogCodes": 220,
       "codesWithMetrics": 220,
       "currentCodes": 220,
@@ -99687,7 +99539,7 @@
     },
     {
       "amfiCodes": 114,
-      "candidateCodes": 114,
+      "candidateCodes": 0,
       "catalogCodes": 114,
       "codesWithMetrics": 114,
       "currentCodes": 114,
@@ -99697,13 +99549,13 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 268,
+      "amfiCodes": 269,
       "candidateCodes": 0,
       "catalogCodes": 249,
       "codesWithMetrics": 249,
       "currentCodes": 0,
       "latestReportingDate": "2026-10-31",
-      "missingCodes": 19,
+      "missingCodes": 20,
       "name": "Invesco Mutual Fund",
       "staleCodes": 249
     },
@@ -99720,14 +99572,14 @@
     },
     {
       "amfiCodes": 39,
-      "candidateCodes": 0,
+      "candidateCodes": 23,
       "catalogCodes": 23,
       "codesWithMetrics": 23,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
+      "currentCodes": 23,
+      "latestReportingDate": "2026-11-30",
       "missingCodes": 16,
       "name": "Jio BlackRock Mutual Fund",
-      "staleCodes": 23
+      "staleCodes": 0
     },
     {
       "amfiCodes": 960,
@@ -99764,7 +99616,7 @@
     },
     {
       "amfiCodes": 122,
-      "candidateCodes": 122,
+      "candidateCodes": 0,
       "catalogCodes": 122,
       "codesWithMetrics": 122,
       "currentCodes": 122,
@@ -99774,13 +99626,13 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 286,
-      "candidateCodes": 247,
+      "amfiCodes": 291,
+      "candidateCodes": 0,
       "catalogCodes": 247,
       "codesWithMetrics": 247,
       "currentCodes": 247,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 39,
+      "missingCodes": 44,
       "name": "Mirae Asset Mutual Fund",
       "staleCodes": 0
     },
@@ -99808,7 +99660,7 @@
     },
     {
       "amfiCodes": 25,
-      "candidateCodes": 25,
+      "candidateCodes": 0,
       "catalogCodes": 25,
       "codesWithMetrics": 25,
       "currentCodes": 25,
@@ -99829,13 +99681,13 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 1872,
+      "amfiCodes": 1875,
       "candidateCodes": 0,
       "catalogCodes": 570,
       "codesWithMetrics": 570,
       "currentCodes": 497,
       "latestReportingDate": "2026-11-30",
-      "missingCodes": 1302,
+      "missingCodes": 1305,
       "name": "Nippon India Mutual Fund",
       "staleCodes": 73
     },
@@ -99884,19 +99736,19 @@
       "staleCodes": 16
     },
     {
-      "amfiCodes": 498,
+      "amfiCodes": 499,
       "candidateCodes": 0,
       "catalogCodes": 276,
       "codesWithMetrics": 276,
       "currentCodes": 0,
       "latestReportingDate": "2026-10-31",
-      "missingCodes": 222,
+      "missingCodes": 223,
       "name": "SBI Mutual Fund",
       "staleCodes": 276
     },
     {
       "amfiCodes": 31,
-      "candidateCodes": 11,
+      "candidateCodes": 0,
       "catalogCodes": 11,
       "codesWithMetrics": 11,
       "currentCodes": 11,
@@ -99928,15 +99780,15 @@
       "staleCodes": 31
     },
     {
-      "amfiCodes": 407,
-      "candidateCodes": 0,
+      "amfiCodes": 411,
+      "candidateCodes": 347,
       "catalogCodes": 347,
       "codesWithMetrics": 347,
-      "currentCodes": 0,
-      "latestReportingDate": "2026-10-31",
-      "missingCodes": 60,
+      "currentCodes": 347,
+      "latestReportingDate": "2026-11-30",
+      "missingCodes": 64,
       "name": "Tata Mutual Fund",
-      "staleCodes": 347
+      "staleCodes": 0
     },
     {
       "amfiCodes": 36,
@@ -99961,13 +99813,13 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 48,
+      "amfiCodes": 50,
       "candidateCodes": 0,
       "catalogCodes": 45,
       "codesWithMetrics": 45,
       "currentCodes": 0,
       "latestReportingDate": "2026-10-31",
-      "missingCodes": 3,
+      "missingCodes": 5,
       "name": "Trust Mutual Fund",
       "staleCodes": 45
     },
@@ -99994,24 +99846,24 @@
       "staleCodes": 0
     },
     {
-      "amfiCodes": 151,
+      "amfiCodes": 148,
       "candidateCodes": 0,
       "catalogCodes": 0,
       "codesWithMetrics": 0,
       "currentCodes": 0,
       "latestReportingDate": null,
-      "missingCodes": 151,
+      "missingCodes": 148,
       "name": "Union Mutual Fund",
       "staleCodes": 0
     },
     {
-      "amfiCodes": 82,
+      "amfiCodes": 84,
       "candidateCodes": 0,
       "catalogCodes": 0,
       "codesWithMetrics": 0,
       "currentCodes": 0,
       "latestReportingDate": null,
-      "missingCodes": 82,
+      "missingCodes": 84,
       "name": "WhiteOak Capital Mutual Fund",
       "staleCodes": 0
     },
@@ -100039,7 +99891,7 @@
     }
   ],
   "amfiCatalogStatus": "live",
-  "amfiCodes": 14540,
+  "amfiCodes": 14561,
   "browserSources": [
     "https://bandhanmutual.com/downloads/factsheets",
     "https://downloads.njmutualfund.com/downloads.php",
@@ -100048,8 +99900,8 @@
     "https://www.mahindramanulife.com/downloads#mandatory-disclosures",
     "https://www.taurusmutualfund.com/factsheet"
   ],
-  "candidateCodes": 2174,
-  "catalogCodes": 7335,
+  "candidateCodes": 1249,
+  "catalogCodes": 7338,
   "directorySources": {
     "360 ONE Mutual Fund": "https://www.360.one/asset/mutual-funds/downloads/",
     "ASK MUTUAL FUND": "https://www.askmutualfund.com/#/downloads",
@@ -100119,21 +99971,8 @@
       "url": "https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-July-2026.pdf?07082026"
     },
     {
-      "adapter": "bandhan",
-      "candidateCodes": 412,
-      "distinctSchemes": 75,
-      "fieldCodeCounts": {
-        "aum": 378,
-        "averageAum": 384,
-        "beta": 154,
-        "macaulayDuration": 157,
-        "modifiedDuration": 157,
-        "stddev": 366,
-        "ytm": 246
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://bandhanmutual.com/investor/v1/dashboard/download-doc?filepath=https%3A%2F%2Fstorage.googleapis.com%2Fnonprod-static-assets-121to59kaawfgfi7bol%2F2026%2F12%2Fa1cd9620-bandhan-sebi-factsheet-nov-2026.pdf&fname=December+2026"
     },
     {
@@ -100157,19 +99996,23 @@
       "url": "https://carnelianmf.com/api/documents/file/Carnelian_MF_Factsheet_December_2026.pdf?prefix=documents%2F01a0c7ec-70f3-7059-a143-544f8e604e61"
     },
     {
+      "adapter": "choice",
+      "candidateCodes": 12,
+      "distinctSchemes": 5,
+      "fieldCodeCounts": {
+        "aum": 12,
+        "averageAum": 12,
+        "macaulayDuration": 5
+      },
       "historical": false,
-      "status": "unchanged",
-      "url": "https://choicemf.com/api/document/81qhl3J9QS/Choice-Mutual-Fund-Factsheet-Oct-2026.pdf"
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://choicemf.com/api/document/cszeLM15qe/Choice-Mutual-Fund-Factsheet-Full-Nov-2026.pdf"
     },
     {
-      "adapter": "choice",
-      "candidateCodes": 0,
-      "distinctSchemes": 0,
-      "fieldCodeCounts": {},
       "historical": true,
-      "reportingMonth": "2026-08-31",
-      "status": "no_matches",
-      "url": "https://choicemf.com/api/document/1ECAAUiDxa/Choice-Mutual-Fund-Factsheet-Full-Aug-2026.pdf"
+      "status": "unchanged",
+      "url": "https://choicemf.com/api/document/81qhl3J9QS/Choice-Mutual-Fund-Factsheet-Oct-2026.pdf"
     },
     {
       "historical": false,
@@ -100192,23 +100035,8 @@
       "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-12/uti_fund_watch_passive_december_2026_revised.pdf?VersionId=ah7FHxR6wu_71iLeQNj9suydi_9GPI7w"
     },
     {
-      "adapter": "nj",
-      "candidateCodes": 25,
-      "distinctSchemes": 7,
-      "fieldCodeCounts": {
-        "aum": 25,
-        "averageAum": 25,
-        "beta": 12,
-        "directBER": 25,
-        "directTER": 25,
-        "macaulayDuration": 9,
-        "modifiedDuration": 9,
-        "regularBER": 25,
-        "regularTER": 25
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://downloads.njmutualfund.com/viewfile.php?file=NJ-Mutual-Fund-Factsheet---November-2026-20261216070459.pdf"
     },
     {
@@ -100224,19 +100052,6 @@
     {
       "historical": false,
       "status": "unchanged",
-      "url": "https://www.invescomutualfund.com/docs/default-source/factsheet/invesco-mf-factsheet-october-2026.pdf"
-    },
-    {
-      "adapter": "iti",
-      "candidateCodes": 114,
-      "distinctSchemes": 21,
-      "fieldCodeCounts": {
-        "aum": 114,
-        "averageAum": 114
-      },
-      "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
       "url": "https://itiamc.com/admin/pdf/1797419941-ITI_Factsheet_-_Nov_2026.pdf"
     },
     {
@@ -100270,14 +100085,22 @@
       "url": "https://www.monarchamc.in/uploads/Monarch_Overnight_Fund_Factsheet_Sep2026_ea011eb12e.pdf"
     },
     {
+      "adapter": "aditya birla sun life",
+      "candidateCodes": 367,
+      "distinctSchemes": 97,
+      "fieldCodeCounts": {
+        "aum": 363,
+        "averageAum": 367,
+        "beta": 128,
+        "macaulayDuration": 167,
+        "modifiedDuration": 167,
+        "stddev": 120,
+        "ytm": 167
+      },
       "historical": false,
-      "status": "unchanged",
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
       "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_december-2026.pdf"
-    },
-    {
-      "historical": false,
-      "status": "unchanged",
-      "url": "https://quantmutual.com/Admin/Factsheet/quant_Factsheet_-_November_2026.pdf"
     },
     {
       "historical": false,
@@ -100305,45 +100128,9 @@
       "url": "https://www.askmutualfund.com/assests/pdf/ASK_Liquid_fund_factsheet_Nov26.pdf"
     },
     {
-      "adapter": "hsbc",
-      "candidateCodes": 220,
-      "distinctSchemes": 42,
-      "fieldCodeCounts": {
-        "aum": 198,
-        "averageAum": 172,
-        "beta": 86,
-        "directBER": 194,
-        "equityTurnoverMultiple": 90,
-        "grossTurnoverMultiple": 107,
-        "inceptionDate": 198,
-        "macaulayDuration": 79,
-        "modifiedDuration": 77,
-        "publishedPerformance": 109,
-        "regularBER": 214,
-        "schemeType": 220,
-        "sharpe": 86,
-        "stddev": 86,
-        "ytm": 123
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/ac620918-669d-4d1d-88fe-11c406d172fd/the-asset-as-on-november-2026.pdf"
-    },
-    {
-      "adapter": "baroda bnp paribas",
-      "candidateCodes": 192,
-      "distinctSchemes": 39,
-      "fieldCodeCounts": {
-        "aum": 188,
-        "averageAum": 188,
-        "beta": 92,
-        "stddev": 92
-      },
-      "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
-      "url": "https://www.barodabnpparibasmf.in/assets/download_documents/BBNPP_MF_Fund_Facts_November_2026_21268.pdf"
     },
     {
       "historical": false,
@@ -100351,21 +100138,8 @@
       "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-may-2022.pdf?sfvrsn=3f2c8194_4"
     },
     {
-      "adapter": "bank of india",
-      "candidateCodes": 136,
-      "distinctSchemes": 23,
-      "fieldCodeCounts": {
-        "aum": 136,
-        "averageAum": 136,
-        "beta": 68,
-        "largeCap": 79,
-        "midCap": 83,
-        "sharpe": 68,
-        "smallCap": 83
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.boimf.in/docs/default-source/investorcorner/factsheets/factsheet-november-2026.pdf?sfvrsn=ee4dfe91_3"
     },
     {
@@ -100374,23 +100148,8 @@
       "url": "https://www.dspim.com/media/pages/downloads/33cdbbf589-1791792494/dsp-factsheet-august-2026.pdf"
     },
     {
-      "adapter": "franklin",
-      "candidateCodes": 195,
-      "distinctSchemes": 38,
-      "fieldCodeCounts": {
-        "aum": 191,
-        "averageAum": 191,
-        "beta": 60,
-        "directBER": 12,
-        "equityTurnover": 60,
-        "macaulayDuration": 119,
-        "modifiedDuration": 4,
-        "regularBER": 12,
-        "stddev": 52
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.franklintempletonindia.com/download/en-in/fund-factsheets/d3a5f7d7-4545-4640-b432-615060988dcc/Factsheet-as-on-November-30-2026_web.pdf"
     },
     {
@@ -100409,9 +100168,18 @@
       "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Passive%20Simplified%20October%202026.pdf"
     },
     {
+      "adapter": "generic",
+      "candidateCodes": 23,
+      "distinctSchemes": 12,
+      "fieldCodeCounts": {
+        "equityTurnover": 19,
+        "macaulayDuration": 8,
+        "modifiedDuration": 8
+      },
       "historical": false,
-      "status": "unchanged",
-      "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-mwsxmrd2-541a52.pdf"
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-my2o6zf5-d08742.pdf"
     },
     {
       "historical": false,
@@ -100437,438 +100205,151 @@
       "historical": false,
       "reportingMonth": "2026-11-30",
       "status": "extracted",
-      "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/12/lic-mf-factsheet-30th-November-2026.pdf"
+      "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/12/lic-mf-factsheet-30th-november-2026-111154910.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/10_Mahindra-Manulife-Flexi-Cap-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/11_Mahindra-Manulife-Small-Cap-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/13_Mahindra-Manulife-Aggressive-Hybrid-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/14_Mahindra-Manulife-Balanced-Advantage-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/15_Mahindra-Manulife-Arbitrage-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/16_Mahindra-Manulife-Asia-Pacific-REITs-FOF.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 8,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 8,
-        "averageAum": 8
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/17_Mahindra-Manulife-Liquid-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/18_Mahindra-Manulife-Equity-Savings-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 8,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 8,
-        "averageAum": 8
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/18_Mahindra-Manulife-Low-Duration-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 6,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 6,
-        "averageAum": 6
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/19_Mahindra-Manulife-Dynamic-Bond-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 6,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 6,
-        "averageAum": 6
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/20_Mahindra-Manulife-Overnight-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 6,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 6,
-        "averageAum": 6
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/21_Mahindra-Manulife-Ultra-Short-Duration-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/22_Mahindra-Manulife-Short-Duration-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/23_Mahindra-Manulife-Business-Cycle-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/24_Mahindra-Manulife-Multi-Asset-Allocation-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/25_Mahindra-Manulife-Manufacturing-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/26_Mahindra-Manulife-Value-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/27_Mahindra-Manulife-Banking-Financial-Services-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/3_Mahindra-Manulife-ELSS-Tax-Saver-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/4_Mahindra-Manulife-Multi-Cap-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/5_Mahindra-Manulife-Mid-Cap-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/6_Mahindra-Manulife-Consumption-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/7_Mahindra-Manulife-Large-Cap-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/8_Mahindra_Manulife_Large_Mid_Cap_Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4,
-        "beta": 4,
-        "riskFreeRate": 4,
-        "stddev": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/9_Mahindra-Manulife-Focused-Fund.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/Income-Plus-Arbitrage-Active_FOF.pdf"
     },
     {
-      "adapter": "mahindra manulife",
-      "candidateCodes": 4,
-      "distinctSchemes": 1,
-      "fieldCodeCounts": {
-        "aum": 4,
-        "averageAum": 4
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.mahindramanulife.com/digital-factsheet/November-2026/PDF/Innovation-Opportunities-Fund.pdf"
     },
     {
-      "adapter": "mirae asset",
-      "candidateCodes": 116,
-      "distinctSchemes": 57,
-      "fieldCodeCounts": {
-        "aum": 114,
-        "averageAum": 114,
-        "directBER": 48,
-        "macaulayDuration": 15,
-        "modifiedDuration": 15,
-        "regularBER": 76,
-        "ytm": 15
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.miraeassetmf.co.in/docs/default-source/fachsheet/passive-factsheet---december-2026_new.pdf"
     },
     {
-      "adapter": "mirae asset",
-      "candidateCodes": 131,
-      "distinctSchemes": 29,
-      "fieldCodeCounts": {
-        "aum": 131,
-        "averageAum": 131,
-        "beta": 52,
-        "directBER": 24,
-        "macaulayDuration": 79,
-        "modifiedDuration": 79,
-        "regularBER": 92,
-        "sharpe": 52,
-        "stddev": 52,
-        "ytm": 79
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.miraeassetmf.co.in/docs/default-source/fachsheet/active-factsheet---december-2026.pdf"
     },
     {
@@ -100901,16 +100382,8 @@
       "url": "https://www.quantumamc.com/FileCDN/FactSheet/370b3834-b02c-47ff-bd06-9641ed319ff4.pdf"
     },
     {
-      "adapter": "generic",
-      "candidateCodes": 11,
-      "distinctSchemes": 4,
-      "fieldCodeCounts": {
-        "macaulayDuration": 8,
-        "ytm": 11
-      },
       "historical": false,
-      "reportingMonth": "2026-11-30",
-      "status": "extracted",
+      "status": "unchanged",
       "url": "https://www.samcomf.com/amc-document-download/Factsheet-November2026_1796301847.pdf"
     },
     {
@@ -100936,7 +100409,24 @@
       "historical": false,
       "reportingMonth": "2026-11-30",
       "status": "no_matches",
-      "url": "https://www.sundarammutual.com/uploaddir/consolidated_factsheet/Consolidated_Factsheet_12_2026_101226_120613.pdf"
+      "url": "https://www.sundarammutual.com/uploaddir/consolidated_factsheet/Consolidated_Factsheet_12_2026_231226_184553.pdf"
+    },
+    {
+      "adapter": "tata",
+      "candidateCodes": 347,
+      "distinctSchemes": 65,
+      "fieldCodeCounts": {
+        "aum": 347,
+        "beta": 335,
+        "macaulayDuration": 70,
+        "modifiedDuration": 70,
+        "stddev": 335,
+        "ytm": 128
+      },
+      "historical": false,
+      "reportingMonth": "2026-11-30",
+      "status": "extracted",
+      "url": "https://betacms.tatamutualfund.com/system/files/2026-12/TataMF%20Factsheet-November2026.pdf"
     },
     {
       "historical": false,
@@ -100964,16 +100454,13 @@
     "staleAMCs": [
       "Angel One Mutual Fund",
       "Canara Robeco Mutual Fund",
-      "Choice Mutual Fund",
       "HDFC Mutual Fund",
       "ICICI Prudential Mutual Fund",
       "Invesco Mutual Fund",
-      "Jio BlackRock Mutual Fund",
       "Monarch Mutual Fund",
       "Motilal Oswal Mutual Fund",
       "PGIM India Mutual Fund",
       "SBI Mutual Fund",
-      "Tata Mutual Fund",
       "Trust Mutual Fund"
     ],
     "targetMonth": "2026-11-30"
@@ -103640,7 +103127,7 @@
       ],
       "datedLinks": 1,
       "directoryAMCs": [],
-      "pdfLinks": 35,
+      "pdfLinks": 38,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://carnelianmf.com/forms-and-downloads"
@@ -103649,9 +103136,9 @@
       "configuredAMCs": [
         "Choice"
       ],
-      "datedLinks": 5,
+      "datedLinks": 6,
       "directoryAMCs": [],
-      "pdfLinks": 191,
+      "pdfLinks": 193,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -103720,7 +103207,7 @@
       "directoryAMCs": [
         "NJ Mutual Fund"
       ],
-      "pdfLinks": 338,
+      "pdfLinks": 340,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://downloads.njmutualfund.com/downloads.php"
@@ -103745,13 +103232,13 @@
     },
     {
       "configuredAMCs": [],
-      "datedLinks": 1,
+      "datedLinks": 0,
       "directoryAMCs": [
         "Invesco Mutual Fund"
       ],
-      "pdfLinks": 3,
-      "status": "discovered",
-      "unrecognizedDateSamples": [],
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
       "url": "https://invescomutualfund.com/literature-and-form?tab=Factsheets"
     },
     {
@@ -103888,18 +103375,13 @@
       "configuredAMCs": [
         "quant"
       ],
-      "datedLinks": 11,
+      "datedLinks": 0,
       "directoryAMCs": [
         "quant Mutual Fund"
       ],
-      "pdfLinks": 17,
-      "status": "discovered",
-      "unrecognizedDateSamples": [
-        {
-          "title": "",
-          "url": "https://quantmutual.com/Admin/Factsheet/quant_Factsheet_-_December_2026.pdf"
-        }
-      ],
+      "errorType": "ReadTimeout",
+      "pdfLinks": 0,
+      "status": "failed",
       "url": "https://quantmutual.com/downloads/factsheet"
     },
     {
@@ -104082,7 +103564,7 @@
       "directoryAMCs": [
         "HSBC Mutual Fund"
       ],
-      "pdfLinks": 8649,
+      "pdfLinks": 8655,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources?Date=&Cap=&Doc=fund-factsheets#&module-17=1"
@@ -104093,7 +103575,7 @@
       ],
       "datedLinks": 80,
       "directoryAMCs": [],
-      "pdfLinks": 8649,
+      "pdfLinks": 8655,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources?Doc=fund-factsheets"
@@ -104106,7 +103588,7 @@
       "directoryAMCs": [
         "Axis Mutual Fund"
       ],
-      "pdfLinks": 4,
+      "pdfLinks": 5,
       "status": "no_dated_pdf",
       "unrecognizedDateSamples": [],
       "url": "https://www.axismf.com/downloads"
@@ -104137,13 +103619,13 @@
       "configuredAMCs": [
         "Baroda BNP Paribas"
       ],
-      "datedLinks": 1,
+      "datedLinks": 0,
       "directoryAMCs": [
         "Baroda BNP Paribas Mutual Fund"
       ],
-      "pdfLinks": 12,
-      "status": "discovered",
-      "unrecognizedDateSamples": [],
+      "errorType": "ConnectTimeout",
+      "pdfLinks": 0,
+      "status": "failed",
       "url": "https://www.barodabnpparibasmf.in/downloads/monthly-factsheet"
     },
     {
@@ -104266,7 +103748,7 @@
       "unrecognizedDateSamples": [
         {
           "title": "Edelweiss Factsheet - December 2026",
-          "url": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__December_2026_09122026103235.pdf"
+          "url": "https://www.edelweissmf.com/Files/MF/Downloads/FACTSHEETS/FACTSHEETS/Edelweiss_Factsheet__December_2026_18122026152032.pdf"
         }
       ],
       "url": "https://www.edelweissmf.com/downloads/factsheets"
@@ -104350,7 +103832,7 @@
       "directoryAMCs": [
         "Groww Mutual Fund"
       ],
-      "pdfLinks": 454,
+      "pdfLinks": 456,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -104473,11 +103955,11 @@
       "configuredAMCs": [
         "Invesco"
       ],
-      "datedLinks": 1,
+      "datedLinks": 0,
       "directoryAMCs": [],
-      "pdfLinks": 3,
-      "status": "discovered",
-      "unrecognizedDateSamples": [],
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
       "url": "https://www.invescomutualfund.com/literature-and-form?tab=Factsheets"
     },
     {
@@ -104497,11 +103979,11 @@
       "configuredAMCs": [
         "Jio BlackRock"
       ],
-      "datedLinks": 14,
+      "datedLinks": 15,
       "directoryAMCs": [
         "Jio BlackRock Mutual Fund"
       ],
-      "pdfLinks": 18,
+      "pdfLinks": 19,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -104537,11 +104019,11 @@
       "configuredAMCs": [
         "Kotak"
       ],
-      "datedLinks": 1,
+      "datedLinks": 0,
       "directoryAMCs": [],
-      "pdfLinks": 1,
-      "status": "discovered",
-      "unrecognizedDateSamples": [],
+      "errorType": "HTTPError",
+      "pdfLinks": 0,
+      "status": "failed",
       "url": "https://www.kotakmf.com/Information/forms-and-downloads"
     },
     {
@@ -104550,9 +104032,9 @@
       "directoryAMCs": [
         "Kotak Mahindra Mutual Fund"
       ],
+      "errorType": "HTTPError",
       "pdfLinks": 0,
-      "status": "no_dated_pdf",
-      "unrecognizedDateSamples": [],
+      "status": "failed",
       "url": "https://www.kotakmf.com/Information/forms-and-downloads/Information"
     },
     {
@@ -104994,7 +104476,7 @@
       "directoryAMCs": [
         "Samco Mutual Fund"
       ],
-      "pdfLinks": 1258,
+      "pdfLinks": 1261,
       "status": "discovered",
       "unrecognizedDateSamples": [
         {
@@ -105100,12 +104582,12 @@
       "configuredAMCs": [
         "Tata"
       ],
-      "datedLinks": 0,
+      "datedLinks": 1,
       "directoryAMCs": [
         "Tata Mutual Fund"
       ],
-      "pdfLinks": 5,
-      "status": "no_dated_pdf",
+      "pdfLinks": 6,
+      "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.tatamutualfund.com/information-documents"
     },
@@ -105150,7 +104632,7 @@
       "directoryAMCs": [
         "Union Mutual Fund"
       ],
-      "errorType": "ConnectTimeout",
+      "errorType": "ConnectionError",
       "pdfLinks": 0,
       "status": "failed",
       "url": "https://www.unionmf.com/about-us/downloads/factsheets"
@@ -105204,7 +104686,7 @@
       "directoryAMCs": [
         "Zerodha CASE Mutual Fund"
       ],
-      "pdfLinks": 139,
+      "pdfLinks": 143,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.zerodhafundhouse.com/resources/fund-documents"
@@ -105215,7 +104697,7 @@
       ],
       "datedLinks": 37,
       "directoryAMCs": [],
-      "pdfLinks": 139,
+      "pdfLinks": 143,
       "status": "discovered",
       "unrecognizedDateSamples": [],
       "url": "https://www.zerodhafundhouse.com/resources/fund-documents/"
